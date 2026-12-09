@@ -25,7 +25,8 @@ The system maintains a single source of truth (SSOT) across dual career tracks, 
 * **Type-First Results Layout (`output/`)**:
   * `output/cv/<name>/` for CVs, `output/cover_letter/<name>/` for letters — one subfolder per job application.
 * **ATS-Optimized Templates**:
-  * Custom `#2563EB` blue accent headers, compact single-page CV layout (9pt).
+  * Custom `#2563EB` blue accent headers, compact single-page CV layout (9pt) on **A4** (same paper as the cover letter).
+  * Cover letters are also checked to be exactly 1 page.
   * Safe Unicode mapping (`glyphtounicode`) + XeTeX `Ligatures=NoCommon` — no `ﬁ` ligatures, so extracted text stays searchable. Parser behaviour still varies per ATS vendor; verify each export with a text-extraction check.
 * **Skills Ecosystem (`.agents/skills/`)**:
   * `cv-builder`: Industry standards from **Prospects UK**, **National Careers Service**, and **Harvard FAS**.
@@ -47,7 +48,7 @@ cv-builder/
 │   ├── generate_cv.py                    # Renders LaTeX CV → compiles PDF (output/cv/<name>/)
 │   └── generate_cover_letter.py          # Renders LaTeX cover letter → compiles PDF (output/cover_letter/<name>/)
 ├── bin/
-│   └── tectonic.exe                      # Windows build of the portable compiler (Linux/macOS: install Tectonic system-wide)
+│   └── tectonic.exe                      # Local only (git-ignored): download the Windows build here, or install Tectonic on PATH
 ├── output/                               # Type-first: one subfolder per job application
 │   ├── cv/
 │   │   ├── Mohamed_Amine_Nasfi_CV_LIP_WebDev_FR/
@@ -79,7 +80,7 @@ cv-builder/
 | Requirement | Notes |
 | :--- | :--- |
 | Python 3.9+ | Standard library only — no `pip install` step. Use `python` on Windows, `python3` on Linux/macOS. |
-| A LaTeX engine | **Windows**: `bin/tectonic.exe` is already bundled. **Linux/macOS**: install [Tectonic](https://tectonic-typesetting.github.io), or use an existing TeX distribution (`xelatex` / `pdflatex`) — the scripts search `PATH` automatically. |
+| A LaTeX engine | **Windows**: put [`tectonic.exe`](https://github.com/tectonic-typesetting/tectonic/releases) in `bin/` (not committed — it is 50 MB) or on `PATH`. **Linux/macOS**: install [Tectonic](https://tectonic-typesetting.github.io), or use an existing TeX distribution (`xelatex` / `pdflatex`) — the scripts search `PATH` automatically. |
 
 Override detection with `--tex-engine /path/to/tectonic` or `TEX_ENGINE=/path/to/tectonic`.
 Generation without a compiler is fine: pass `--no-compile` and only the `.tex` is written.
@@ -108,7 +109,7 @@ python scripts/generate_cv.py --track it_support --lang fr \
   --projects proj_rental
 
 # Optional: reorder/rewrite the skill block from a JSON array of {"category", "items"}
-python scripts/generate_cv.py --track it_support --lang fr --skills-file data/tailored/skills_<role>.json
+python scripts/generate_cv.py --track it_support --lang fr --skills-file data/skills/<role>.json
 ```
 
 **CV flags**

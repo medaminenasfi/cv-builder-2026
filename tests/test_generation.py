@@ -130,9 +130,16 @@ class EngineResolutionTests(unittest.TestCase):
                 self.skipTest("platform check only applies off Windows")
             self.assertFalse(gc.is_runnable(exe))
 
+    def test_extensionless_file_is_rejected_on_windows(self):
+        if sys.platform != "win32":
+            self.skipTest("Windows-only check")
+        with tempfile.TemporaryDirectory() as tmp:
+            link_text = self.make_binary(Path(tmp), "tectonic", b"/home/user/.local/bin/tectonic")
+            self.assertFalse(gc.is_runnable(link_text))
+
     def test_explicit_override_wins(self):
         with tempfile.TemporaryDirectory() as tmp:
-            exe = self.make_binary(Path(tmp), "xelatex")
+            exe = self.make_binary(Path(tmp), "xelatex.exe" if sys.platform == "win32" else "xelatex")
             self.assertEqual(gc.resolve_tex_engine(str(exe)), exe)
 
 
@@ -260,6 +267,75 @@ class PdfPageCountTests(unittest.TestCase):
                 self.assertIn("exactly 1 page", err.getvalue())
             finally:
                 gc.shutil.which = which
+
+
+class UrlEscapeTests(unittest.TestCase):
+    def test_hash_and_percent_are_escaped_for_href(self):
+        self.assertEqual(gc.escape_url("https://x.com/a%20b#top"), r"https://x.com/a\%20b\#top")
+
+    def test_plain_url_is_unchanged(self):
+        self.assertEqual(gc.escape_url("https://github.com/medaminenasfi"), "https://github.com/medaminenasfi")
+
+    def test_cv_uses_a4_paper(self):
+        doc = gc.build_latex_document(MASTER, "fullstack", "fr")
+        self.assertIn("[a4paper", doc)
+        self.assertNotIn("letterpaper", doc)
+
+
+import generate_cover_letter as gl
+
+
+class CoverLetterTests(unittest.TestCase):
+    def sample(self):
+        return {
+            "personal_info": MASTER["personal_info"],
+            "letters": {
+                "fr": {
+                    "subtitle": "Développeur Full-Stack",
+                    "company": "ACME & Co",
+                    "objet": "Candidature",
+                    "paragraphs": ["Je maîtrise **React** à 100%.", "Second paragraphe."],
+                    "closing": "Cordialement,",
+                }
+            },
+        }
+
+    def test_french_letter_renders_escaped_content(self):
+        doc = gl.build_letter_document(self.sample(), "fr")
+        self.assertIn(r"ACME \& Co", doc)
+        self.assertIn(r"\textbf{React} à 100\%", doc)
+        self.assertIn("Objet :", doc)
+        self.assertIn("a4paper", doc)
+
+    def test_missing_english_falls_back_to_french_with_warning(self):
+        err = io.StringIO()
+        with redirect_stderr(err):
+            doc = gl.build_letter_document(self.sample(), "en")
+        self.assertIn("Second paragraphe.", doc)
+        self.assertIn("using French", err.getvalue())
+
+    def test_no_letter_content_fails_clearly(self):
+        with self.assertRaises(SystemExit):
+            gl.build_letter_document({"personal_info": {}}, "fr")
+
+    def test_every_letter_json_builds(self):
+        for path in sorted((gc.PROJECT_ROOT / "data" / "letters").glob("*.json")):
+            data = json.loads(path.read_text(encoding="utf-8"))
+            for lang in data.get("letters", {}):
+                with self.subTest(letter=path.name, lang=lang):
+                    self.assertIn("\\begin{document}", gl.build_letter_document(data, lang))
+
+
+class TailoredProfileTests(unittest.TestCase):
+    def test_every_tailored_profile_builds(self):
+        for path in sorted((gc.PROJECT_ROOT / "data" / "tailored").glob("*.json")):
+            data = json.loads(path.read_text(encoding="utf-8"))
+            with self.subTest(profile=path.name):
+                self.assertIsInstance(data, dict, "tailored/ must only hold profiles; skill lists go in data/skills/")
+                for lang in ("fr", "en"):
+                    err = io.StringIO()
+                    with redirect_stderr(err):
+                        self.assertIn("\\begin{document}", gc.build_latex_document(data, "tailored", lang))
 
 
 if __name__ == "__main__":

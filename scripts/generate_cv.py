@@ -67,6 +67,16 @@ def escape_plain(text: str) -> str:
     return escaped.replace("ff", r"f\hspace{0pt}f")
 
 
+URL_REPLACEMENTS = {"\\": "/", "%": r"\%", "#": r"\#", "{": "%7B", "}": "%7D"}
+
+
+def escape_url(url: str) -> str:
+    """
+    Makes a URL safe inside \\href{...}: %, # and braces would otherwise break the build.
+    """
+    return "".join(URL_REPLACEMENTS.get(ch, ch) for ch in (url or ""))
+
+
 def escape_latex(text: str) -> str:
     """
     Escapes LaTeX special characters while preserving markdown bold (**bold**).
@@ -239,7 +249,7 @@ def build_latex_document(data: dict, track_name: str = "it_support", lang: str =
     link_items = []
     for l in links:
         l_name = escape_latex(l.get("name", ""))
-        l_url = l.get("url", "")
+        l_url = escape_url(l.get("url", ""))
         link_items.append(f"\\href{{{l_url}}}{{\\underline{{{l_name}}}}}")
     links_str = " $\\quad|\\quad$ ".join(link_items)
 
@@ -344,7 +354,7 @@ def build_latex_document(data: dict, track_name: str = "it_support", lang: str =
 
     escaped_subtitle = escape_latex(subtitle)
 
-    latex_code = f"""\\documentclass[letterpaper,9pt]{{article}}
+    latex_code = f"""\\documentclass[a4paper,9pt]{{article}}
 \\usepackage[utf8]{{inputenc}}
 \\usepackage[T1]{{fontenc}}
 \\usepackage{{latexsym}}
@@ -447,7 +457,7 @@ def build_latex_document(data: dict, track_name: str = "it_support", lang: str =
     \\small \\textbf{{\\color{{accent}} {escaped_subtitle}}} \\\\[3pt]
     \\footnotesize \\color{{greytext}}
     {escape_latex(phone)} $\\quad|\\quad$
-    \\href{{mailto:{email}}}{{\\underline{{{escape_latex(email)}}}}} $\\quad|\\quad$
+    \\href{{mailto:{escape_url(email)}}}{{\\underline{{{escape_latex(email)}}}}} $\\quad|\\quad$
     {escape_latex(location)} \\\\[2pt]
     {links_str}
 \\end{{center}}
@@ -502,7 +512,9 @@ def is_runnable(path: Path) -> bool:
     if not path.is_file() or not os.access(path, os.X_OK):
         return False
     if sys.platform == "win32":
-        return True
+        # A Unix symlink checked out on Windows becomes a small text file named "tectonic";
+        # only real Windows executables can be launched.
+        return path.suffix.lower() in (".exe", ".bat", ".cmd", ".com")
     # A Windows binary copied into a Unix checkout is present but unusable.
     with path.open("rb") as handle:
         return handle.read(2) != b"MZ"
@@ -629,9 +641,9 @@ def pdf_page_count(path: Path) -> int:
     return 0
 
 
-def assert_single_page_cv(pdf_path: Path) -> bool:
+def assert_single_page_cv(pdf_path: Path, kind: str = "CV") -> bool:
     """
-    Enforces the project rule: every CV PDF must be exactly one page.
+    Enforces the project rule: every CV (and cover letter) PDF must be exactly one page.
     """
     try:
         pages = pdf_page_count(pdf_path)
@@ -648,7 +660,7 @@ def assert_single_page_cv(pdf_path: Path) -> bool:
         )
         return False
     print(
-        f"Error: CV must be exactly 1 page (got {pages}). "
+        f"Error: {kind} must be exactly 1 page (got {pages}). "
         "Trim experiences, bullets, projects or skills and rebuild. "
         "Use --allow-multipage only for debugging.",
         file=sys.stderr,
@@ -673,7 +685,7 @@ def add_compiler_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument(
         "--allow-multipage",
         action="store_true",
-        help="Debug only: allow CV PDFs longer than 1 page (default rejects them)",
+        help="Debug only: allow PDFs longer than 1 page (default rejects them)",
     )
 
 
@@ -723,8 +735,15 @@ def main():
         track_suffix = TRACK_LABELS[args.track]
         tex_filename = f"Mohamed_Amine_Nasfi_CV_{track_suffix}_{lang_suffix}.tex"
 
-    # Type-first layout: output/cv/<CV-name>/ for CVs, output/cover_letter/<name>/ for letters
-    cv_dir = outdir / "cv" / Path(tex_filename).stem
+    # Type-first layout: output/cv/<CV-name>/ for CVs, output/cover_letter/<name>/ for letters.
+    # Accept --outdir pointing at output/cv or an application folder without nesting another cv/<name>/.
+    stem = Path(tex_filename).stem
+    if outdir.name == "cv":
+        cv_dir = outdir / stem
+    elif outdir.parent.name == "cv":
+        cv_dir = outdir
+    else:
+        cv_dir = outdir / "cv" / stem
     cv_dir.mkdir(parents=True, exist_ok=True)
     tex_path = cv_dir / tex_filename
 
@@ -752,4 +771,4 @@ def main():
 
 
 if __name__ == "__main__":
-    exit(main())
+    sys.exit(main())

@@ -5,7 +5,15 @@ from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from generate_cv import add_compiler_arguments, compile_pdf, escape_latex, get_field, resolve_project_path
+from generate_cv import (
+    add_compiler_arguments,
+    assert_single_page_cv,
+    compile_pdf,
+    escape_latex,
+    escape_url,
+    get_field,
+    resolve_project_path,
+)
 
 MOIS_FR = ["janvier", "février", "mars", "avril", "mai", "juin",
            "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
@@ -103,7 +111,7 @@ def build_letter_document(data: dict, lang: str) -> str:
     \\small \\textbf{{\\color{{accent}} {subtitle}}} \\\\[3pt]
     \\footnotesize \\color{{greytext}}
     {phone} $\\;|\\;$
-    \\href{{mailto:{email}}}{{\\underline{{{escape_latex(email)}}}}} $\\;|\\;$
+    \\href{{mailto:{escape_url(email)}}}{{\\underline{{{escape_latex(email)}}}}} $\\;|\\;$
     {location}
 \\end{{center}}
 
@@ -171,10 +179,12 @@ def main():
         if not pdf_path.exists():
             print(f"Error: compiler reported success but {pdf_path} is missing.", file=sys.stderr)
             return 1
+        if not args.allow_multipage and not assert_single_page_cv(pdf_path, kind="Cover letter"):
+            return 1
         print(f"Generated PDF cover letter at: {pdf_path.resolve()}")
 
     return 0
 
 
 if __name__ == "__main__":
-    exit(main())
+    sys.exit(main())
