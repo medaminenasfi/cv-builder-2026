@@ -1,0 +1,104 @@
+{
+  "personal_info": {
+    "name": "Mohamed Amine Nasfi",
+    "phone": "+216 27 711 810",
+    "email": "medaminenasfy@gmail.com",
+    "location": { "en": "Gabes, Tunisia" },
+    "links": [
+      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/" },
+      { "name": "GitHub", "url": "https://github.com/medaminenasfi" },
+      { "name": "Portfolio", "url": "https://mohamedamine-portfolio.onrender.com" }
+    ]
+  },
+  "profiles": {
+    "tailored": {
+      "en": {
+        "subtitle": "Software Engineer | React · TypeScript · Node.js | APIs · PostgreSQL · Docker",
+        "summary": "Product-minded software engineer who owns features end to end, from requirements analysis and API design to production delivery. Delivered 4 client applications using React, Next.js, Node.js, PostgreSQL, Stripe, and Twilio, plus an Agile full-stack platform and a Windows rental-management ERP. Experienced with REST APIs, relational data modeling, Linux deployment, Docker, GitHub Actions, and automated testing. Bachelor in Information Systems (Highest Honors), based in Tunisia and motivated by Base360.ai's mission to automate real operational work; currently deepening expertise in Python/FastAPI, cloud architecture, and AI-powered workflows.",
+        "skills": [
+          { "category": "Application Engineering", "items": "JavaScript, TypeScript, React.js, Next.js, Node.js, Express.js, REST APIs." },
+          { "category": "Data & Integrations", "items": "PostgreSQL, MongoDB, SQL, SQLite, Stripe, Twilio, JWT, third-party API integration." },
+          { "category": "Automation & Product Delivery", "items": "Business requirements analysis, workflow automation, debugging, technical documentation, Agile/Scrum." },
+          { "category": "Cloud & DevOps", "items": "Docker, Linux VPS, Nginx, Git, GitHub Actions CI/CD, Postman." },
+          { "category": "Additional", "items": "Python, PyQt5, Flutter, Dart, HTML5, CSS3, automated testing." }
+        ]
+      }
+    }
+  },
+  "experiences": [
+    {
+      "id": "exp_freelance_fullstack",
+      "company": "",
+      "en": {
+        "title": "Full-Stack Software Engineer — Freelance (Remote)",
+        "location": "",
+        "dates": "Nov 2025 — Present",
+        "highlights": [
+          "Designed, built, and shipped 4 production client applications from requirements analysis to live release.",
+          "Engineered REST APIs and relational PostgreSQL data models, integrating Stripe payments and Twilio SMS OTP workflows.",
+          "Configured GitHub Actions CI/CD pipelines with automated testing before releases and maintained Docker/Linux production environments."
+        ]
+      }
+    },
+    {
+      "id": "exp_pfe",
+      "company": "Laghazala du Désert",
+      "en": {
+        "title": "Full-Stack Developer — Final Year Project",
+        "location": "Gabes, Tunisia",
+        "dates": "Feb 2025 — Jun 2025",
+        "highlights": [
+          "Developed a full-stack platform with React, Node.js, Express, MongoDB, third-party APIs, JWT authentication, and Agile sprint delivery."
+        ]
+      }
+    },
+    {
+      "id": "exp_gct",
+      "company": "Groupe Chimique Tunisien (GCT)",
+      "en": {
+        "title": "Web Developer — Intern",
+        "location": "Gabes, Tunisia",
+        "dates": "Jul 2024 — Aug 2024",
+        "highlights": [
+          "Engineered a PHP/SQL data-automation tool that reduced manual data-entry time by **70%** for a 5-person operational team.",
+          "Gathered business requirements and documented technical procedures and user guidance."
+        ]
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj_eventify",
+      "tech": "Node.js · PostgreSQL · React.js · Flutter · Stripe",
+      "en": {
+        "title": "Eventify — Event Ticketing & Booking Platform",
+        "description": "Web and mobile booking platform with REST APIs, PostgreSQL, JWT authentication, Twilio OTP, and Stripe payments."
+      }
+    },
+    {
+      "id": "proj_rental",
+      "tech": "Python · PyQt5 · SQLite · PyInstaller",
+      "en": {
+        "title": "Rental Management System — Windows Desktop ERP",
+        "description": "Offline-first rental-management ERP for contracts, billing, analytics, and automated data backups."
+      }
+    }
+  ],
+  "education": [
+    {
+      "institution": "ESSAT Gabès",
+      "en": {
+        "degree": "Bachelor in Information Systems — Highest Honors",
+        "dates": "2022 — 2025",
+        "location": "Gabes, Tunisia"
+      }
+    }
+  ],
+  "languages": {
+    "en": [
+      { "name": "French", "level": "Professional Working" },
+      { "name": "English", "level": "Professional Working" },
+      { "name": "Arabic", "level": "Native" }
+    ]
+  }
+}

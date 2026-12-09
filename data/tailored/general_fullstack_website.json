@@ -1,0 +1,110 @@
+{
+  "personal_info": {
+    "name": "Mohamed Amine Nasfi",
+    "phone": "+216 27 711 810",
+    "email": "medaminenasfy@gmail.com",
+    "location": {
+      "en": "Gabes, Tunisia"
+    },
+    "links": [
+      { "name": "linkedin.com/in/mohamed-amine-nasfi", "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/" },
+      { "name": "github.com/medaminenasfi", "url": "https://github.com/medaminenasfi" },
+      { "name": "mohamedamine-portfolio.onrender.com", "url": "https://mohamedamine-portfolio.onrender.com" }
+    ]
+  },
+  "profiles": {
+    "tailored": {
+      "en": {
+        "subtitle": "Full-Stack Software Engineer | React · Next.js · TypeScript · Node.js | Flutter · Python · DevOps",
+        "summary": "Full-stack software engineer who owns products from requirements analysis to production: REST APIs, React.js/Next.js interfaces, PostgreSQL/MongoDB data models, and Linux deployment. Delivered 4 freelance client applications (Stripe, Twilio OTP, JWT) plus an Agile team platform, a Flutter mobile client, and a Windows desktop ERP. Works with TypeScript, NestJS, Docker, Nginx, GitHub Actions CI/CD, and generative coding tools (Claude, Cursor, GitHub Copilot). Bachelor in Information Systems (Highest Honors); bilingual French-English.",
+        "skills": [
+          { "category": "Languages", "items": "JavaScript (ES6+), TypeScript, Python, PHP, Dart, HTML5, CSS3, SQL, Bash." },
+          { "category": "Front-End", "items": "React.js, Next.js, Tailwind CSS, Material Design, Redux." },
+          { "category": "Back-End & APIs", "items": "Node.js, Express.js, NestJS, REST APIs, Webhooks, JWT, OAuth, Stripe, Twilio, Nodemailer; Laravel/PHP (academic)." },
+          { "category": "Data", "items": "PostgreSQL, MongoDB, SQLite, MySQL, relational modeling, SQL queries." },
+          { "category": "Mobile & Desktop", "items": "Flutter, Dart, Android/iOS, PyQt5, PyInstaller, Windows desktop (offline-first)." },
+          { "category": "DevOps & Cloud", "items": "Git, GitHub, GitHub Actions (CI/CD), Docker, Docker Compose, Nginx, Linux (Ubuntu, Debian), VPS (OVH, Contabo, DigitalOcean), Render, Vercel, SSL/TLS Let's Encrypt, VirtualBox, Postman." },
+          { "category": "Quality & AI tools", "items": "Automated testing, debugging, technical documentation, Agile/Scrum; Claude, Cursor, GitHub Copilot." }
+        ]
+      },
+      "experience_ids": ["exp_freelance_fullstack", "exp_pfe", "exp_gct"],
+      "project_ids": ["proj_eventify", "proj_applyflow"]
+    }
+  },
+  "experiences": [
+    {
+      "id": "exp_freelance_fullstack",
+      "company": "Freelance",
+      "en": {
+        "title": "Full-Stack Software Engineer",
+        "location": "Remote",
+        "dates": "Nov 2025 -- Present",
+        "highlights": [
+          "Designed and shipped 4 production client applications (React.js, Next.js, Node.js, Express.js, TypeScript, PostgreSQL) from specification to live release.",
+          "Engineered REST APIs with JWT authentication, Stripe payments, Twilio SMS OTP, and webhook handling.",
+          "Deployed Linux VPS stacks with Docker, Nginx, SSL/TLS, and GitHub Actions CI/CD running automated tests before each release."
+        ]
+      }
+    },
+    {
+      "id": "exp_pfe",
+      "company": "Laghazala du Désert",
+      "en": {
+        "title": "Full-Stack Developer --- Final Year Project (PFE)",
+        "location": "Gabes, Tunisia",
+        "dates": "Feb 2025 -- Jun 2025",
+        "highlights": [
+          "Developed a MERN tourism platform (React.js, Node.js, Express.js, MongoDB) with JWT, SSL, Leaflet mapping, Socket.io chat, and third-party APIs, delivered in Agile sprints."
+        ]
+      }
+    },
+    {
+      "id": "exp_gct",
+      "company": "Groupe Chimique Tunisien (GCT)",
+      "en": {
+        "title": "Web Developer --- Intern",
+        "location": "Gabes, Tunisia",
+        "dates": "Jul 2024 -- Aug 2024",
+        "highlights": [
+          "Engineered an internal PHP/SQL data-automation tool that reduced manual data-entry time by **70%** for a 5-person operational team.",
+          "Gathered business requirements and authored technical documentation and user guides."
+        ]
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj_eventify",
+      "tech": "Node.js · PostgreSQL · React.js · Flutter · Stripe · Twilio",
+      "en": {
+        "title": "Eventify --- Event Ticketing (Web + Mobile)",
+        "description": "Full-stack booking platform with Stripe payments, Twilio OTP, JWT, email notifications, and a synced Flutter iOS/Android client."
+      }
+    },
+    {
+      "id": "proj_applyflow",
+      "tech": "Next.js · NestJS · TypeScript · MongoDB · Stripe",
+      "en": {
+        "title": "ApplyFlow --- Job Tracker & Chrome Extension",
+        "description": "Kanban application tracker with multi-resume storage and a Manifest V3 Chrome extension that autofills job forms from saved profile data."
+      }
+    }
+  ],
+  "education": [
+    {
+      "institution": "ESSAT Gabès",
+      "en": {
+        "degree": "Bachelor in Information Systems --- Highest Honors (Mention Très Bien)",
+        "dates": "2022 -- 2025",
+        "location": "Gabes, Tunisia"
+      }
+    }
+  ],
+  "languages": {
+    "en": [
+      { "name": "French", "level": "Professional Working (TCF TP B2)" },
+      { "name": "English", "level": "Professional Working" },
+      { "name": "Arabic", "level": "Native" }
+    ]
+  }
+}

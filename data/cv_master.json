@@ -271,6 +271,18 @@
       }
     },
     {
+      "id": "proj_ais",
+      "tech": "B2B · Medical Technology",
+      "fr": {
+        "title": "AIS --- Solution B2B Médicale",
+        "description": "Projet freelance B2B réalisé pour Advanced Implant Services, représentant exclusif des implants OSSTEM en Tunisie."
+      },
+      "en": {
+        "title": "AIS --- B2B Medical Services",
+        "description": "Freelance B2B project for Advanced Implant Services, the exclusive OSSTEM implant representative in Tunisia."
+      }
+    },
+    {
       "id": "proj_rental",
       "tech": "Python · PyQt5 · SQLite · PyInstaller",
       "fr": {
