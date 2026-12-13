@@ -1,0 +1,3 @@
+{"status": "success", "result": {"projects": [
+ {"id": 40000001, "title": "Build a booking website with React and Node.js", "seo_url": "react-js/build-booking-website-40000001", "currency": {"code": "USD"}, "description": "Need a React front end and Node.js/Express API with Stripe payments.", "type": "fixed", "budget": {"minimum": 250, "maximum": 750}, "time_submitted": 1765400000, "jobs": [{"name": "React.js"}, {"name": "Node.js"}]}
+], "total_count": 1}}

@@ -1,0 +1,3 @@
+{"apiVersion": "2", "jobCount": 1, "jobs": [
+ {"id": 120001, "url": "https://jobicy.com/jobs/120001-web-developer", "jobSlug": "120001-web-developer", "jobTitle": "Web Developer (React &amp; Node.js)", "companyName": "Kinetica", "jobIndustry": ["Programming"], "jobType": ["full-time"], "jobGeo": "EMEA", "jobLevel": "Any", "jobExcerpt": "React and Node.js", "jobDescription": "<p>Work on our React and Node.js product. PostgreSQL, Docker.</p>", "pubDate": "2026-12-08 10:00:00", "salaryMin": 30000, "salaryMax": 45000, "salaryCurrency": "EUR", "salaryPeriod": "annual"}
+]}
