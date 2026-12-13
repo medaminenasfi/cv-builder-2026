@@ -1,17 +1,9 @@
 {
   "personal_info": {
-    "name": "Mohamed Amine Nasfi",
-    "phone": "+216 27 711 810",
-    "email": "medaminenasfy@gmail.com",
     "location": {
       "fr": "Gabès, Tunisie — mobilité nationale",
       "en": "Gabes, Tunisia — nationwide mobility"
-    },
-    "links": [
-      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/" },
-      { "name": "GitHub", "url": "https://github.com/medaminenasfi" },
-      { "name": "Portfolio", "url": "https://mohamedamine-dev.onrender.com" }
-    ]
+    }
   },
   "profiles": {
     "tailored": {
@@ -19,17 +11,46 @@
         "subtitle": "Technicien Support & Maintenance Informatique | Installation & Dépannage Matériel | Permis B · Mobile Sousse / Sahel",
         "summary": "Technicien informatique de terrain : diagnostic de pannes matérielles et logicielles, montage et mise en service de postes de travail, installation de périphériques et déploiement d'équipements sur site. J'ai réalisé de bout en bout l'installation d'un système de vidéosurveillance (câblage Ethernet, adressage IP, configuration routeur, accès distant sécurisé) et j'assure au quotidien le support d'utilisateurs non techniques avec suivi documenté des interventions. Licence en Systèmes d'Information (mention Très Bien), au-delà du Bac+2 demandé ; Permis B et disponible pour la région du Sahel avec déplacements réguliers sur les sites clients. Rigoureux, autonome, sens du service client et du reporting.",
         "skills": [
-          { "category": "Maintenance & Dépannage", "items": "Diagnostic de pannes matérielles et logicielles, montage et mise en service de postes de travail, remplacement de composants, maintenance préventive et corrective, installation de périphériques." },
-          { "category": "Installation sur Site", "items": "Câblage Ethernet, adressage IP, configuration routeur et pare-feu, installation de caméras IP et enregistreur avec accès distant sécurisé, déploiement de postes clients." },
-          { "category": "Support Technique & Relation Client", "items": "Support technique de proximité et à distance pour des utilisateurs non techniques, suivi documenté des interventions, comptes rendus d'activité, formation à l'usage des outils." },
-          { "category": "Systèmes", "items": "Windows (installation, configuration, dépannage), Linux (ligne de commande, administration serveur : VPS, Docker, Nginx)." },
-          { "category": "Réseau", "items": "TCP/IP, adressage et sous-réseaux, DNS/DHCP, VPN, SSL, diagnostic de connectivité et dépannage réseau." },
-          { "category": "Outils", "items": "Suite bureautique (Word, Excel), documentation technique, Git, Postman, Python (automatisation de tâches)." },
-          { "category": "Mobilité", "items": "Permis B ; disponible pour Sousse et la région du Sahel, déplacements sur sites clients." }
+          {
+            "category": "Maintenance & Dépannage",
+            "items": "Diagnostic de pannes matérielles et logicielles, montage et mise en service de postes de travail, remplacement de composants, maintenance préventive et corrective, installation de périphériques."
+          },
+          {
+            "category": "Installation sur Site",
+            "items": "Câblage Ethernet, adressage IP, configuration routeur et pare-feu, installation de caméras IP et enregistreur avec accès distant sécurisé, déploiement de postes clients."
+          },
+          {
+            "category": "Support Technique & Relation Client",
+            "items": "Support technique de proximité et à distance pour des utilisateurs non techniques, suivi documenté des interventions, comptes rendus d'activité, formation à l'usage des outils."
+          },
+          {
+            "category": "Systèmes",
+            "items": "Windows (installation, configuration, dépannage), Linux (ligne de commande, administration serveur : VPS, Docker, Nginx)."
+          },
+          {
+            "category": "Réseau",
+            "items": "TCP/IP, adressage et sous-réseaux, DNS/DHCP, VPN, SSL, diagnostic de connectivité et dépannage réseau."
+          },
+          {
+            "category": "Outils",
+            "items": "Suite bureautique (Word, Excel), documentation technique, Git, Postman, Python (automatisation de tâches)."
+          },
+          {
+            "category": "Mobilité",
+            "items": "Permis B ; disponible pour Sousse et la région du Sahel, déplacements sur sites clients."
+          }
         ]
       },
-      "experience_ids": ["exp_ortho", "exp_freelance_web", "exp_gct"],
-      "project_ids": ["proj_rental", "proj_eventify"]
+      "experience_ids": [
+        "exp_ortho",
+        "exp_freelance_web",
+        "exp_gct"
+      ],
+      "project_ids": [
+        "proj_rental",
+        "proj_eventify"
+      ],
+      "show_certifications": "no"
     }
   },
   "experiences": [
@@ -130,26 +151,20 @@
       }
     }
   ],
-  "education": [
-    {
-      "institution": "ESSAT Gabès",
-      "fr": {
-        "degree": "Licence en Systèmes d'Information --- Mention Très Bien",
-        "dates": "2022 -- 2025",
-        "location": "Gabès, Tunisie"
-      },
-      "en": {
-        "degree": "Bachelor in Information Systems --- Highest Honors (Mention Très Bien)",
-        "dates": "2022 -- 2025",
-        "location": "Gabes, Tunisia"
-      }
-    }
-  ],
   "languages": {
     "fr": [
-      { "name": "Français", "level": "Courant / Professionnel" },
-      { "name": "Anglais", "level": "Professionnel" },
-      { "name": "Arabe", "level": "Langue maternelle" }
+      {
+        "name": "Français",
+        "level": "Courant / Professionnel"
+      },
+      {
+        "name": "Anglais",
+        "level": "Professionnel"
+      },
+      {
+        "name": "Arabe",
+        "level": "Langue maternelle"
+      }
     ]
   }
 }

@@ -1,17 +1,9 @@
 {
   "personal_info": {
-    "name": "Mohamed Amine Nasfi",
-    "phone": "+216 27 711 810",
-    "email": "medaminenasfy@gmail.com",
     "location": {
       "fr": "Gabès, Tunisie (Mobile — Ouverture Lyon)",
       "en": "Gabes, Tunisia (Mobile — Open to Lyon)"
-    },
-    "links": [
-      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/" },
-      { "name": "GitHub", "url": "https://github.com/medaminenasfi" },
-      { "name": "Portfolio", "url": "https://mohamedamine-dev.onrender.com" }
-    ]
+    }
   },
   "profiles": {
     "tailored": {
@@ -19,15 +11,39 @@
         "subtitle": "Développeur Junior | SQL · Web (HTML/CSS/JS) | Automatisation de Processus | Support L2",
         "summary": "Développeur junior diplômé d'une Licence en Systèmes d'Information (Mention Très Bien), avec une première expérience concrète de transformation digitale : conception d'un outil d'automatisation de flux de données (SQL, PHP) réduisant de **70%** le temps de traitement d'une équipe opérationnelle en environnement industriel. Solides bases en développement web (HTML/CSS/JavaScript, React, Node.js) et en SQL (modélisation, requêtes complexes), complétées par une expérience de support utilisateurs L1/L2 et de maintenance de postes Windows. Curieux des écosystèmes Microsoft (M365 au quotidien) et de la veille technologique, avec une montée en compétence rapide visée sur la Power Platform (low-code). Autonome, rigoureux, apprecié pour son relationnel avec les utilisateurs métier.",
         "skills": [
-          { "category": "Développement Web", "items": "JavaScript (ES6+), HTML5, CSS3, React.js, Node.js, PHP." },
-          { "category": "Données & Automatisation", "items": "SQL (PostgreSQL : modélisation, requêtes complexes), automatisation de flux métier, API REST, webhooks." },
-          { "category": "Écosystème Microsoft", "items": "M365 (usage quotidien), SharePoint (intégration), montée en compétence rapide visée sur Power Apps / Power Automate / Power BI." },
-          { "category": "Support & Exploitation", "items": "Support utilisateurs L1/L2, diagnostic matériel/logiciel, maintenance Windows, formation des utilisateurs." },
-          { "category": "Qualité & Outils", "items": "Git, GitHub, tests, CI/CD (GitHub Actions), documentation, veille technologique (Microsoft & GenAI)." }
+          {
+            "category": "Développement Web",
+            "items": "JavaScript (ES6+), HTML5, CSS3, React.js, Node.js, PHP."
+          },
+          {
+            "category": "Données & Automatisation",
+            "items": "SQL (PostgreSQL : modélisation, requêtes complexes), automatisation de flux métier, API REST, webhooks."
+          },
+          {
+            "category": "Écosystème Microsoft",
+            "items": "M365 (usage quotidien), SharePoint (intégration), montée en compétence rapide visée sur Power Apps / Power Automate / Power BI."
+          },
+          {
+            "category": "Support & Exploitation",
+            "items": "Support utilisateurs L1/L2, diagnostic matériel/logiciel, maintenance Windows, formation des utilisateurs."
+          },
+          {
+            "category": "Qualité & Outils",
+            "items": "Git, GitHub, tests, CI/CD (GitHub Actions), documentation, veille technologique (Microsoft & GenAI)."
+          }
         ]
       },
-      "experience_ids": ["exp_freelance_fullstack", "exp_ortho", "exp_gct"],
-      "project_ids": ["proj_eventify", "proj_applyflow", "proj_realestate"]
+      "experience_ids": [
+        "exp_freelance_fullstack",
+        "exp_ortho",
+        "exp_gct"
+      ],
+      "project_ids": [
+        "proj_eventify",
+        "proj_applyflow",
+        "proj_realestate"
+      ],
+      "show_certifications": "no"
     }
   },
   "experiences": [
@@ -111,9 +127,18 @@
   ],
   "languages": {
     "fr": [
-      { "name": "Français", "level": "Courant / Professionnel" },
-      { "name": "Anglais", "level": "Professionnel" },
-      { "name": "Arabe", "level": "Langue maternelle" }
+      {
+        "name": "Français",
+        "level": "Courant / Professionnel"
+      },
+      {
+        "name": "Anglais",
+        "level": "Professionnel"
+      },
+      {
+        "name": "Arabe",
+        "level": "Langue maternelle"
+      }
     ]
   }
 }

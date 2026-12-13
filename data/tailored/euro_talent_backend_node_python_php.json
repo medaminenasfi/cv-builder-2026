@@ -1,14 +1,8 @@
 {
   "personal_info": {
-    "name": "Mohamed Amine Nasfi",
-    "phone": "+216 27 711 810",
-    "email": "medaminenasfy@gmail.com",
-    "location": { "fr": "Gabès, Tunisie" },
-    "links": [
-      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/" },
-      { "name": "GitHub", "url": "https://github.com/medaminenasfi" },
-      { "name": "Portfolio", "url": "https://mohamedamine-dev.onrender.com" }
-    ]
+    "location": {
+      "fr": "Gabès, Tunisie"
+    }
   },
   "profiles": {
     "tailored": {
@@ -16,13 +10,39 @@
         "subtitle": "Développeur Back-End | Node.js · Python · PHP | API REST · SQL · Git",
         "summary": "Développeur back-end orienté conception de services et d'API fiables, avec une expérience en Node.js, Python, PHP, SQL et intégration de services tiers. A livré 4 applications clientes de l'analyse des besoins à la mise en production, conçu des API REST et développé un outil PHP/SQL ayant réduit la saisie manuelle de 70%. Habitué aux bases relationnelles, aux tests, à la documentation technique et au déploiement Linux avec Docker et CI/CD. Diplômé en Systèmes d'Information (Mention Très Bien), autonome, rigoureux et à l'aise dans des contextes internationaux.",
         "skills": [
-          { "category": "Back-End", "items": "Node.js, Express.js, Python, PHP, API REST, conception orientée objet, intégration de services tiers." },
-          { "category": "Bases de Données", "items": "SQL, PostgreSQL, SQLite, MongoDB, modélisation relationnelle, requêtes et validation des données." },
-          { "category": "Sécurité & Qualité", "items": "JWT, Stripe, Twilio, tests automatisés, débogage, maintenance corrective, documentation technique." },
-          { "category": "DevOps", "items": "Git, GitHub, GitHub Actions, Docker, Linux VPS, Nginx, Postman." },
-          { "category": "Front-End complémentaire", "items": "React.js, Next.js, Flutter, Dart, JavaScript, TypeScript, HTML5, CSS3." }
+          {
+            "category": "Back-End",
+            "items": "Node.js, Express.js, Python, PHP, API REST, conception orientée objet, intégration de services tiers."
+          },
+          {
+            "category": "Bases de Données",
+            "items": "SQL, PostgreSQL, SQLite, MongoDB, modélisation relationnelle, requêtes et validation des données."
+          },
+          {
+            "category": "Sécurité & Qualité",
+            "items": "JWT, Stripe, Twilio, tests automatisés, débogage, maintenance corrective, documentation technique."
+          },
+          {
+            "category": "DevOps",
+            "items": "Git, GitHub, GitHub Actions, Docker, Linux VPS, Nginx, Postman."
+          },
+          {
+            "category": "Front-End complémentaire",
+            "items": "React.js, Next.js, Flutter, Dart, JavaScript, TypeScript, HTML5, CSS3."
+          }
         ]
-      }
+      },
+      "experience_ids": [
+        "exp_freelance_fullstack",
+        "exp_pfe",
+        "exp_gct"
+      ],
+      "project_ids": [
+        "proj_eventify",
+        "proj_applyflow",
+        "proj_rental"
+      ],
+      "show_certifications": "no"
     }
   },
   "experiences": [
@@ -104,9 +124,18 @@
   ],
   "languages": {
     "fr": [
-      { "name": "Français", "level": "Professionnel" },
-      { "name": "Anglais", "level": "Professionnel" },
-      { "name": "Arabe", "level": "Langue maternelle" }
+      {
+        "name": "Français",
+        "level": "Professionnel"
+      },
+      {
+        "name": "Anglais",
+        "level": "Professionnel"
+      },
+      {
+        "name": "Arabe",
+        "level": "Langue maternelle"
+      }
     ]
   }
 }

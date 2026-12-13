@@ -1,14 +1,8 @@
 {
   "personal_info": {
-    "name": "Mohamed Amine Nasfi",
-    "phone": "+216 27 711 810",
-    "email": "medaminenasfy@gmail.com",
-    "location": { "fr": "Gabès, Tunisie" },
-    "links": [
-      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/" },
-      { "name": "GitHub", "url": "https://github.com/medaminenasfi" },
-      { "name": "Portfolio", "url": "https://mohamedamine-dev.onrender.com" }
-    ]
+    "location": {
+      "fr": "Gabès, Tunisie"
+    }
   },
   "profiles": {
     "tailored": {
@@ -16,14 +10,42 @@
         "subtitle": "Développeur Mobile | Flutter · Dart · API REST | React.js · iOS/Android",
         "summary": "Développeur logiciel orienté applications mobiles multiplateformes, avec une expérience en Flutter, Dart, React.js, API REST et intégration de services tiers. A développé Eventify, une plateforme web et mobile intégrant authentification JWT, OTP Twilio et paiement Stripe, et livré 4 applications clientes de l'analyse des besoins à la mise en production. Habitué aux tests, au débogage, à Git et à la maintenance d'applications métier. Diplômé en Systèmes d'Information (Mention Très Bien), autonome et motivé pour approfondir React Native et contribuer à des projets mobiles internationaux.",
         "skills": [
-          { "category": "Mobile", "items": "Flutter, Dart, applications iOS/Android, Material Design, développement multiplateforme." },
-          { "category": "Front-End", "items": "React.js, Next.js, JavaScript, TypeScript, HTML5, CSS3." },
-          { "category": "API & Intégrations", "items": "API REST, JWT, Stripe, Twilio, intégration de services tiers, consommation d'API." },
-          { "category": "Données", "items": "PostgreSQL, SQLite, MongoDB, SQL, modélisation et requêtes relationnelles." },
-          { "category": "Qualité & Outils", "items": "Tests automatisés, débogage, maintenance corrective, Git, GitHub, Postman." },
-          { "category": "Déploiement", "items": "Docker, Linux VPS, Nginx, GitHub Actions CI/CD." }
+          {
+            "category": "Mobile",
+            "items": "Flutter, Dart, applications iOS/Android, Material Design, développement multiplateforme."
+          },
+          {
+            "category": "Front-End",
+            "items": "React.js, Next.js, JavaScript, TypeScript, HTML5, CSS3."
+          },
+          {
+            "category": "API & Intégrations",
+            "items": "API REST, JWT, Stripe, Twilio, intégration de services tiers, consommation d'API."
+          },
+          {
+            "category": "Données",
+            "items": "PostgreSQL, SQLite, MongoDB, SQL, modélisation et requêtes relationnelles."
+          },
+          {
+            "category": "Qualité & Outils",
+            "items": "Tests automatisés, débogage, maintenance corrective, Git, GitHub, Postman."
+          },
+          {
+            "category": "Déploiement",
+            "items": "Docker, Linux VPS, Nginx, GitHub Actions CI/CD."
+          }
         ]
-      }
+      },
+      "experience_ids": [
+        "exp_freelance_fullstack",
+        "exp_pfe",
+        "exp_gct"
+      ],
+      "project_ids": [
+        "proj_eventify",
+        "proj_applyflow"
+      ],
+      "show_certifications": "no"
     }
   },
   "experiences": [
@@ -97,9 +119,18 @@
   ],
   "languages": {
     "fr": [
-      { "name": "Français", "level": "Professionnel" },
-      { "name": "Anglais", "level": "Professionnel" },
-      { "name": "Arabe", "level": "Langue maternelle" }
+      {
+        "name": "Français",
+        "level": "Professionnel"
+      },
+      {
+        "name": "Anglais",
+        "level": "Professionnel"
+      },
+      {
+        "name": "Arabe",
+        "level": "Langue maternelle"
+      }
     ]
   }
 }

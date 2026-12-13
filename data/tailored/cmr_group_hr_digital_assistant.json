@@ -1,16 +1,8 @@
 {
   "personal_info": {
-    "name": "Mohamed Amine Nasfi",
-    "phone": "+216 27 711 810",
-    "email": "medaminenasfy@gmail.com",
     "location": {
       "fr": "Gabès, Tunisie — mobilité nationale"
-    },
-    "links": [
-      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/" },
-      { "name": "GitHub", "url": "https://github.com/medaminenasfi" },
-      { "name": "Portfolio", "url": "https://mohamedamine-dev.onrender.com" }
-    ]
+    }
   },
   "profiles": {
     "tailored": {
@@ -18,14 +10,43 @@
         "subtitle": "Assistant Digital RH Junior | Automatisation · Data · E-learning | Outils digitaux",
         "summary": "Jeune diplômé en Systèmes d'Information (Mention Très Bien), avec une première expérience en digitalisation, automatisation de données et accompagnement des utilisateurs. A développé un outil PHP/SQL réduisant de **70%** le temps de saisie d'une équipe opérationnelle, puis livré des applications web et des tableaux de bord intégrant des indicateurs métier. À l'aise avec l'analyse des besoins, la documentation, la création de supports et la prise en main rapide de nouveaux outils digitaux ; intérêt marqué pour le Digital HR, le Learning et l'IA générative.",
         "skills": [
-          { "category": "Digitalisation & Automatisation", "items": "Automatisation de processus, formulaires et workflows, collecte et fiabilisation des données, API REST, reporting." },
-          { "category": "Data & KPI", "items": "SQL, PostgreSQL, SQLite, modélisation de données, tableaux de bord, analyse et suivi d'indicateurs." },
-          { "category": "Outils digitaux", "items": "Excel API, Word, PowerPoint, GitHub Projects, outils collaboratifs, veille technologique et IA générative." },
-          { "category": "Supports & Accompagnement", "items": "Documentation technique, guides utilisateurs, supports de présentation, formation et assistance d'utilisateurs non-techniques." },
-          { "category": "Développement", "items": "PHP, JavaScript, HTML5, CSS3, React.js, Node.js, Python, intégration d'API." },
-          { "category": "Méthodes", "items": "Analyse des besoins, tests, résolution de problèmes, Agile Scrum, gestion de projet et travail pluridisciplinaire." }
+          {
+            "category": "Digitalisation & Automatisation",
+            "items": "Automatisation de processus, formulaires et workflows, collecte et fiabilisation des données, API REST, reporting."
+          },
+          {
+            "category": "Data & KPI",
+            "items": "SQL, PostgreSQL, SQLite, modélisation de données, tableaux de bord, analyse et suivi d'indicateurs."
+          },
+          {
+            "category": "Outils digitaux",
+            "items": "Excel API, Word, PowerPoint, GitHub Projects, outils collaboratifs, veille technologique et IA générative."
+          },
+          {
+            "category": "Supports & Accompagnement",
+            "items": "Documentation technique, guides utilisateurs, supports de présentation, formation et assistance d'utilisateurs non-techniques."
+          },
+          {
+            "category": "Développement",
+            "items": "PHP, JavaScript, HTML5, CSS3, React.js, Node.js, Python, intégration d'API."
+          },
+          {
+            "category": "Méthodes",
+            "items": "Analyse des besoins, tests, résolution de problèmes, Agile Scrum, gestion de projet et travail pluridisciplinaire."
+          }
         ]
-      }
+      },
+      "experience_ids": [
+        "exp_freelance_fullstack",
+        "exp_gct",
+        "exp_ortho"
+      ],
+      "project_ids": [
+        "proj_realestate",
+        "proj_applyflow",
+        "proj_rental"
+      ],
+      "show_certifications": "no"
     }
   },
   "experiences": [
@@ -110,9 +131,18 @@
   ],
   "languages": {
     "fr": [
-      { "name": "Français", "level": "Professionnel" },
-      { "name": "Anglais", "level": "Professionnel" },
-      { "name": "Arabe", "level": "Langue maternelle" }
+      {
+        "name": "Français",
+        "level": "Professionnel"
+      },
+      {
+        "name": "Anglais",
+        "level": "Professionnel"
+      },
+      {
+        "name": "Arabe",
+        "level": "Langue maternelle"
+      }
     ]
   }
 }

@@ -16,9 +16,12 @@ import argparse
 import sys
 import unicodedata
 import zlib
+import copy
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import profile_md  # noqa: E402  (MASTER_PROFILE.md reader)
 
 # Track key -> filename fragment used for default output names
 TRACK_LABELS = {"it_support": "IT_Support", "fullstack": "FullStack", "tailored": "Tailored"}
@@ -31,6 +34,7 @@ SECTION_TITLES = {
         "skills": "Compétences Techniques",
         "projects": "Projets",
         "education": "Formation",
+        "certifications": "Certifications",
         "languages": "Langues"
     },
     "en": {
@@ -39,6 +43,7 @@ SECTION_TITLES = {
         "skills": "Technical Skills",
         "projects": "Projects",
         "education": "Education",
+        "certifications": "Certifications",
         "languages": "Languages"
     }
 }
@@ -221,6 +226,48 @@ def apply_overrides(
     return warnings
 
 
+MASTER_INPUTS = {"MASTER_PROFILE.md", "cv_master.json"}
+RECORD_LISTS = ("experiences", "projects")
+
+
+def merge_profile(master: dict, overlay: dict) -> dict:
+    """
+    Lays a tailored file over the master profile. A tailored file only stores what differs
+    for one job: experiences/projects replace the master record with the same id (new ids
+    are added), each profile track replaces the master track, personal_info keys override
+    one by one, and any other section (education, languages, certifications) replaces the
+    master section whole.
+    """
+    merged = copy.deepcopy(master)
+    for key, value in overlay.items():
+        if key in RECORD_LISTS:
+            records = merged.setdefault(key, [])
+            index = {r.get("id"): i for i, r in enumerate(records)}
+            for rec in value:
+                if rec.get("id") in index:
+                    records[index[rec["id"]]] = copy.deepcopy(rec)
+                else:
+                    records.append(copy.deepcopy(rec))
+        elif key == "profiles":
+            merged.setdefault("profiles", {}).update(copy.deepcopy(value))
+        elif key == "personal_info":
+            merged.setdefault("personal_info", {}).update(copy.deepcopy(value))
+        else:
+            merged[key] = copy.deepcopy(value)
+    return merged
+
+
+def load_cv_data(input_arg: str = None) -> dict:
+    """Master profile from MASTER_PROFILE.md, with an optional tailored JSON laid over it."""
+    master = profile_md.load_master()
+    if not input_arg or Path(input_arg).name in MASTER_INPUTS:
+        return master
+    path = resolve_project_path(input_arg)
+    if not path.exists():
+        raise SystemExit(f"Error: Input file {path} does not exist.")
+    return merge_profile(master, json.loads(path.read_text(encoding="utf-8")))
+
+
 def build_latex_document(data: dict, track_name: str = "it_support", lang: str = "fr") -> str:
     """
     Renders the complete LaTeX document string from parsed JSON.
@@ -351,6 +398,23 @@ def build_latex_document(data: dict, track_name: str = "it_support", lang: str =
         l_level = escape_latex(l_entry.get("level", ""))
         lang_items.append(f"{l_name} ({l_level})")
     languages_str = " \\textperiodcentered{} ".join(lang_items)
+
+    # Format certifications (one compact line; a track hides it with show_certifications: no)
+    cert_data = data.get("certifications", {})
+    certs = cert_data.get(lang, cert_data.get("fr", [])) if isinstance(cert_data, dict) else cert_data
+    show_certs = str(track_data.get("show_certifications", "yes")).lower() not in ("no", "false", "0")
+    certifications_section = ""
+    if certs and show_certs:
+        certs_str = " \\textperiodcentered{} ".join(escape_latex(c) for c in certs)
+        certifications_section = f"""
+% ---------- CERTIFICATIONS ----------
+\\section{{{labels["certifications"]}}}
+\\begin{{itemize}}[leftmargin=0.18in, label={{}}, topsep=2pt, itemsep=1pt, parsep=0pt]
+\\footnotesize{{
+  \\item {certs_str}
+}}
+\\end{{itemize}}\\vspace{{-3pt}}
+"""
 
     escaped_subtitle = escape_latex(subtitle)
 
@@ -491,7 +555,7 @@ def build_latex_document(data: dict, track_name: str = "it_support", lang: str =
 \\resumeSubHeadingListStart
 {education_str}
 \\resumeSubHeadingListEnd\\vspace{{-1pt}}
-
+{certifications_section}
 % ---------- LANGUAGES ----------
 \\section{{{labels["languages"]}}}
 \\begin{{itemize}}[leftmargin=0.18in, label={{}}, topsep=2pt, itemsep=1pt, parsep=0pt]
@@ -691,7 +755,8 @@ def add_compiler_arguments(parser: argparse.ArgumentParser) -> None:
 
 def main():
     parser = argparse.ArgumentParser(description="Generate LaTeX and PDF CV from JSON data.")
-    parser.add_argument("--input", "-i", default="data/cv_master.json", help="Path to input JSON file")
+    parser.add_argument("--input", "-i", default=None,
+                        help="Tailored JSON laid over MASTER_PROFILE.md (default: the master profile alone)")
     parser.add_argument("--output", "-o", default=None, help="Name of output .tex file (saved into output/)")
     parser.add_argument("--track", "-t", default="it_support", choices=sorted(TRACK_LABELS), help="Profile track to render")
     parser.add_argument("--lang", "-l", default="fr", choices=["fr", "en"], help="Language: 'fr' or 'en'")
@@ -704,13 +769,14 @@ def main():
     add_compiler_arguments(parser)
     args = parser.parse_args()
 
-    input_path = resolve_project_path(args.input)
-    if not input_path.exists():
-        print(f"Error: Input file {input_path} does not exist.", file=sys.stderr)
+    try:
+        data = load_cv_data(args.input)
+    except profile_md.ProfileFormatError as exc:
+        print(f"Error in MASTER_PROFILE.md: {exc}", file=sys.stderr)
         return 1
-
-    with open(input_path, "r", encoding="utf-8") as f:
-        data = json.load(f)
+    except SystemExit as exc:
+        print(exc, file=sys.stderr)
+        return 1
 
     for warning in apply_overrides(
         data,

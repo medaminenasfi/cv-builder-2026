@@ -11,8 +11,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
 import generate_cv as gc
+import profile_md as pm
 
-MASTER = json.loads((gc.PROJECT_ROOT / "data" / "cv_master.json").read_text(encoding="utf-8"))
+MASTER = pm.load_master()
 
 
 class EscapeLatexTests(unittest.TestCase):
@@ -81,9 +82,10 @@ class DocumentBuildTests(unittest.TestCase):
 
     def test_project_section_is_rendered(self):
         doc = gc.build_latex_document(MASTER, "fullstack", "fr")
-        first_project = MASTER["projects"][0]
+        selected_id = MASTER["profiles"]["fullstack"]["project_ids"][0]
+        first_project = next(p for p in MASTER["projects"] if p["id"] == selected_id)
         self.assertIn("\\resumeProjectHeading", doc)
-        self.assertIn(first_project["fr"]["title"], doc)
+        self.assertIn(gc.escape_latex(first_project["fr"]["title"]), doc)
 
 
 class NamingTests(unittest.TestCase):
@@ -329,13 +331,85 @@ class CoverLetterTests(unittest.TestCase):
 class TailoredProfileTests(unittest.TestCase):
     def test_every_tailored_profile_builds(self):
         for path in sorted((gc.PROJECT_ROOT / "data" / "tailored").glob("*.json")):
-            data = json.loads(path.read_text(encoding="utf-8"))
+            overlay = json.loads(path.read_text(encoding="utf-8"))
             with self.subTest(profile=path.name):
-                self.assertIsInstance(data, dict, "tailored/ must only hold profiles; skill lists go in data/skills/")
+                self.assertIsInstance(overlay, dict, "tailored/ must only hold profiles; skill lists go in data/skills/")
+                data = gc.merge_profile(MASTER, overlay)
                 for lang in ("fr", "en"):
                     err = io.StringIO()
                     with redirect_stderr(err):
                         self.assertIn("\\begin{document}", gc.build_latex_document(data, "tailored", lang))
+
+
+
+
+class MasterProfileMarkdownTests(unittest.TestCase):
+    def test_master_profile_has_core_sections(self):
+        for key in ("personal_info", "experiences", "projects", "education", "languages", "profiles"):
+            self.assertIn(key, MASTER)
+
+    def test_track_ids_point_to_existing_records(self):
+        exp_ids = {e["id"] for e in MASTER["experiences"]}
+        proj_ids = {p["id"] for p in MASTER["projects"]}
+        for name, track in MASTER["profiles"].items():
+            with self.subTest(track=name):
+                self.assertTrue(set(track.get("experience_ids", [])) <= exp_ids)
+                self.assertTrue(set(track.get("project_ids", [])) <= proj_ids)
+
+    def test_markdown_round_trip_is_lossless(self):
+        text = pm.DATA_MARKER + "\n" + pm.render_profile_markdown(MASTER)
+        self.assertEqual(pm.parse_profile_markdown(text), MASTER)
+
+    def test_parser_reads_lists_pairs_ids_and_empty_values(self):
+        text = pm.DATA_MARKER + """
+## experiences
+### exp_a
+- company: ""
+- en.title: Dev: Senior
+- en.highlights:
+  - One
+  - Two
+## profiles
+### t
+- experience_ids: exp_a, exp_b
+- en.skills:
+  - Languages | Python, SQL
+"""
+        data = pm.parse_profile_markdown(text)
+        exp = data["experiences"][0]
+        self.assertEqual(exp["company"], "")
+        self.assertEqual(exp["en"]["title"], "Dev: Senior")
+        self.assertEqual(exp["en"]["highlights"], ["One", "Two"])
+        self.assertEqual(data["profiles"]["t"]["experience_ids"], ["exp_a", "exp_b"])
+        self.assertEqual(data["profiles"]["t"]["en"]["skills"], [{"category": "Languages", "items": "Python, SQL"}])
+
+    def test_parser_rejects_unknown_section(self):
+        with self.assertRaises(pm.ProfileFormatError):
+            pm.parse_profile_markdown(pm.DATA_MARKER + "\n## hobbies\n- a: b\n")
+
+    def test_json_copy_matches_master(self):
+        copy_path = gc.PROJECT_ROOT / "data" / "cv_master.json"
+        self.assertEqual(json.loads(copy_path.read_text(encoding="utf-8")), MASTER,
+                         "data/cv_master.json is stale: run python scripts/profile_md.py")
+
+
+class MergeProfileTests(unittest.TestCase):
+    def test_overlay_replaces_records_by_id_and_keeps_the_rest(self):
+        overlay = {"projects": [{"id": "proj_eventify", "tech": "X", "fr": {"title": "T", "description": "D"}}],
+                   "personal_info": {"location": {"fr": "Ailleurs", "en": "Elsewhere"}}}
+        merged = gc.merge_profile(MASTER, overlay)
+        by_id = {p["id"]: p for p in merged["projects"]}
+        self.assertEqual(by_id["proj_eventify"]["tech"], "X")
+        self.assertEqual(len(merged["projects"]), len(MASTER["projects"]))
+        self.assertEqual(merged["personal_info"]["email"], MASTER["personal_info"]["email"])
+        self.assertEqual(merged["personal_info"]["location"]["en"], "Elsewhere")
+        self.assertNotEqual(by_id["proj_eventify"], {p["id"]: p for p in MASTER["projects"]}["proj_eventify"])
+
+    def test_certifications_can_be_hidden_per_track(self):
+        data = json.loads(json.dumps(MASTER))
+        self.assertIn("Certifications", gc.build_latex_document(json.loads(json.dumps(data)), "fullstack", "en"))
+        data["profiles"]["fullstack"]["show_certifications"] = "no"
+        self.assertNotIn("CERTIFICATIONS", gc.build_latex_document(data, "fullstack", "en"))
 
 
 if __name__ == "__main__":

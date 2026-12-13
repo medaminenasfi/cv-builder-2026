@@ -1,25 +1,8 @@
 {
   "personal_info": {
-    "name": "Mohamed Amine Nasfi",
-    "phone": "+216 27 711 810",
-    "email": "medaminenasfy@gmail.com",
     "location": {
       "fr": "Gabès, Tunisie — mobilité nationale"
-    },
-    "links": [
-      {
-        "name": "LinkedIn",
-        "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/"
-      },
-      {
-        "name": "GitHub",
-        "url": "https://github.com/medaminenasfi"
-      },
-      {
-        "name": "Portfolio",
-        "url": "https://mohamedamine-dev.onrender.com"
-      }
-    ]
+    }
   },
   "profiles": {
     "tailored": {
@@ -55,7 +38,8 @@
         "exp_pfe",
         "exp_gct"
       ],
-      "project_ids": []
+      "project_ids": [],
+      "show_certifications": "no"
     }
   },
   "experiences": [

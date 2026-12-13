@@ -1,16 +1,22 @@
 {
   "personal_info": {
-    "name": "Mohamed Amine Nasfi",
-    "phone": "+216 27 711 810",
-    "email": "medaminenasfy@gmail.com",
     "location": {
       "fr": "Gabès, Tunisie — mobilité nationale",
       "en": "Gabes, Tunisia — nationwide mobility"
     },
     "links": [
-      { "name": "LinkedIn : linkedin.com/in/mohamed-amine-nasfi", "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/" },
-      { "name": "GitHub : github.com/medaminenasfi", "url": "https://github.com/medaminenasfi" },
-      { "name": "Portfolio : mohamedamine-dev.onrender.com", "url": "https://mohamedamine-dev.onrender.com" }
+      {
+        "name": "LinkedIn : linkedin.com/in/mohamed-amine-nasfi",
+        "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/"
+      },
+      {
+        "name": "GitHub : github.com/medaminenasfi",
+        "url": "https://github.com/medaminenasfi"
+      },
+      {
+        "name": "Portfolio : mohamedamine-dev.onrender.com",
+        "url": "https://mohamedamine-dev.onrender.com"
+      }
     ]
   },
   "profiles": {
@@ -19,16 +25,43 @@
         "subtitle": "Candidat en Master | Jeune diplômé en Informatique de Gestion",
         "summary": "Titulaire d'une Licence en Informatique de Gestion, candidat à l'intégration d'un Master afin d'approfondir ses compétences en systèmes d'information, développement et gestion des données. Expérience concrète en développement d'outils web, conception d'applications full-stack, support informatique et administration d'environnements Linux. Curieux, motivé et rigoureux, capable d'analyser un besoin, de mener un projet technique et de documenter une solution. Mention Très Bien, bon niveau en français et en anglais, permis B et mobilité sur le Grand Tunis.",
         "skills": [
-          { "category": "Gestion & Organisation", "items": "Suivi de dossiers, collecte et vérification de données, classement documentaire, respect des procédures, priorisation et reporting." },
-          { "category": "Bureautique & Outils", "items": "Microsoft Word, Excel, PowerPoint, e-mail, visioconférence, Trello et GitHub Projects." },
-          { "category": "Informatique & Développement", "items": "Windows, Linux, diagnostic de pannes, installation de logiciels et périphériques, bases de données SQL, documentation technique, JavaScript, React.js, Node.js, Python." },
-          { "category": "Outils & Méthodes", "items": "Git, GitHub, Docker, API REST, déploiement web, analyse des besoins et résolution de problèmes." },
-          { "category": "Profil académique", "items": "Motivation, curiosité, capacité d'apprentissage, esprit d'analyse, rigueur, autonomie et intérêt pour les nouvelles technologies." },
-          { "category": "Mobilité", "items": "Permis B, conduite régulière, mobile sur le Grand Tunis." }
+          {
+            "category": "Gestion & Organisation",
+            "items": "Suivi de dossiers, collecte et vérification de données, classement documentaire, respect des procédures, priorisation et reporting."
+          },
+          {
+            "category": "Bureautique & Outils",
+            "items": "Microsoft Word, Excel, PowerPoint, e-mail, visioconférence, Trello et GitHub Projects."
+          },
+          {
+            "category": "Informatique & Développement",
+            "items": "Windows, Linux, diagnostic de pannes, installation de logiciels et périphériques, bases de données SQL, documentation technique, JavaScript, React.js, Node.js, Python."
+          },
+          {
+            "category": "Outils & Méthodes",
+            "items": "Git, GitHub, Docker, API REST, déploiement web, analyse des besoins et résolution de problèmes."
+          },
+          {
+            "category": "Profil académique",
+            "items": "Motivation, curiosité, capacité d'apprentissage, esprit d'analyse, rigueur, autonomie et intérêt pour les nouvelles technologies."
+          },
+          {
+            "category": "Mobilité",
+            "items": "Permis B, conduite régulière, mobile sur le Grand Tunis."
+          }
         ]
       },
-      "experience_ids": ["exp_ortho", "exp_freelance_fullstack", "exp_pfe", "exp_gct"],
-      "project_ids": ["proj_rental", "proj_eventify"]
+      "experience_ids": [
+        "exp_ortho",
+        "exp_freelance_fullstack",
+        "exp_pfe",
+        "exp_gct"
+      ],
+      "project_ids": [
+        "proj_rental",
+        "proj_eventify"
+      ],
+      "show_certifications": "no"
     }
   },
   "experiences": [
@@ -145,9 +178,18 @@
   ],
   "languages": {
     "fr": [
-      { "name": "Français", "level": "Courant / Professionnel" },
-      { "name": "Arabe", "level": "Langue maternelle" },
-      { "name": "Anglais", "level": "Professionnel" }
+      {
+        "name": "Français",
+        "level": "Courant / Professionnel"
+      },
+      {
+        "name": "Arabe",
+        "level": "Langue maternelle"
+      },
+      {
+        "name": "Anglais",
+        "level": "Professionnel"
+      }
     ]
   }
 }

@@ -1,33 +1,44 @@
 {
-  "personal_info": {
-    "name": "Mohamed Amine Nasfi",
-    "phone": "+216 27 711 810",
-    "email": "medaminenasfy@gmail.com",
-    "location": {
-      "fr": "Gabès, Tunisie",
-      "en": "Gabes, Tunisia"
-    },
-    "links": [
-      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/" },
-      { "name": "GitHub", "url": "https://github.com/medaminenasfi" },
-      { "name": "Portfolio", "url": "https://mohamedamine-dev.onrender.com" }
-    ]
-  },
   "profiles": {
     "tailored": {
       "en": {
         "subtitle": "React.js Front-End Developer | TypeScript · Next.js · Tailwind | REST APIs & AI-Ready Automation | Professional English",
         "summary": "Front-end-focused developer with hands-on React.js delivery across four client web applications built end-to-end, from requirements to production. Strong JavaScript (ES6+) and React fundamentals — Hooks, component architecture, routing, and state management — combined with REST API integration experience across Stripe and Twilio. Works daily with TypeScript, Next.js, and Tailwind CSS, shipping reusable components, interactive dashboards, and automated CI/CD pipelines. Uses generative AI coding assistants in daily development and applies secure REST integration patterns ready for LLM/OpenAI-style APIs. Bachelor in Information Systems (Highest Honors); professional English.",
         "skills": [
-          { "category": "Front-End", "items": "React.js (Hooks, component architecture, routing, state management), Next.js, JavaScript (ES6+), TypeScript, HTML5, CSS3, Tailwind CSS, responsive UI, reusable component libraries." },
-          { "category": "API & Data", "items": "REST API integration, asynchronous data handling, JWT authentication, third-party services (Stripe payments, Twilio SMS OTP), secure API and data handling." },
-          { "category": "AI & Automation", "items": "Automation of forms and data workflows (Chrome MV3 extension, Python data harvesting), daily use of generative-AI coding assistants, REST integration patterns (auth, async, error handling) ready for LLM/OpenAI-style APIs." },
-          { "category": "DevOps & Tools", "items": "Git, GitHub, GitHub Actions (CI/CD), Docker, Linux, Postman, automated testing." },
-          { "category": "Databases", "items": "PostgreSQL, MongoDB, SQL." }
+          {
+            "category": "Front-End",
+            "items": "React.js (Hooks, component architecture, routing, state management), Next.js, JavaScript (ES6+), TypeScript, HTML5, CSS3, Tailwind CSS, responsive UI, reusable component libraries."
+          },
+          {
+            "category": "API & Data",
+            "items": "REST API integration, asynchronous data handling, JWT authentication, third-party services (Stripe payments, Twilio SMS OTP), secure API and data handling."
+          },
+          {
+            "category": "AI & Automation",
+            "items": "Automation of forms and data workflows (Chrome MV3 extension, Python data harvesting), daily use of generative-AI coding assistants, REST integration patterns (auth, async, error handling) ready for LLM/OpenAI-style APIs."
+          },
+          {
+            "category": "DevOps & Tools",
+            "items": "Git, GitHub, GitHub Actions (CI/CD), Docker, Linux, Postman, automated testing."
+          },
+          {
+            "category": "Databases",
+            "items": "PostgreSQL, MongoDB, SQL."
+          }
         ]
       },
-      "experience_ids": ["exp_freelance_fullstack", "exp_pfe", "exp_gct"],
-      "project_ids": ["proj_realestate", "proj_eventify", "proj_applyflow", "proj_scraper"]
+      "experience_ids": [
+        "exp_freelance_fullstack",
+        "exp_pfe",
+        "exp_gct"
+      ],
+      "project_ids": [
+        "proj_realestate",
+        "proj_eventify",
+        "proj_applyflow",
+        "proj_scraper"
+      ],
+      "show_certifications": "no"
     }
   },
   "experiences": [
@@ -148,26 +159,20 @@
       }
     }
   ],
-  "education": [
-    {
-      "institution": "ESSAT Gabès",
-      "fr": {
-        "degree": "Licence en Systèmes d'Information --- Mention Très Bien",
-        "dates": "2022 -- 2025",
-        "location": "Gabès, Tunisie"
-      },
-      "en": {
-        "degree": "Bachelor in Information Systems --- Highest Honors (Mention Très Bien)",
-        "dates": "2022 -- 2025",
-        "location": "Gabes, Tunisia"
-      }
-    }
-  ],
   "languages": {
     "en": [
-      { "name": "English", "level": "Professional Working" },
-      { "name": "French", "level": "Professional Working" },
-      { "name": "Arabic", "level": "Native" }
+      {
+        "name": "English",
+        "level": "Professional Working"
+      },
+      {
+        "name": "French",
+        "level": "Professional Working"
+      },
+      {
+        "name": "Arabic",
+        "level": "Native"
+      }
     ]
   }
 }

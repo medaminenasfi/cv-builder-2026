@@ -1,26 +1,9 @@
 {
   "personal_info": {
-    "name": "Mohamed Amine Nasfi",
-    "phone": "+216 27 711 810",
-    "email": "medaminenasfy@gmail.com",
     "location": {
       "fr": "Gabès, Tunisie — mobilité nationale",
       "en": "Gabes, Tunisia — nationwide mobility"
-    },
-    "links": [
-      {
-        "name": "LinkedIn",
-        "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/"
-      },
-      {
-        "name": "GitHub",
-        "url": "https://github.com/medaminenasfi"
-      },
-      {
-        "name": "Portfolio",
-        "url": "https://mohamedamine-dev.onrender.com"
-      }
-    ]
+    }
   },
   "profiles": {
     "tailored": {
@@ -66,7 +49,8 @@
       "project_ids": [
         "proj_scraper",
         "proj_rental"
-      ]
+      ],
+      "show_certifications": "no"
     }
   },
   "experiences": [
@@ -164,21 +148,6 @@
       "en": {
         "title": "Rental Management System --- Python Desktop Application",
         "description": "Offline-first desktop application (PyQt5 interface, SQLite database, MVC architecture) handling contracts, periodic billing, an analytics dashboard, automated backups and packaged Windows execution."
-      }
-    }
-  ],
-  "education": [
-    {
-      "institution": "ESSAT Gabès",
-      "fr": {
-        "degree": "Licence en Systèmes d'Information --- Mention Très Bien",
-        "dates": "2022 -- 2025",
-        "location": "Gabès, Tunisie"
-      },
-      "en": {
-        "degree": "Bachelor in Information Systems --- Highest Honors (Mention Très Bien)",
-        "dates": "2022 -- 2025",
-        "location": "Gabes, Tunisia"
       }
     }
   ],

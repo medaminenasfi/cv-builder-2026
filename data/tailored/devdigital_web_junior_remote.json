@@ -1,26 +1,9 @@
 {
   "personal_info": {
-    "name": "Mohamed Amine Nasfi",
-    "phone": "+216 27 711 810",
-    "email": "medaminenasfy@gmail.com",
     "location": {
       "fr": "Gabès, Tunisie — télétravail depuis toute la Tunisie",
       "en": "Gabes, Tunisia — remote from anywhere in Tunisia"
-    },
-    "links": [
-      {
-        "name": "LinkedIn",
-        "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/"
-      },
-      {
-        "name": "GitHub",
-        "url": "https://github.com/medaminenasfi"
-      },
-      {
-        "name": "Portfolio",
-        "url": "https://mohamedamine-dev.onrender.com"
-      }
-    ]
+    }
   },
   "profiles": {
     "tailored": {
@@ -62,7 +45,8 @@
       "project_ids": [
         "proj_eventify",
         "proj_applyflow"
-      ]
+      ],
+      "show_certifications": "no"
     }
   },
   "experiences": [
@@ -160,21 +144,6 @@
       "en": {
         "title": "ApplyFlow --- Job Application Tracker & Chrome Extension",
         "description": "Full-stack product: Kanban board, multi-CV PDF storage, Stripe billing and a Manifest V3 Chrome Extension for automatic form filling."
-      }
-    }
-  ],
-  "education": [
-    {
-      "institution": "ESSAT Gabès",
-      "fr": {
-        "degree": "Licence en Systèmes d'Information --- Mention Très Bien",
-        "dates": "2022 -- 2025",
-        "location": "Gabès, Tunisie"
-      },
-      "en": {
-        "degree": "Bachelor in Information Systems --- Highest Honors (Mention Très Bien)",
-        "dates": "2022 -- 2025",
-        "location": "Gabes, Tunisia"
       }
     }
   ],

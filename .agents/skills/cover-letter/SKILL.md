@@ -10,7 +10,7 @@ description: >-
 # Cover Letter Generator Skill
 
 Produces a one-page, JD-targeted cover letter in the same language as the job posting, consistent with
-the candidate's verified profile ([MASTER_PROFILE.md](file:///c:/Users/Medam/Desktop/cv%20builder/MASTER_PROFILE.md))
+the candidate's verified profile ([MASTER_PROFILE.md](../../../MASTER_PROFILE.md))
 and the honest-gap rules of the `job-matcher` skill.
 
 ## Priority 0 — Match first, CV second

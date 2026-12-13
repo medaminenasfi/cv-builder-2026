@@ -1,15 +1,21 @@
 {
   "personal_info": {
-    "name": "Mohamed Amine Nasfi",
-    "phone": "+216 27 711 810",
-    "email": "medaminenasfy@gmail.com",
     "location": {
       "en": "Gabes, Tunisia"
     },
     "links": [
-      { "name": "linkedin.com/in/mohamed-amine-nasfi", "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/" },
-      { "name": "github.com/medaminenasfi", "url": "https://github.com/medaminenasfi" },
-      { "name": "mohamedamine-dev.onrender.com", "url": "https://mohamedamine-dev.onrender.com" }
+      {
+        "name": "linkedin.com/in/mohamed-amine-nasfi",
+        "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/"
+      },
+      {
+        "name": "github.com/medaminenasfi",
+        "url": "https://github.com/medaminenasfi"
+      },
+      {
+        "name": "mohamedamine-dev.onrender.com",
+        "url": "https://mohamedamine-dev.onrender.com"
+      }
     ]
   },
   "profiles": {
@@ -18,17 +24,46 @@
         "subtitle": "Full-Stack Software Engineer | React · Next.js · TypeScript · Node.js | Flutter · Python · DevOps",
         "summary": "Full-stack software engineer who owns products from requirements analysis to production: REST APIs, React.js/Next.js interfaces, PostgreSQL/MongoDB data models, and Linux deployment. Delivered 4 freelance client applications (Stripe, Twilio OTP, JWT) plus an Agile team platform, a Flutter mobile client, and a Windows desktop ERP. Works with TypeScript, NestJS, Docker, Nginx, GitHub Actions CI/CD, and generative coding tools (Claude, Cursor, GitHub Copilot). Bachelor in Information Systems (Highest Honors); bilingual French-English.",
         "skills": [
-          { "category": "Languages", "items": "JavaScript (ES6+), TypeScript, Python, PHP, Dart, HTML5, CSS3, SQL, Bash." },
-          { "category": "Front-End", "items": "React.js, Next.js, Tailwind CSS, Material Design, Redux." },
-          { "category": "Back-End & APIs", "items": "Node.js, Express.js, NestJS, REST APIs, Webhooks, JWT, OAuth, Stripe, Twilio, Nodemailer; Laravel/PHP (academic)." },
-          { "category": "Data", "items": "PostgreSQL, MongoDB, SQLite, MySQL, relational modeling, SQL queries." },
-          { "category": "Mobile & Desktop", "items": "Flutter, Dart, Android/iOS, PyQt5, PyInstaller, Windows desktop (offline-first)." },
-          { "category": "DevOps & Cloud", "items": "Git, GitHub, GitHub Actions (CI/CD), Docker, Docker Compose, Nginx, Linux (Ubuntu, Debian), VPS (OVH, Contabo, DigitalOcean), Render, Vercel, SSL/TLS Let's Encrypt, VirtualBox, Postman." },
-          { "category": "Quality & AI tools", "items": "Automated testing, debugging, technical documentation, Agile/Scrum; Claude, Cursor, GitHub Copilot." }
+          {
+            "category": "Languages",
+            "items": "JavaScript (ES6+), TypeScript, Python, PHP, Dart, HTML5, CSS3, SQL, Bash."
+          },
+          {
+            "category": "Front-End",
+            "items": "React.js, Next.js, Tailwind CSS, Material Design, Redux."
+          },
+          {
+            "category": "Back-End & APIs",
+            "items": "Node.js, Express.js, NestJS, REST APIs, Webhooks, JWT, OAuth, Stripe, Twilio, Nodemailer; Laravel/PHP (academic)."
+          },
+          {
+            "category": "Data",
+            "items": "PostgreSQL, MongoDB, SQLite, MySQL, relational modeling, SQL queries."
+          },
+          {
+            "category": "Mobile & Desktop",
+            "items": "Flutter, Dart, Android/iOS, PyQt5, PyInstaller, Windows desktop (offline-first)."
+          },
+          {
+            "category": "DevOps & Cloud",
+            "items": "Git, GitHub, GitHub Actions (CI/CD), Docker, Docker Compose, Nginx, Linux (Ubuntu, Debian), VPS (OVH, Contabo, DigitalOcean), Render, Vercel, SSL/TLS Let's Encrypt, VirtualBox, Postman."
+          },
+          {
+            "category": "Quality & AI tools",
+            "items": "Automated testing, debugging, technical documentation, Agile/Scrum; Claude, Cursor, GitHub Copilot."
+          }
         ]
       },
-      "experience_ids": ["exp_freelance_fullstack", "exp_pfe", "exp_gct"],
-      "project_ids": ["proj_eventify", "proj_applyflow"]
+      "experience_ids": [
+        "exp_freelance_fullstack",
+        "exp_pfe",
+        "exp_gct"
+      ],
+      "project_ids": [
+        "proj_eventify",
+        "proj_applyflow"
+      ],
+      "show_certifications": "no"
     }
   },
   "experiences": [
@@ -102,9 +137,18 @@
   ],
   "languages": {
     "en": [
-      { "name": "French", "level": "Professional Working (TCF TP B2)" },
-      { "name": "English", "level": "Professional Working" },
-      { "name": "Arabic", "level": "Native" }
+      {
+        "name": "French",
+        "level": "Professional Working (TCF TP B2)"
+      },
+      {
+        "name": "English",
+        "level": "Professional Working"
+      },
+      {
+        "name": "Arabic",
+        "level": "Native"
+      }
     ]
   }
 }

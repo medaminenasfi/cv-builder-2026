@@ -9,7 +9,7 @@ When building, tailoring, or regenerating any CV for this repo:
 
 ## Hard constraints
 - **Exactly 1 page.** If the PDF is longer, trim content and rebuild until it fits. Never ship a multi-page CV.
-- **Never invent experience, tools, employers, dates, metrics, or certifications.** Only use facts from `MASTER_PROFILE.md` and `data/cv_master.json`.
+- **Never invent experience, tools, employers, dates, metrics, or certifications.** Only use facts from `MASTER_PROFILE.md` (the single source: rules in Part 1, CV data in Part 2; respect every `note` field).
 - Prefer truth over keyword stuffing. A smaller honest match beats a fabricated perfect match.
 
 ## Match experience to the job (without lying)

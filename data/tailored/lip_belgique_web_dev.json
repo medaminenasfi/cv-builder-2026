@@ -1,17 +1,9 @@
 {
   "personal_info": {
-    "name": "Mohamed Amine Nasfi",
-    "phone": "+216 27 711 810",
-    "email": "medaminenasfy@gmail.com",
     "location": {
       "fr": "Gabès, Tunisie (Mobile / Télétravail)",
       "en": "Gabes, Tunisia (Remote / Relocation)"
-    },
-    "links": [
-      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/" },
-      { "name": "GitHub", "url": "https://github.com/medaminenasfi" },
-      { "name": "Portfolio", "url": "https://mohamedamine-dev.onrender.com" }
-    ]
+    }
   },
   "profiles": {
     "tailored": {
@@ -19,15 +11,39 @@
         "subtitle": "Développeur Web Full-Stack | React/Next.js | Node.js | Plateformes Web & Réservation",
         "summary": "Développeur web diplômé d'une Licence en Systèmes d'Information (Bac +3, Mention Très Bien) avec une solide expérience de conception d'applications de réservation, tableaux de bord d'administration et tunnels de vente en ligne. Maîtrise avancée du front-end moderne (React.js, Next.js) et du back-end (Node.js, Express, PostgreSQL), complétée par l'intégration de paiements sécurisés (Stripe) et la gestion de versions Git. A développé 4 projets clients de bout en bout et conçu la plateforme de réservation Eventify (web et mobile). Rigoureux, force de proposition et parfaitement bilingue français/anglais.",
         "skills": [
-          { "category": "Front-End & UI", "items": "React.js, Next.js, JavaScript (ES6+), TypeScript, Tailwind CSS, HTML5, CSS3." },
-          { "category": "Back-End & API", "items": "Node.js, Express.js, NestJS, architecture RESTful, intégration de webhooks." },
-          { "category": "Vente & Réservation", "items": "Tunnels de commande, passerelle de paiement sécurisée (Stripe), notifications automatisées, vérification OTP." },
-          { "category": "Outils & Versioning", "items": "Git, GitHub, GitHub Actions (CI/CD), Postman, Docker, Linux (VPS)." },
-          { "category": "Bases de Données", "items": "PostgreSQL, MongoDB, SQL (modélisation relationnelle et requêtes complexes)." }
+          {
+            "category": "Front-End & UI",
+            "items": "React.js, Next.js, JavaScript (ES6+), TypeScript, Tailwind CSS, HTML5, CSS3."
+          },
+          {
+            "category": "Back-End & API",
+            "items": "Node.js, Express.js, NestJS, architecture RESTful, intégration de webhooks."
+          },
+          {
+            "category": "Vente & Réservation",
+            "items": "Tunnels de commande, passerelle de paiement sécurisée (Stripe), notifications automatisées, vérification OTP."
+          },
+          {
+            "category": "Outils & Versioning",
+            "items": "Git, GitHub, GitHub Actions (CI/CD), Postman, Docker, Linux (VPS)."
+          },
+          {
+            "category": "Bases de Données",
+            "items": "PostgreSQL, MongoDB, SQL (modélisation relationnelle et requêtes complexes)."
+          }
         ]
       },
-      "experience_ids": ["exp_freelance_fullstack", "exp_pfe", "exp_gct"],
-      "project_ids": ["proj_eventify", "proj_realestate", "proj_applyflow"]
+      "experience_ids": [
+        "exp_freelance_fullstack",
+        "exp_pfe",
+        "exp_gct"
+      ],
+      "project_ids": [
+        "proj_eventify",
+        "proj_realestate",
+        "proj_applyflow"
+      ],
+      "show_certifications": "no"
     }
   },
   "experiences": [
@@ -111,9 +127,18 @@
   ],
   "languages": {
     "fr": [
-      { "name": "Français", "level": "Courant / Professionnel" },
-      { "name": "Anglais", "level": "Professionnel" },
-      { "name": "Arabe", "level": "Langue maternelle" }
+      {
+        "name": "Français",
+        "level": "Courant / Professionnel"
+      },
+      {
+        "name": "Anglais",
+        "level": "Professionnel"
+      },
+      {
+        "name": "Arabe",
+        "level": "Langue maternelle"
+      }
     ]
   }
 }

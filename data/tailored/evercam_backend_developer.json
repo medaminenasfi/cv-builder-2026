@@ -1,16 +1,8 @@
 {
   "personal_info": {
-    "name": "Mohamed Amine Nasfi",
-    "phone": "+216 27 711 810",
-    "email": "medaminenasfy@gmail.com",
     "location": {
       "en": "Gabes, Tunisia (GMT+1)"
-    },
-    "links": [
-      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/" },
-      { "name": "GitHub", "url": "https://github.com/medaminenasfi" },
-      { "name": "Portfolio", "url": "https://mohamedamine-dev.onrender.com" }
-    ]
+    }
   },
   "profiles": {
     "tailored": {
@@ -18,15 +10,38 @@
         "subtitle": "Backend Developer | Node.js · REST APIs · PostgreSQL | Python · Linux · Documentation",
         "summary": "Backend-focused engineer who designs REST APIs, models relational data in PostgreSQL, and keeps services running in production. Delivered 4 client applications end to end (Node.js, Express.js, NestJS, PostgreSQL), integrating Stripe and Twilio, and investigated Linux/Docker incidents after release. Writes technical documentation so others can continue the work, and uses Git, GitHub Actions, and automated tests before deploy. Bachelor in Information Systems (Highest Honors); professional English and French; based in Tunisia (GMT+1).",
         "skills": [
-          { "category": "Backend", "items": "Node.js, Express.js, NestJS, TypeScript, Python, PHP, object-oriented design." },
-          { "category": "APIs", "items": "REST API design and consumption, JWT, webhooks, Stripe, Twilio, Postman." },
-          { "category": "Databases", "items": "PostgreSQL, SQL, MongoDB, SQLite, schema design, querying and data validation." },
-          { "category": "Reliability & DevOps", "items": "Linux (Ubuntu, Debian), Docker, Nginx, Git, GitHub Actions CI/CD, production troubleshooting." },
-          { "category": "Collaboration", "items": "Technical documentation, Git, Agile/Scrum, written English for async teamwork." }
+          {
+            "category": "Backend",
+            "items": "Node.js, Express.js, NestJS, TypeScript, Python, PHP, object-oriented design."
+          },
+          {
+            "category": "APIs",
+            "items": "REST API design and consumption, JWT, webhooks, Stripe, Twilio, Postman."
+          },
+          {
+            "category": "Databases",
+            "items": "PostgreSQL, SQL, MongoDB, SQLite, schema design, querying and data validation."
+          },
+          {
+            "category": "Reliability & DevOps",
+            "items": "Linux (Ubuntu, Debian), Docker, Nginx, Git, GitHub Actions CI/CD, production troubleshooting."
+          },
+          {
+            "category": "Collaboration",
+            "items": "Technical documentation, Git, Agile/Scrum, written English for async teamwork."
+          }
         ]
       },
-      "experience_ids": ["exp_freelance_fullstack", "exp_pfe", "exp_gct"],
-      "project_ids": ["proj_eventify", "proj_scraper"]
+      "experience_ids": [
+        "exp_freelance_fullstack",
+        "exp_pfe",
+        "exp_gct"
+      ],
+      "project_ids": [
+        "proj_eventify",
+        "proj_scraper"
+      ],
+      "show_certifications": "no"
     }
   },
   "experiences": [
@@ -100,9 +115,18 @@
   ],
   "languages": {
     "en": [
-      { "name": "English", "level": "Professional Working" },
-      { "name": "French", "level": "Professional Working" },
-      { "name": "Arabic", "level": "Native" }
+      {
+        "name": "English",
+        "level": "Professional Working"
+      },
+      {
+        "name": "French",
+        "level": "Professional Working"
+      },
+      {
+        "name": "Arabic",
+        "level": "Native"
+      }
     ]
   }
 }

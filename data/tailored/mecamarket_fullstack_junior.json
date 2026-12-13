@@ -1,17 +1,9 @@
 {
   "personal_info": {
-    "name": "Mohamed Amine Nasfi",
-    "phone": "+216 27 711 810",
-    "email": "medaminenasfy@gmail.com",
     "location": {
       "fr": "Gabès, Tunisie — mobilité nationale",
       "en": "Gabes, Tunisia — nationwide mobility"
-    },
-    "links": [
-      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/" },
-      { "name": "GitHub", "url": "https://github.com/medaminenasfi" },
-      { "name": "Portfolio", "url": "https://mohamedamine-dev.onrender.com" }
-    ]
+    }
   },
   "profiles": {
     "tailored": {
@@ -19,16 +11,44 @@
         "subtitle": "Développeur Full Stack Junior | React · Next.js · NestJS · Node.js · PostgreSQL",
         "summary": "Développeur full-stack junior qui pratique la stack exacte de votre offre : interfaces React.js/Next.js, API NestJS et Node.js, JavaScript/TypeScript et bases PostgreSQL. A livré 4 applications web clientes de bout en bout, développé et maintenu des fonctionnalités avec correction d'anomalies et optimisation des performances, et mis en place des pipelines CI/CD avec tests automatisés. A également contribué à une plateforme full-stack en équipe livrée en sprints Agile (PFE). Diplômé d'une Licence en Systèmes d'Information (Mention Très Bien), rigoureux, curieux, esprit d'équipe, à l'aise en français, anglais et arabe ; disponible sur le Grand Tunis.",
         "skills": [
-          { "category": "Front-End", "items": "React.js, Next.js, JavaScript (ES6+), TypeScript, HTML5, CSS3, Tailwind CSS, intégration responsive." },
-          { "category": "Back-End & API", "items": "Node.js, Express.js, NestJS, conception et intégration d'API REST, authentification JWT." },
-          { "category": "Bases de Données", "items": "PostgreSQL, MongoDB, SQL (requêtes, modélisation)." },
-          { "category": "Qualité & Maintenance", "items": "Développement de nouvelles fonctionnalités, maintenance applicative, correction d'anomalies, optimisation des performances, tests automatisés, documentation technique." },
-          { "category": "DevOps & Outils", "items": "Git, GitHub, GitHub Actions (CI/CD), Docker, Linux, Postman." },
-          { "category": "Méthodes", "items": "Agile/Scrum, travail en équipe, recueil des besoins, respect des délais." }
+          {
+            "category": "Front-End",
+            "items": "React.js, Next.js, JavaScript (ES6+), TypeScript, HTML5, CSS3, Tailwind CSS, intégration responsive."
+          },
+          {
+            "category": "Back-End & API",
+            "items": "Node.js, Express.js, NestJS, conception et intégration d'API REST, authentification JWT."
+          },
+          {
+            "category": "Bases de Données",
+            "items": "PostgreSQL, MongoDB, SQL (requêtes, modélisation)."
+          },
+          {
+            "category": "Qualité & Maintenance",
+            "items": "Développement de nouvelles fonctionnalités, maintenance applicative, correction d'anomalies, optimisation des performances, tests automatisés, documentation technique."
+          },
+          {
+            "category": "DevOps & Outils",
+            "items": "Git, GitHub, GitHub Actions (CI/CD), Docker, Linux, Postman."
+          },
+          {
+            "category": "Méthodes",
+            "items": "Agile/Scrum, travail en équipe, recueil des besoins, respect des délais."
+          }
         ]
       },
-      "experience_ids": ["exp_freelance_fullstack", "exp_pfe", "exp_gct"],
-      "project_ids": ["proj_applyflow", "proj_eventify", "proj_realestate", "proj_scraper"]
+      "experience_ids": [
+        "exp_freelance_fullstack",
+        "exp_pfe",
+        "exp_gct"
+      ],
+      "project_ids": [
+        "proj_applyflow",
+        "proj_eventify",
+        "proj_realestate",
+        "proj_scraper"
+      ],
+      "show_certifications": "no"
     }
   },
   "experiences": [
@@ -149,26 +169,20 @@
       }
     }
   ],
-  "education": [
-    {
-      "institution": "ESSAT Gabès",
-      "fr": {
-        "degree": "Licence en Systèmes d'Information --- Mention Très Bien",
-        "dates": "2022 -- 2025",
-        "location": "Gabès, Tunisie"
-      },
-      "en": {
-        "degree": "Bachelor in Information Systems --- Highest Honors (Mention Très Bien)",
-        "dates": "2022 -- 2025",
-        "location": "Gabes, Tunisia"
-      }
-    }
-  ],
   "languages": {
     "fr": [
-      { "name": "Français", "level": "Courant / Professionnel" },
-      { "name": "Anglais", "level": "Professionnel" },
-      { "name": "Arabe", "level": "Langue maternelle" }
+      {
+        "name": "Français",
+        "level": "Courant / Professionnel"
+      },
+      {
+        "name": "Anglais",
+        "level": "Professionnel"
+      },
+      {
+        "name": "Arabe",
+        "level": "Langue maternelle"
+      }
     ]
   }
 }

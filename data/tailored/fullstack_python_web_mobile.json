@@ -1,14 +1,8 @@
 {
   "personal_info": {
-    "name": "Mohamed Amine Nasfi",
-    "phone": "+216 27 711 810",
-    "email": "medaminenasfy@gmail.com",
-    "location": { "fr": "Gabès, Tunisie" },
-    "links": [
-      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/" },
-      { "name": "GitHub", "url": "https://github.com/medaminenasfi" },
-      { "name": "Portfolio", "url": "https://mohamedamine-dev.onrender.com" }
-    ]
+    "location": {
+      "fr": "Gabès, Tunisie"
+    }
   },
   "profiles": {
     "tailored": {
@@ -16,13 +10,39 @@
         "subtitle": "Développeur Full-Stack Python | API REST · React · Flutter | SQL · Docker",
         "summary": "Développeur full-stack orienté applications métier web et mobiles, capable de traduire les besoins en fonctionnalités fiables, de structurer des données relationnelles et de livrer des solutions de bout en bout. Expérience en Python, traitement de données, API REST, React.js, Flutter, PostgreSQL et SQL, avec 4 applications clientes livrées en freelance. A également administré des environnements Linux avec Docker et CI/CD. Diplômé en Systèmes d'Information (Mention Très Bien), rigoureux, autonome et motivé pour approfondir FastAPI dans un environnement collaboratif.",
         "skills": [
-          { "category": "Back-End", "items": "Python, API REST, Node.js, Express.js, intégration de services tiers, conception orientée objet." },
-          { "category": "Front-End & Mobile", "items": "React.js, Flutter, Dart, JavaScript, TypeScript, HTML5, CSS3." },
-          { "category": "Bases de Données", "items": "SQL, PostgreSQL, SQLite, MongoDB, modélisation relationnelle, requêtes." },
-          { "category": "Qualité", "items": "Tests automatisés, débogage, maintenance corrective, documentation technique, validation des données." },
-          { "category": "DevOps & Outils", "items": "Git, GitHub, GitHub Actions, Docker, Linux VPS, Nginx, Postman." }
+          {
+            "category": "Back-End",
+            "items": "Python, API REST, Node.js, Express.js, intégration de services tiers, conception orientée objet."
+          },
+          {
+            "category": "Front-End & Mobile",
+            "items": "React.js, Flutter, Dart, JavaScript, TypeScript, HTML5, CSS3."
+          },
+          {
+            "category": "Bases de Données",
+            "items": "SQL, PostgreSQL, SQLite, MongoDB, modélisation relationnelle, requêtes."
+          },
+          {
+            "category": "Qualité",
+            "items": "Tests automatisés, débogage, maintenance corrective, documentation technique, validation des données."
+          },
+          {
+            "category": "DevOps & Outils",
+            "items": "Git, GitHub, GitHub Actions, Docker, Linux VPS, Nginx, Postman."
+          }
         ]
-      }
+      },
+      "experience_ids": [
+        "exp_freelance_fullstack",
+        "exp_pfe",
+        "exp_gct"
+      ],
+      "project_ids": [
+        "proj_eventify",
+        "proj_rental",
+        "proj_scraper"
+      ],
+      "show_certifications": "no"
     }
   },
   "experiences": [
@@ -104,9 +124,18 @@
   ],
   "languages": {
     "fr": [
-      { "name": "Français", "level": "Professionnel" },
-      { "name": "Anglais", "level": "Professionnel" },
-      { "name": "Arabe", "level": "Langue maternelle" }
+      {
+        "name": "Français",
+        "level": "Professionnel"
+      },
+      {
+        "name": "Anglais",
+        "level": "Professionnel"
+      },
+      {
+        "name": "Arabe",
+        "level": "Langue maternelle"
+      }
     ]
   }
 }

@@ -1,17 +1,9 @@
 {
   "personal_info": {
-    "name": "Mohamed Amine Nasfi",
-    "phone": "+216 27 711 810",
-    "email": "medaminenasfy@gmail.com",
     "location": {
       "fr": "Gabès, Tunisie — mobilité nationale",
       "en": "Gabes, Tunisia — nationwide mobility"
-    },
-    "links": [
-      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/" },
-      { "name": "GitHub", "url": "https://github.com/medaminenasfi" },
-      { "name": "Portfolio", "url": "https://mohamedamine-dev.onrender.com" }
-    ]
+    }
   },
   "profiles": {
     "tailored": {
@@ -19,17 +11,46 @@
         "subtitle": "Technicien Courants Faibles & Réseaux | Vidéosurveillance · Câblage · Réseaux IP | Permis B · Mobile Sousse",
         "summary": "Technicien de terrain spécialisé dans l'installation et la maintenance de systèmes de vidéosurveillance IP et d'équipements réseau. J'ai déployé de bout en bout un système de vidéosurveillance complet : câblage Ethernet, adressage IP, configuration routeur, accès distant sécurisé et mise en service, puis assuré la maintenance et le dépannage au quotidien. À l'aise sur les interventions chez le client, le diagnostic de pannes matérielles et logicielles, la configuration de réseaux IP et la documentation des installations. Licence en Systèmes d'Information (mention Très Bien), Permis B, disponible à Sousse et pour les déplacements sur sites clients. Sérieux, autonome, polyvalent et à l'aise dans le travail en équipe.",
         "skills": [
-          { "category": "Courants Faibles & Sécurité", "items": "Installation complète de systèmes de vidéosurveillance IP (caméras, enregistrement, accès distant sécurisé), maintenance préventive et corrective des installations, dépannage sur site." },
-          { "category": "Câblage & Réseaux IP", "items": "Câblage informatique Ethernet, adressage IP et sous-réseaux, TCP/IP, DNS/DHCP, VPN, configuration routeur et pare-feu, Wi-Fi." },
-          { "category": "Configuration & Mise en Service", "items": "Configuration d'équipements réseau et de points d'accès, tests de connectivité, certificats SSL, accès distant sécurisé, mise en service et vérification des installations." },
-          { "category": "Maintenance & Diagnostic", "items": "Diagnostic de pannes matérielles et logicielles, tests et mesures, remplacement de composants, maintenance du parc informatique et des équipements." },
-          { "category": "Interventions & Relation Client", "items": "Interventions chez le client, travail selon procédures, comptes rendus d'intervention et documentation technique, accompagnement d'utilisateurs non techniques." },
-          { "category": "Systèmes & Outils", "items": "Windows (installation, configuration, dépannage), Linux (VPS, Docker, Nginx), suite bureautique, Git." },
-          { "category": "Mobilité", "items": "Permis B ; disponible à Sousse et pour les déplacements sur sites clients." }
+          {
+            "category": "Courants Faibles & Sécurité",
+            "items": "Installation complète de systèmes de vidéosurveillance IP (caméras, enregistrement, accès distant sécurisé), maintenance préventive et corrective des installations, dépannage sur site."
+          },
+          {
+            "category": "Câblage & Réseaux IP",
+            "items": "Câblage informatique Ethernet, adressage IP et sous-réseaux, TCP/IP, DNS/DHCP, VPN, configuration routeur et pare-feu, Wi-Fi."
+          },
+          {
+            "category": "Configuration & Mise en Service",
+            "items": "Configuration d'équipements réseau et de points d'accès, tests de connectivité, certificats SSL, accès distant sécurisé, mise en service et vérification des installations."
+          },
+          {
+            "category": "Maintenance & Diagnostic",
+            "items": "Diagnostic de pannes matérielles et logicielles, tests et mesures, remplacement de composants, maintenance du parc informatique et des équipements."
+          },
+          {
+            "category": "Interventions & Relation Client",
+            "items": "Interventions chez le client, travail selon procédures, comptes rendus d'intervention et documentation technique, accompagnement d'utilisateurs non techniques."
+          },
+          {
+            "category": "Systèmes & Outils",
+            "items": "Windows (installation, configuration, dépannage), Linux (VPS, Docker, Nginx), suite bureautique, Git."
+          },
+          {
+            "category": "Mobilité",
+            "items": "Permis B ; disponible à Sousse et pour les déplacements sur sites clients."
+          }
         ]
       },
-      "experience_ids": ["exp_ortho", "exp_freelance_web", "exp_gct"],
-      "project_ids": ["proj_rental", "proj_eventify"]
+      "experience_ids": [
+        "exp_ortho",
+        "exp_freelance_web",
+        "exp_gct"
+      ],
+      "project_ids": [
+        "proj_rental",
+        "proj_eventify"
+      ],
+      "show_certifications": "no"
     }
   },
   "experiences": [
@@ -130,26 +151,20 @@
       }
     }
   ],
-  "education": [
-    {
-      "institution": "ESSAT Gabès",
-      "fr": {
-        "degree": "Licence en Systèmes d'Information --- Mention Très Bien",
-        "dates": "2022 -- 2025",
-        "location": "Gabès, Tunisie"
-      },
-      "en": {
-        "degree": "Bachelor in Information Systems --- Highest Honors (Mention Très Bien)",
-        "dates": "2022 -- 2025",
-        "location": "Gabes, Tunisia"
-      }
-    }
-  ],
   "languages": {
     "fr": [
-      { "name": "Français", "level": "Courant / Professionnel" },
-      { "name": "Arabe", "level": "Langue maternelle" },
-      { "name": "Anglais", "level": "Professionnel" }
+      {
+        "name": "Français",
+        "level": "Courant / Professionnel"
+      },
+      {
+        "name": "Arabe",
+        "level": "Langue maternelle"
+      },
+      {
+        "name": "Anglais",
+        "level": "Professionnel"
+      }
     ]
   }
 }

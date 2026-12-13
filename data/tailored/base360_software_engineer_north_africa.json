@@ -1,14 +1,8 @@
 {
   "personal_info": {
-    "name": "Mohamed Amine Nasfi",
-    "phone": "+216 27 711 810",
-    "email": "medaminenasfy@gmail.com",
-    "location": { "en": "Gabes, Tunisia" },
-    "links": [
-      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/" },
-      { "name": "GitHub", "url": "https://github.com/medaminenasfi" },
-      { "name": "Portfolio", "url": "https://mohamedamine-dev.onrender.com" }
-    ]
+    "location": {
+      "en": "Gabes, Tunisia"
+    }
   },
   "profiles": {
     "tailored": {
@@ -16,13 +10,38 @@
         "subtitle": "Software Engineer | React · TypeScript · Node.js | APIs · PostgreSQL · Docker",
         "summary": "Product-minded software engineer who owns features end to end, from requirements analysis and API design to production delivery. Delivered 4 client applications using React, Next.js, Node.js, PostgreSQL, Stripe, and Twilio, plus an Agile full-stack platform and a Windows rental-management ERP. Experienced with REST APIs, relational data modeling, Linux deployment, Docker, GitHub Actions, and automated testing. Bachelor in Information Systems (Highest Honors), based in Tunisia and motivated by Base360.ai's mission to automate real operational work; currently deepening expertise in Python/FastAPI, cloud architecture, and AI-powered workflows.",
         "skills": [
-          { "category": "Application Engineering", "items": "JavaScript, TypeScript, React.js, Next.js, Node.js, Express.js, REST APIs." },
-          { "category": "Data & Integrations", "items": "PostgreSQL, MongoDB, SQL, SQLite, Stripe, Twilio, JWT, third-party API integration." },
-          { "category": "Automation & Product Delivery", "items": "Business requirements analysis, workflow automation, debugging, technical documentation, Agile/Scrum." },
-          { "category": "Cloud & DevOps", "items": "Docker, Linux VPS, Nginx, Git, GitHub Actions CI/CD, Postman." },
-          { "category": "Additional", "items": "Python, PyQt5, Flutter, Dart, HTML5, CSS3, automated testing." }
+          {
+            "category": "Application Engineering",
+            "items": "JavaScript, TypeScript, React.js, Next.js, Node.js, Express.js, REST APIs."
+          },
+          {
+            "category": "Data & Integrations",
+            "items": "PostgreSQL, MongoDB, SQL, SQLite, Stripe, Twilio, JWT, third-party API integration."
+          },
+          {
+            "category": "Automation & Product Delivery",
+            "items": "Business requirements analysis, workflow automation, debugging, technical documentation, Agile/Scrum."
+          },
+          {
+            "category": "Cloud & DevOps",
+            "items": "Docker, Linux VPS, Nginx, Git, GitHub Actions CI/CD, Postman."
+          },
+          {
+            "category": "Additional",
+            "items": "Python, PyQt5, Flutter, Dart, HTML5, CSS3, automated testing."
+          }
         ]
-      }
+      },
+      "experience_ids": [
+        "exp_freelance_fullstack",
+        "exp_pfe",
+        "exp_gct"
+      ],
+      "project_ids": [
+        "proj_eventify",
+        "proj_rental"
+      ],
+      "show_certifications": "no"
     }
   },
   "experiences": [
@@ -96,9 +115,18 @@
   ],
   "languages": {
     "en": [
-      { "name": "French", "level": "Professional Working" },
-      { "name": "English", "level": "Professional Working" },
-      { "name": "Arabic", "level": "Native" }
+      {
+        "name": "French",
+        "level": "Professional Working"
+      },
+      {
+        "name": "English",
+        "level": "Professional Working"
+      },
+      {
+        "name": "Arabic",
+        "level": "Native"
+      }
     ]
   }
 }

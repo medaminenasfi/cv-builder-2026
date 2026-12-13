@@ -1,17 +1,9 @@
 {
   "personal_info": {
-    "name": "Mohamed Amine Nasfi",
-    "phone": "+216 27 711 810",
-    "email": "medaminenasfy@gmail.com",
     "location": {
       "fr": "Gabès, Tunisie — mobilité nationale",
       "en": "Gabes, Tunisia — nationwide mobility"
-    },
-    "links": [
-      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/" },
-      { "name": "GitHub", "url": "https://github.com/medaminenasfi" },
-      { "name": "Portfolio", "url": "https://mohamedamine-dev.onrender.com" }
-    ]
+    }
   },
   "profiles": {
     "tailored": {
@@ -19,17 +11,47 @@
         "subtitle": "Développeur Full-Stack & Mobile | React · Next.js · Node.js · Flutter | Déploiement & Mise en Production",
         "summary": "Développeur full-stack habitué à porter une application seul de bout en bout : conception, développement web et mobile, API, bases de données, sécurité, déploiement et maintenance en production. J'ai livré 4 applications clientes complètes (React.js/Next.js, Node.js/NestJS, PostgreSQL/MongoDB, Flutter pour le mobile) avec authentification JWT, paiements Stripe et intégrations tierces, et j'administre moi-même les environnements de production sous Linux (Docker, Nginx, VPS, certificats SSL) avec pipelines CI/CD GitHub Actions, sauvegardes et suivi de disponibilité. Licence en Systèmes d'Information (mention Très Bien) ; autonome, rigoureux, force de proposition, à l'aise en français et en anglais.",
         "skills": [
-          { "category": "Front-End Web", "items": "React.js, Next.js, TypeScript, JavaScript ES6+, HTML/CSS, interfaces responsives et optimisation de l'expérience utilisateur." },
-          { "category": "Mobile", "items": "Flutter / Dart — applications mobiles iOS et Android consommant les mêmes API REST que le web (application Eventify)." },
-          { "category": "Back-End & API", "items": "Node.js, Express.js, NestJS, PHP ; conception et maintenance d'API REST, authentification et autorisations JWT, intégration de services externes (Stripe, Twilio), correction de bugs et optimisation des performances." },
-          { "category": "Bases de Données", "items": "PostgreSQL, MongoDB, SQL : modélisation, requêtes, migrations, sauvegardes et restauration." },
-          { "category": "Déploiement & Infrastructure", "items": "Docker, Linux (VPS), Nginx, DNS et certificats SSL, CI/CD GitHub Actions, gestion des versions et des releases, monitoring de disponibilité et journaux." },
-          { "category": "Sécurité Applicative", "items": "Authentification et gestion des autorisations, protection des données et des accès, bonnes pratiques de développement sécurisé, mise à jour des dépendances, sécurisation des environnements de production." },
-          { "category": "Méthodes & Outils", "items": "Git/GitHub (branches, pull requests), tests avant déploiement, documentation technique, travail en sprints Agile, communication client FR/EN." }
+          {
+            "category": "Front-End Web",
+            "items": "React.js, Next.js, TypeScript, JavaScript ES6+, HTML/CSS, interfaces responsives et optimisation de l'expérience utilisateur."
+          },
+          {
+            "category": "Mobile",
+            "items": "Flutter / Dart — applications mobiles iOS et Android consommant les mêmes API REST que le web (application Eventify)."
+          },
+          {
+            "category": "Back-End & API",
+            "items": "Node.js, Express.js, NestJS, PHP ; conception et maintenance d'API REST, authentification et autorisations JWT, intégration de services externes (Stripe, Twilio), correction de bugs et optimisation des performances."
+          },
+          {
+            "category": "Bases de Données",
+            "items": "PostgreSQL, MongoDB, SQL : modélisation, requêtes, migrations, sauvegardes et restauration."
+          },
+          {
+            "category": "Déploiement & Infrastructure",
+            "items": "Docker, Linux (VPS), Nginx, DNS et certificats SSL, CI/CD GitHub Actions, gestion des versions et des releases, monitoring de disponibilité et journaux."
+          },
+          {
+            "category": "Sécurité Applicative",
+            "items": "Authentification et gestion des autorisations, protection des données et des accès, bonnes pratiques de développement sécurisé, mise à jour des dépendances, sécurisation des environnements de production."
+          },
+          {
+            "category": "Méthodes & Outils",
+            "items": "Git/GitHub (branches, pull requests), tests avant déploiement, documentation technique, travail en sprints Agile, communication client FR/EN."
+          }
         ]
       },
-      "experience_ids": ["exp_freelance_fullstack", "exp_pfe", "exp_gct"],
-      "project_ids": ["proj_eventify", "proj_realestate", "proj_applyflow"]
+      "experience_ids": [
+        "exp_freelance_fullstack",
+        "exp_pfe",
+        "exp_gct"
+      ],
+      "project_ids": [
+        "proj_eventify",
+        "proj_realestate",
+        "proj_applyflow"
+      ],
+      "show_certifications": "no"
     }
   },
   "experiences": [
@@ -142,26 +164,20 @@
       }
     }
   ],
-  "education": [
-    {
-      "institution": "ESSAT Gabès",
-      "fr": {
-        "degree": "Licence en Systèmes d'Information --- Mention Très Bien",
-        "dates": "2022 -- 2025",
-        "location": "Gabès, Tunisie"
-      },
-      "en": {
-        "degree": "Bachelor in Information Systems --- Highest Honors (Mention Très Bien)",
-        "dates": "2022 -- 2025",
-        "location": "Gabes, Tunisia"
-      }
-    }
-  ],
   "languages": {
     "fr": [
-      { "name": "Français", "level": "Courant / Professionnel" },
-      { "name": "Anglais", "level": "Professionnel" },
-      { "name": "Arabe", "level": "Langue maternelle" }
+      {
+        "name": "Français",
+        "level": "Courant / Professionnel"
+      },
+      {
+        "name": "Anglais",
+        "level": "Professionnel"
+      },
+      {
+        "name": "Arabe",
+        "level": "Langue maternelle"
+      }
     ]
   }
 }

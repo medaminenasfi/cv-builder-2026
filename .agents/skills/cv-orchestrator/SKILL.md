@@ -35,7 +35,7 @@ generic or adjacent profile to bypass a failed gate.
                                   │
                                   ▼
 ┌─────────────────────────┐  ┌─────────────────────────────┐
-│   data/cv_master.json   │─▶│        job-matcher          │ (Match Score & Gap Matrix)
+│  MASTER_PROFILE.md      │─▶│        job-matcher          │ (Match Score & Gap Matrix)
 └─────────────────────────┘  └──────────────┬──────────────┘
                                             │
                                             ▼
@@ -60,8 +60,8 @@ generic or adjacent profile to bypass a failed gate.
 
 | Component | Path | Description |
 | :--- | :--- | :--- |
-| **Master Profile (Markdown)** | [`MASTER_PROFILE.md`](file:///c:/Users/Medam/Desktop/cv%20builder/MASTER_PROFILE.md) | Human-readable comprehensive single source of truth. |
-| **Master Profile (JSON)** | [`data/cv_master.json`](file:///c:/Users/Medam/Desktop/cv%20builder/data/cv_master.json) | Structured data source powering the Python generator. |
+| **Master Profile** | [`MASTER_PROFILE.md`](../../../MASTER_PROFILE.md) | The single source of truth. Part 1: claim rules and evidence. Part 2: the CV data the generator reads directly. Edit only this file. |
+| **JSON copy** | [`data/cv_master.json`](../../../data/cv_master.json) | Generated from MASTER_PROFILE.md by `python scripts/profile_md.py`. Read-only. |
 | **Python Generator Script** | [`scripts/generate_cv.py`](file:///c:/Users/Medam/Desktop/cv%20builder/scripts/generate_cv.py) | CLI script that converts JSON data to LaTeX code with escaping. |
 | **LaTeX Reference Template** | [`.agents/skills/cv-builder/resources/templates/latex_cv_template.tex`](file:///c:/Users/Medam/Desktop/cv%20builder/.agents/skills/cv-builder/resources/templates/latex_cv_template.tex) | Baseline LaTeX template with `#2563EB` blue accent styling. |
 | **Job Matcher Skill** | [`.agents/skills/job-matcher/SKILL.md`](file:///c:/Users/Medam/Desktop/cv%20builder/.agents/skills/job-matcher/SKILL.md) | Scoring rubric, equivalency map, and gap assessment. |
@@ -122,14 +122,14 @@ Do not call `generate_cv.py`, create a tailored JSON file, or create a cover
 letter before the decision is `✅ GENERATE CV`.
 
 ### Step 2: Tailor Experience to the JD (honest match only)
-**Never invent employers, tools, dates, metrics, or certifications.** Source of truth: `MASTER_PROFILE.md` + `data/cv_master.json`.
+**Never invent employers, tools, dates, metrics, or certifications.** Source of truth: `MASTER_PROFILE.md` (Part 1 rules + Part 2 data; `note` fields carry per-item warnings).
 
 1. Map JD must-haves → real experience ids / bullets that already prove them (or closest transferable work).
 2. Keep **2–4 experiences** and **2–3 bullets** each — drop roles that dilute the match.
 3. Rewrite subtitle + summary with the JD's role language, using only confirmed facts.
 4. Reorder skills (5–7 categories) and keep **0–2** projects that support the offer.
 5. Omit forbidden claims (AD/GPO, NVR/DVR hands-on, named network vendors as configured gear, POS peripherals, M365 admin, "véhiculé", Java/ML engineer claims).
-6. Persist either as `data/tailored/<company>_<role>.json` **or** one-shot CLI overrides (`--subtitle`, `--summary`, `--exp`, `--projects`, `--skills-file`).
+6. Persist either as `data/tailored/<company>_<role>.json` holding **only what differs** from the master (normally `profiles.tailored` with subtitle, summary, skills, `experience_ids`, `project_ids`; add an experience/project record only to rewrite its bullets — it replaces the master record with the same id) **or** one-shot CLI overrides (`--subtitle`, `--summary`, `--exp`, `--projects`, `--skills-file`).
 
 **1-page content budget:** short summary · ≤4 experiences · ≤3 bullets/role · ≤2 projects · compact skills. If the PDF overflows, cut before shipping.
 
@@ -138,7 +138,7 @@ Run the generator using PowerShell / shell (compiles directly to PDF into `outpu
 
 ```powershell
 # For existing track (in French or English)
-python scripts/generate_cv.py --input data/cv_master.json --track [it_support|fullstack] --lang [fr|en] --outdir output
+python scripts/generate_cv.py --track [it_support|fullstack] --lang [fr|en] --outdir output
 
 # For custom tailored profile
 python scripts/generate_cv.py --input data/tailored/target_role.json --track [track_name] --lang [fr|en] --outdir output

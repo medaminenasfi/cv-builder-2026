@@ -1,17 +1,9 @@
 {
   "personal_info": {
-    "name": "Mohamed Amine Nasfi",
-    "phone": "+216 27 711 810",
-    "email": "medaminenasfy@gmail.com",
     "location": {
       "fr": "Gabès, Tunisie (Mobile — Ouverture Lyon)",
       "en": "Gabes, Tunisia (Mobile — Open to Lyon)"
-    },
-    "links": [
-      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/" },
-      { "name": "GitHub", "url": "https://github.com/medaminenasfi" },
-      { "name": "Portfolio", "url": "https://mohamedamine-dev.onrender.com" }
-    ]
+    }
   },
   "profiles": {
     "tailored": {
@@ -19,15 +11,39 @@
         "subtitle": "Développeur Front-End React.js | Next.js & TypeScript | SQL/NoSQL | Scrum",
         "summary": "Développeur front-end spécialisé React.js/Next.js (TypeScript, Tailwind CSS), diplômé d'une Licence en Systèmes d'Information (Bac +3, Mention Très Bien), avec une expérience de conception d'interfaces web performantes et ergonomiques pour des logiciels métiers : dashboards d'administration, plateformes de réservation et tunnels de vente. Solide expérience en conception et gestion de bases de données SQL/NoSQL (PostgreSQL, MongoDB) et en chaînes de qualité (tests automatisés, CI/CD GitHub Actions). Habitué aux rituels Scrum, à la coordination directe avec les clients et aux phases de recette, de livraison et de démonstration. A mené une réflexion algorithmique concrète (outil d'automatisation réduisant de **70%** le temps de traitement) et pratique une veille technologique active. Atout complémentaire : Python (PyQt5).",
         "skills": [
-          { "category": "Front-End & UI", "items": "React.js, Next.js, TypeScript, Tailwind CSS, JavaScript (ES6+), HTML5, CSS3, Redux, Material Design." },
-          { "category": "Qualité & Performance", "items": "Tests unitaires automatisés, linting, pipelines CI/CD (GitHub Actions), revues de code, interfaces ergonomiques et responsive." },
-          { "category": "Bases de Données", "items": "SQL : PostgreSQL (modélisation relationnelle, requêtes complexes) · NoSQL : MongoDB." },
-          { "category": "Back-End & Langages", "items": "Node.js, Express.js, NestJS, architecture RESTful, webhooks, Python (PyQt5)." },
-          { "category": "Méthodes & Outils", "items": "Scrum/Agile, Git, GitHub, Docker, Postman, veille technologique." }
+          {
+            "category": "Front-End & UI",
+            "items": "React.js, Next.js, TypeScript, Tailwind CSS, JavaScript (ES6+), HTML5, CSS3, Redux, Material Design."
+          },
+          {
+            "category": "Qualité & Performance",
+            "items": "Tests unitaires automatisés, linting, pipelines CI/CD (GitHub Actions), revues de code, interfaces ergonomiques et responsive."
+          },
+          {
+            "category": "Bases de Données",
+            "items": "SQL : PostgreSQL (modélisation relationnelle, requêtes complexes) · NoSQL : MongoDB."
+          },
+          {
+            "category": "Back-End & Langages",
+            "items": "Node.js, Express.js, NestJS, architecture RESTful, webhooks, Python (PyQt5)."
+          },
+          {
+            "category": "Méthodes & Outils",
+            "items": "Scrum/Agile, Git, GitHub, Docker, Postman, veille technologique."
+          }
         ]
       },
-      "experience_ids": ["exp_freelance_fullstack", "exp_pfe", "exp_gct"],
-      "project_ids": ["proj_eventify", "proj_applyflow", "proj_realestate"]
+      "experience_ids": [
+        "exp_freelance_fullstack",
+        "exp_pfe",
+        "exp_gct"
+      ],
+      "project_ids": [
+        "proj_eventify",
+        "proj_applyflow",
+        "proj_realestate"
+      ],
+      "show_certifications": "no"
     }
   },
   "experiences": [
@@ -111,9 +127,18 @@
   ],
   "languages": {
     "fr": [
-      { "name": "Français", "level": "Courant / Professionnel" },
-      { "name": "Anglais", "level": "Professionnel" },
-      { "name": "Arabe", "level": "Langue maternelle" }
+      {
+        "name": "Français",
+        "level": "Courant / Professionnel"
+      },
+      {
+        "name": "Anglais",
+        "level": "Professionnel"
+      },
+      {
+        "name": "Arabe",
+        "level": "Langue maternelle"
+      }
     ]
   }
 }

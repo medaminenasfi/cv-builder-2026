@@ -1,14 +1,8 @@
 {
   "personal_info": {
-    "name": "Mohamed Amine Nasfi",
-    "phone": "+216 27 711 810",
-    "email": "medaminenasfy@gmail.com",
-    "location": { "fr": "Gabès, Tunisie" },
-    "links": [
-      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/" },
-      { "name": "GitHub", "url": "https://github.com/medaminenasfi" },
-      { "name": "Portfolio", "url": "https://mohamedamine-dev.onrender.com" }
-    ]
+    "location": {
+      "fr": "Gabès, Tunisie"
+    }
   },
   "profiles": {
     "tailored": {
@@ -16,13 +10,38 @@
         "subtitle": "Développeur Front-End | React.js · Next.js · TypeScript | API REST · UI Responsive",
         "summary": "Développeur front-end orienté interfaces web fiables et maintenables, avec une expérience en React.js, Next.js, JavaScript, TypeScript et intégration d'API REST. A livré 4 applications clientes de l'analyse des besoins à la mise en production, ainsi qu'une plateforme web et mobile avec React.js et Flutter. Habitué à intégrer des interfaces responsive, connecter les écrans aux services back-end, tester, déboguer et documenter le code. Diplômé en Systèmes d'Information (Mention Très Bien), autonome et motivé pour approfondir Vue.js et Angular dans des projets internationaux.",
         "skills": [
-          { "category": "Front-End", "items": "React.js, Next.js, JavaScript, TypeScript, HTML5, CSS3, Tailwind CSS, interfaces responsive." },
-          { "category": "UI & Mobile", "items": "Flutter, Dart, Material Design, conception multiplateforme, intégration d'interfaces." },
-          { "category": "API & Données", "items": "API REST, JWT, intégration de services tiers, PostgreSQL, MongoDB, SQL." },
-          { "category": "Qualité", "items": "Tests automatisés, débogage, optimisation et maintenance corrective, documentation technique." },
-          { "category": "Outils & DevOps", "items": "Git, GitHub, GitHub Actions, Docker, Linux, Postman." }
+          {
+            "category": "Front-End",
+            "items": "React.js, Next.js, JavaScript, TypeScript, HTML5, CSS3, Tailwind CSS, interfaces responsive."
+          },
+          {
+            "category": "UI & Mobile",
+            "items": "Flutter, Dart, Material Design, conception multiplateforme, intégration d'interfaces."
+          },
+          {
+            "category": "API & Données",
+            "items": "API REST, JWT, intégration de services tiers, PostgreSQL, MongoDB, SQL."
+          },
+          {
+            "category": "Qualité",
+            "items": "Tests automatisés, débogage, optimisation et maintenance corrective, documentation technique."
+          },
+          {
+            "category": "Outils & DevOps",
+            "items": "Git, GitHub, GitHub Actions, Docker, Linux, Postman."
+          }
         ]
-      }
+      },
+      "experience_ids": [
+        "exp_freelance_fullstack",
+        "exp_pfe",
+        "exp_gct"
+      ],
+      "project_ids": [
+        "proj_eventify",
+        "proj_applyflow"
+      ],
+      "show_certifications": "no"
     }
   },
   "experiences": [
@@ -96,9 +115,18 @@
   ],
   "languages": {
     "fr": [
-      { "name": "Français", "level": "Professionnel" },
-      { "name": "Anglais", "level": "Professionnel" },
-      { "name": "Arabe", "level": "Langue maternelle" }
+      {
+        "name": "Français",
+        "level": "Professionnel"
+      },
+      {
+        "name": "Anglais",
+        "level": "Professionnel"
+      },
+      {
+        "name": "Arabe",
+        "level": "Langue maternelle"
+      }
     ]
   }
 }

@@ -1,17 +1,9 @@
 {
   "personal_info": {
-    "name": "Mohamed Amine Nasfi",
-    "phone": "+216 27 711 810",
-    "email": "medaminenasfy@gmail.com",
     "location": {
       "fr": "Gabès, Tunisie — mobilité nationale",
       "en": "Gabes, Tunisia — nationwide mobility"
-    },
-    "links": [
-      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/" },
-      { "name": "GitHub", "url": "https://github.com/medaminenasfi" },
-      { "name": "Portfolio", "url": "https://mohamedamine-dev.onrender.com" }
-    ]
+    }
   },
   "profiles": {
     "tailored": {
@@ -19,16 +11,42 @@
         "subtitle": "Opérateur Help Desk | Support Utilisateurs & Suivi des Demandes | Trilingue AR / FR / EN",
         "summary": "Profil support orienté service client : réception et qualification des demandes, classement par nature et priorité, suivi documenté jusqu'à la résolution et escalade vers les équipes techniques lorsque nécessaire. J'assure actuellement le support quotidien d'utilisateurs non techniques (postes de travail, périphériques, incidents logiciels) et la gestion de la relation client de 4 clients internationaux, avec mise à jour régulière des statuts et reporting. Arabe langue maternelle, français courant et anglais professionnel ; maîtrise des outils bureautiques (Word, Excel) et des outils de suivi de tâches. Rigueur, écoute et sens du service, disponible en horaires décalés (shifts) sur Tunis.",
         "skills": [
-          { "category": "Help Desk & Support Utilisateurs", "items": "Réception et qualification des demandes et réclamations clients, classement par nature et niveau de priorité selon les procédures, suivi jusqu'à la résolution, escalade vers les équipes techniques, mise à jour des statuts dans les outils de gestion." },
-          { "category": "Maintenance Informatique", "items": "Diagnostic de pannes matérielles et logicielles, installation et mise en service de postes de travail et de périphériques, dépannage sur site et à distance." },
-          { "category": "Communication & Service Client", "items": "Assistance d'utilisateurs non techniques avec écoute et pédagogie, communication professionnelle en arabe (langue maternelle), français et anglais, gestion des demandes avec calme et réactivité." },
-          { "category": "Outils & Bureautique", "items": "Microsoft Word, Excel, e-mail et visioconférence, documentation technique et bases de connaissances, outils de suivi (Trello, GitHub Projects)." },
-          { "category": "Organisation", "items": "Respect des procédures établies, suivi documenté des interventions, comptes rendus d'activité, priorisation des demandes et travail en équipe." },
-          { "category": "Disponibilité", "items": "Horaires décalés (système de shift), mobilité Grand Tunis, Permis B." }
+          {
+            "category": "Help Desk & Support Utilisateurs",
+            "items": "Réception et qualification des demandes et réclamations clients, classement par nature et niveau de priorité selon les procédures, suivi jusqu'à la résolution, escalade vers les équipes techniques, mise à jour des statuts dans les outils de gestion."
+          },
+          {
+            "category": "Maintenance Informatique",
+            "items": "Diagnostic de pannes matérielles et logicielles, installation et mise en service de postes de travail et de périphériques, dépannage sur site et à distance."
+          },
+          {
+            "category": "Communication & Service Client",
+            "items": "Assistance d'utilisateurs non techniques avec écoute et pédagogie, communication professionnelle en arabe (langue maternelle), français et anglais, gestion des demandes avec calme et réactivité."
+          },
+          {
+            "category": "Outils & Bureautique",
+            "items": "Microsoft Word, Excel, e-mail et visioconférence, documentation technique et bases de connaissances, outils de suivi (Trello, GitHub Projects)."
+          },
+          {
+            "category": "Organisation",
+            "items": "Respect des procédures établies, suivi documenté des interventions, comptes rendus d'activité, priorisation des demandes et travail en équipe."
+          },
+          {
+            "category": "Disponibilité",
+            "items": "Horaires décalés (système de shift), mobilité Grand Tunis, Permis B."
+          }
         ]
       },
-      "experience_ids": ["exp_ortho", "exp_freelance_client", "exp_gct"],
-      "project_ids": ["proj_rental", "proj_eventify"]
+      "experience_ids": [
+        "exp_ortho",
+        "exp_freelance_client",
+        "exp_gct"
+      ],
+      "project_ids": [
+        "proj_rental",
+        "proj_eventify"
+      ],
+      "show_certifications": "no"
     }
   },
   "experiences": [
@@ -129,26 +147,20 @@
       }
     }
   ],
-  "education": [
-    {
-      "institution": "ESSAT Gabès",
-      "fr": {
-        "degree": "Licence en Systèmes d'Information --- Mention Très Bien",
-        "dates": "2022 -- 2025",
-        "location": "Gabès, Tunisie"
-      },
-      "en": {
-        "degree": "Bachelor in Information Systems --- Highest Honors (Mention Très Bien)",
-        "dates": "2022 -- 2025",
-        "location": "Gabes, Tunisia"
-      }
-    }
-  ],
   "languages": {
     "fr": [
-      { "name": "Arabe", "level": "Langue maternelle" },
-      { "name": "Français", "level": "Courant / Professionnel" },
-      { "name": "Anglais", "level": "Professionnel" }
+      {
+        "name": "Arabe",
+        "level": "Langue maternelle"
+      },
+      {
+        "name": "Français",
+        "level": "Courant / Professionnel"
+      },
+      {
+        "name": "Anglais",
+        "level": "Professionnel"
+      }
     ]
   }
 }

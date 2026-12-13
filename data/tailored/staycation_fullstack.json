@@ -1,17 +1,9 @@
 {
   "personal_info": {
-    "name": "Mohamed Amine Nasfi",
-    "phone": "+216 27 711 810",
-    "email": "medaminenasfy@gmail.com",
     "location": {
       "fr": "Gabès, Tunisie (Remote-First — Disponible pour présences mensuelles à Paris)",
       "en": "Gabes, Tunisia (Remote-First — Available for monthly Paris visits)"
-    },
-    "links": [
-      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/" },
-      { "name": "GitHub", "url": "https://github.com/medaminenasfi" },
-      { "name": "Portfolio", "url": "https://mohamedamine-dev.onrender.com" }
-    ]
+    }
   },
   "profiles": {
     "tailored": {
@@ -19,30 +11,81 @@
         "subtitle": "Full-Stack Developer | React/Next.js · Node.js/NestJS · PostgreSQL | E-Commerce & Booking Platforms",
         "summary": "Full-stack developer who has shipped **4 end-to-end B2C products** (React/Next.js, Node.js/NestJS, PostgreSQL) as an independent remote contractor, owning every stage from problem definition with clients to production deployment and monitoring. Built secure booking and e-commerce flows (Stripe checkout, Twilio OTP, JWT/OAuth), including Eventify, a complete online ticketing platform. Strong SQL and PostgreSQL skills (schema design, complex queries) complemented by MongoDB, plus production operations on Linux VPS (Docker, Nginx, log monitoring, automated SSL). Sensitive to code quality: CI/CD pipelines running unit tests and linting before every release, pragmatic refactoring. Bachelor in Information Systems (Highest Honors), fluent French and professional English, used to asynchronous collaboration in distributed teams.",
         "skills": [
-          { "category": "Front-End", "items": "React.js, Next.js, TypeScript, Tailwind CSS, Redux, HTML5, CSS3, Material Design." },
-          { "category": "Back-End & API", "items": "Node.js, NestJS, Express.js, RESTful microservices, webhooks, JWT/OAuth authentication." },
-          { "category": "Databases", "items": "PostgreSQL (relational modeling, complex queries), SQL, MongoDB." },
-          { "category": "Quality & Production", "items": "Automated unit testing, code reviews, refactoring, CI/CD (GitHub Actions), log monitoring, incident diagnosis." },
-          { "category": "Cloud & DevOps", "items": "Docker, Linux VPS, Nginx reverse proxy, SSL certificates, uptime monitoring." },
-          { "category": "Mobile", "items": "Flutter, Dart (cross-platform apps)." },
-          { "category": "Tools", "items": "Git, GitHub, Postman, Agile/Scrum workflows." }
+          {
+            "category": "Front-End",
+            "items": "React.js, Next.js, TypeScript, Tailwind CSS, Redux, HTML5, CSS3, Material Design."
+          },
+          {
+            "category": "Back-End & API",
+            "items": "Node.js, NestJS, Express.js, RESTful microservices, webhooks, JWT/OAuth authentication."
+          },
+          {
+            "category": "Databases",
+            "items": "PostgreSQL (relational modeling, complex queries), SQL, MongoDB."
+          },
+          {
+            "category": "Quality & Production",
+            "items": "Automated unit testing, code reviews, refactoring, CI/CD (GitHub Actions), log monitoring, incident diagnosis."
+          },
+          {
+            "category": "Cloud & DevOps",
+            "items": "Docker, Linux VPS, Nginx reverse proxy, SSL certificates, uptime monitoring."
+          },
+          {
+            "category": "Mobile",
+            "items": "Flutter, Dart (cross-platform apps)."
+          },
+          {
+            "category": "Tools",
+            "items": "Git, GitHub, Postman, Agile/Scrum workflows."
+          }
         ]
       },
       "fr": {
         "subtitle": "Développeur Full-Stack | React/Next.js · Node.js/NestJS · PostgreSQL | E-Commerce & Réservation",
         "summary": "Développeur full-stack ayant livré **4 produits B2C complets** (React/Next.js, Node.js/NestJS, PostgreSQL) en tant que prestataire indépendant à distance, avec la responsabilité de toutes les étapes : de la définition du besoin avec les clients jusqu'au déploiement et à la surveillance en production. Conçu des flux sécurisés de réservation et d'e-commerce (Stripe, OTP Twilio, JWT/OAuth), dont Eventify, une plateforme complète de billetterie en ligne. Solide maîtrise de SQL et PostgreSQL (modélisation, requêtes complexes) complétée par MongoDB, et exploitation production sous Linux VPS (Docker, Nginx, monitoring des logs, SSL automatisé). Attention portée à la qualité du code : pipelines CI/CD avec tests unitaires et linting avant chaque mise en production. Licence en Systèmes d'Information (Mention Très Bien), français courant et anglais professionnel, habitué à la collaboration asynchrone en équipe distribuée.",
         "skills": [
-          { "category": "Front-End", "items": "React.js, Next.js, TypeScript, Tailwind CSS, Redux, HTML5, CSS3, Material Design." },
-          { "category": "Back-End & API", "items": "Node.js, NestJS, Express.js, microservices RESTful, webhooks, authentification JWT/OAuth." },
-          { "category": "Bases de Données", "items": "PostgreSQL (modélisation relationnelle, requêtes complexes), SQL, MongoDB." },
-          { "category": "Qualité & Production", "items": "Tests unitaires automatisés, revues de code, refactoring, CI/CD (GitHub Actions), monitoring des logs, diagnostic d'incidents." },
-          { "category": "Cloud & DevOps", "items": "Docker, VPS Linux, reverse-proxy Nginx, certificats SSL, supervision de disponibilité." },
-          { "category": "Mobile", "items": "Flutter, Dart (applications cross-platform)." },
-          { "category": "Outils", "items": "Git, GitHub, Postman, workflows Agile/Scrum." }
+          {
+            "category": "Front-End",
+            "items": "React.js, Next.js, TypeScript, Tailwind CSS, Redux, HTML5, CSS3, Material Design."
+          },
+          {
+            "category": "Back-End & API",
+            "items": "Node.js, NestJS, Express.js, microservices RESTful, webhooks, authentification JWT/OAuth."
+          },
+          {
+            "category": "Bases de Données",
+            "items": "PostgreSQL (modélisation relationnelle, requêtes complexes), SQL, MongoDB."
+          },
+          {
+            "category": "Qualité & Production",
+            "items": "Tests unitaires automatisés, revues de code, refactoring, CI/CD (GitHub Actions), monitoring des logs, diagnostic d'incidents."
+          },
+          {
+            "category": "Cloud & DevOps",
+            "items": "Docker, VPS Linux, reverse-proxy Nginx, certificats SSL, supervision de disponibilité."
+          },
+          {
+            "category": "Mobile",
+            "items": "Flutter, Dart (applications cross-platform)."
+          },
+          {
+            "category": "Outils",
+            "items": "Git, GitHub, Postman, workflows Agile/Scrum."
+          }
         ]
       },
-      "experience_ids": ["exp_freelance_fullstack", "exp_pfe", "exp_gct"],
-      "project_ids": ["proj_eventify", "proj_applyflow", "proj_realestate"]
+      "experience_ids": [
+        "exp_freelance_fullstack",
+        "exp_pfe",
+        "exp_gct"
+      ],
+      "project_ids": [
+        "proj_eventify",
+        "proj_applyflow",
+        "proj_realestate"
+      ],
+      "show_certifications": "no"
     }
   },
   "experiences": [
@@ -172,14 +215,32 @@
   ],
   "languages": {
     "fr": [
-      { "name": "Français", "level": "Courant / Professionnel" },
-      { "name": "Anglais", "level": "Professionnel" },
-      { "name": "Arabe", "level": "Langue maternelle" }
+      {
+        "name": "Français",
+        "level": "Courant / Professionnel"
+      },
+      {
+        "name": "Anglais",
+        "level": "Professionnel"
+      },
+      {
+        "name": "Arabe",
+        "level": "Langue maternelle"
+      }
     ],
     "en": [
-      { "name": "French", "level": "Fluent / Professional" },
-      { "name": "English", "level": "Professional Working" },
-      { "name": "Arabic", "level": "Native" }
+      {
+        "name": "French",
+        "level": "Fluent / Professional"
+      },
+      {
+        "name": "English",
+        "level": "Professional Working"
+      },
+      {
+        "name": "Arabic",
+        "level": "Native"
+      }
     ]
   }
 }

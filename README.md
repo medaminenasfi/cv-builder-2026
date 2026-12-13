@@ -41,12 +41,14 @@ The system maintains a single source of truth (SSOT) across dual career tracks, 
 ```text
 cv-builder/
 ├── data/
-│   ├── cv_master.json                    # Bilingual master profile (JSON SSOT) — it_support + fullstack tracks
-│   ├── tailored/                         # Per-posting tailored CV profiles (e.g. lip_belgique_web_dev.json)
+│   ├── cv_master.json                    # Generated JSON copy of MASTER_PROFILE.md (never edit by hand)
+│   ├── tailored/                         # Per-posting CVs: only what differs from the master, laid over it
+│   ├── skills/                           # Optional skill blocks for --skills-file
 │   └── letters/                          # Per-posting cover-letter content (e.g. socomec_support_it.json)
 ├── scripts/
 │   ├── generate_cv.py                    # Renders LaTeX CV → compiles PDF (output/cv/<name>/)
 │   └── generate_cover_letter.py          # Renders LaTeX cover letter → compiles PDF (output/cover_letter/<name>/)
+│   └── profile_md.py                     # Reads MASTER_PROFILE.md; writes the data/cv_master.json copy
 ├── bin/
 │   └── tectonic.exe                      # Local only (git-ignored): download the Windows build here, or install Tectonic on PATH
 ├── output/                               # Type-first: one subfolder per job application
@@ -60,7 +62,7 @@ cv-builder/
 │           ├── cover_letter_fr.pdf
 │           ├── cover_letter_fr.tex
 │           └── lettre_motivation_fr.md   # plain-text paste-ready version
-├── MASTER_PROFILE.md                     # Comprehensive human-readable master profile
+├── MASTER_PROFILE.md                     # THE single source: rules & evidence (Part 1) + CV data read by the generator (Part 2)
 ├── tests/
 │   └── test_generation.py                # Stdlib unittest: LaTeX escaping, language fallback, engine detection
 ├── .agents/skills/
@@ -70,6 +72,30 @@ cv-builder/
 │   └── cover-letter/                     # Letter method (5 sources), QA checklist, FR conventions
 └── README.md                             # Documentation & user manual
 ```
+
+---
+
+## 🗂️ Where your profile lives (one file)
+
+Edit **only [`MASTER_PROFILE.md`](MASTER_PROFILE.md)**:
+
+* **Part 1 — Rules & Evidence**: what may and may not be claimed, skills evidence, certifications, matching strategy.
+* **Part 2 — CV Data** (after the `<!-- CV-DATA:START -->` line): experiences, projects, education, certifications, languages and the ready-made tracks (`it_support`, `fullstack`, `tailored`). `generate_cv.py` reads it directly, so a change there shows up in the next build.
+
+Part 2 format, by example:
+
+```markdown
+### exp_gct
+- company: Groupe Chimique Tunisien (GCT)
+- note: Stack confirmed PHP + SQL.        (note / repo / more_highlights are never printed)
+- en.title: Web Developer --- Intern
+- en.highlights:
+  - Engineered internal data automation tool (PHP, SQL)...
+```
+
+Per-job files in `data/tailored/` hold **only what differs** (usually `profiles.tailored`); everything else comes from the master. A record with the same id replaces the master's one for that CV only. Old tailored files set `show_certifications: no` so they rebuild exactly as sent.
+
+`data/cv_master.json` is a generated copy for tools; refresh it with `python scripts/profile_md.py` (a test fails if it is stale).
 
 ---
 
@@ -116,7 +142,7 @@ python scripts/generate_cv.py --track it_support --lang fr --skills-file data/sk
 
 | Flag | Short | Default | Description |
 | :--- | :---: | :---: | :--- |
-| `--input` | `-i` | `data/cv_master.json` | Source JSON file. |
+| `--input` | `-i` | master only | Tailored JSON laid over `MASTER_PROFILE.md` (only what differs for one job). |
 | `--track` | `-t` | `it_support` | `it_support`, `fullstack`, or `tailored`. |
 | `--lang` | `-l` | `fr` | `fr` or `en`. |
 | `--output` | `-o` | Auto-named | Custom filename (without folder → lands in `output/cv/<name>/`). |

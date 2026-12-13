@@ -1,17 +1,9 @@
 {
   "personal_info": {
-    "name": "Mohamed Amine Nasfi",
-    "phone": "+216 27 711 810",
-    "email": "medaminenasfy@gmail.com",
     "location": {
       "fr": "Gabès, Tunisie — mobilité nationale",
       "en": "Gabes, Tunisia — nationwide mobility"
-    },
-    "links": [
-      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/" },
-      { "name": "GitHub", "url": "https://github.com/medaminenasfi" },
-      { "name": "Portfolio", "url": "https://mohamedamine-dev.onrender.com" }
-    ]
+    }
   },
   "profiles": {
     "tailored": {
@@ -19,15 +11,38 @@
         "subtitle": "Rental Sales Agent | Relation Client & Vente | Trilingue FR / EN / AR | Permis B",
         "summary": "Profil relation client trilingue (français, anglais, arabe) avec une expérience concrète d'accompagnement d'utilisateurs au quotidien et de gestion de la relation client internationale en freelance : accueil, identification des besoins, proposition de solutions, suivi et fidélisation de 4 clients étrangers de la première prise de contact au support après livraison. Connaît le métier de la location de l'intérieur pour avoir conçu deux systèmes dédiés : un ERP de gestion de locations (contrats, facturation, statistiques) et une plateforme de réservation en ligne avec paiements sécurisés (Stripe). Titulaire du Permis B avec une conduite régulière, disponible rapidement sur Tunis, y compris en planning rotatif avec week-ends.",
         "skills": [
-          { "category": "Relation Client & Vente", "items": "Accueil et accompagnement des clients, identification des besoins, proposition de services adaptés, traitement des demandes et réclamations, fidélisation." },
-          { "category": "Langues", "items": "Français (courant, professionnel), Anglais (professionnel), Arabe (langue maternelle) — accueil de clientèle nationale et internationale." },
-          { "category": "Location & Réservation", "items": "Conception d'un ERP de gestion de locations (contrats, facturation, statistiques) et d'une plateforme de réservation en ligne (disponibilités, tunnel de paiement Stripe, confirmations OTP)." },
-          { "category": "Facturation & Outils", "items": "Paiements en ligne (Stripe), facturation automatisée, suivi de dossiers (Trello, GitHub Projects), installation de suites bureautiques, Postman, Git." },
-          { "category": "Mobilité", "items": "Permis B (conduite régulière), disponible sur Tunis et horaires décalés (planning rotatif, week-ends et jours fériés)." }
+          {
+            "category": "Relation Client & Vente",
+            "items": "Accueil et accompagnement des clients, identification des besoins, proposition de services adaptés, traitement des demandes et réclamations, fidélisation."
+          },
+          {
+            "category": "Langues",
+            "items": "Français (courant, professionnel), Anglais (professionnel), Arabe (langue maternelle) — accueil de clientèle nationale et internationale."
+          },
+          {
+            "category": "Location & Réservation",
+            "items": "Conception d'un ERP de gestion de locations (contrats, facturation, statistiques) et d'une plateforme de réservation en ligne (disponibilités, tunnel de paiement Stripe, confirmations OTP)."
+          },
+          {
+            "category": "Facturation & Outils",
+            "items": "Paiements en ligne (Stripe), facturation automatisée, suivi de dossiers (Trello, GitHub Projects), installation de suites bureautiques, Postman, Git."
+          },
+          {
+            "category": "Mobilité",
+            "items": "Permis B (conduite régulière), disponible sur Tunis et horaires décalés (planning rotatif, week-ends et jours fériés)."
+          }
         ]
       },
-      "experience_ids": ["exp_ortho", "exp_freelance_client", "exp_gct"],
-      "project_ids": ["proj_rental", "proj_eventify"]
+      "experience_ids": [
+        "exp_ortho",
+        "exp_freelance_client",
+        "exp_gct"
+      ],
+      "project_ids": [
+        "proj_rental",
+        "proj_eventify"
+      ],
+      "show_certifications": "no"
     }
   },
   "experiences": [
@@ -128,26 +143,20 @@
       }
     }
   ],
-  "education": [
-    {
-      "institution": "ESSAT Gabès",
-      "fr": {
-        "degree": "Licence en Systèmes d'Information --- Mention Très Bien",
-        "dates": "2022 -- 2025",
-        "location": "Gabès, Tunisie"
-      },
-      "en": {
-        "degree": "Bachelor in Information Systems --- Highest Honors (Mention Très Bien)",
-        "dates": "2022 -- 2025",
-        "location": "Gabes, Tunisia"
-      }
-    }
-  ],
   "languages": {
     "fr": [
-      { "name": "Français", "level": "Courant / Professionnel" },
-      { "name": "Anglais", "level": "Professionnel" },
-      { "name": "Arabe", "level": "Langue maternelle" }
+      {
+        "name": "Français",
+        "level": "Courant / Professionnel"
+      },
+      {
+        "name": "Anglais",
+        "level": "Professionnel"
+      },
+      {
+        "name": "Arabe",
+        "level": "Langue maternelle"
+      }
     ]
   }
 }

@@ -8,7 +8,7 @@ description: >-
 
 # Job Matcher & Gap Assessor Skill
 
-This skill provides an objective, rigorous system for evaluating any job opportunity against the candidate's verified background in [MASTER_PROFILE.md](file:///c:/Users/Medam/Desktop/cv%20builder/MASTER_PROFILE.md).
+This skill provides an objective, rigorous system for evaluating any job opportunity against the candidate's verified background in [MASTER_PROFILE.md](../../../MASTER_PROFILE.md).
 
 It calculates quantitative fit metrics, categorizes skill overlaps, flags potential roadblocks, and produces an actionable roadmap for adapting the candidate's CV and interview positioning.
 
@@ -157,7 +157,7 @@ Extract and structure:
 - **Core Working Language**: French, English, or Bilingual.
 - **Work Model**: On-site (location), Hybrid, or Full Remote.
 
-### Step 2: Cross-Reference against [MASTER_PROFILE.md](file:///c:/Users/Medam/Desktop/cv%20builder/MASTER_PROFILE.md)
+### Step 2: Cross-Reference against [MASTER_PROFILE.md](../../../MASTER_PROFILE.md)
 Check each extracted requirement against Mohamed Amine's verified profile:
 - Primary stack (React/Next.js, Node/Express/NestJS, Python, PHP, PostgreSQL, MongoDB).
 - IT Support capabilities (Windows 10/11, hardware troubleshooting, structured cabling, IP camera CCTV, router configuration).
