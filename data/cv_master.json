@@ -10,7 +10,7 @@
     "links": [
       { "name": "LinkedIn", "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/" },
       { "name": "GitHub", "url": "https://github.com/medaminenasfi" },
-      { "name": "Portfolio", "url": "https://mohamedamine-portfolio.onrender.com" }
+      { "name": "Portfolio", "url": "https://mohamedamine-dev.onrender.com" }
     ]
   },
   "profiles": {
@@ -24,7 +24,7 @@
           { "category": "Réseau & Sécurité", "items": "Câblage (installation vidéosurveillance), adressage IP, configuration routeur, accès distant sécurisé, certificats SSL." },
           { "category": "Vidéosurveillance", "items": "Installation et configuration de systèmes de caméras de sécurité." },
           { "category": "Infrastructure", "items": "Docker, Nginx, hébergement VPS." },
-          { "category": "Bases de Données", "items": "PostgreSQL, MongoDB, SQL." },
+          { "category": "Bases de Données", "items": "PostgreSQL, MongoDB, SQL, Prisma, Mongoose, SQLite." },
           { "category": "Bureautique & Collaboration", "items": "Microsoft 365 en usage utilisateur courant : messagerie Outlook, réunions et échanges Teams, stockage et partage de fichiers OneDrive/SharePoint (non administrateur de ces services)." },
           { "category": "Outils", "items": "Git, GitHub, Postman." }
         ]
@@ -38,7 +38,7 @@
           { "category": "Networking & Security", "items": "Ethernet cabling, IP addressing/subnetting, router configuration, secure remote access, SSL certificates." },
           { "category": "Surveillance", "items": "IP security camera installation, cabling, and remote streaming setup." },
           { "category": "Infrastructure", "items": "Docker, Nginx, Linux VPS hosting." },
-          { "category": "Databases", "items": "PostgreSQL, MongoDB, SQL." },
+          { "category": "Databases", "items": "PostgreSQL, MongoDB, SQL, Prisma, Mongoose, SQLite." },
           { "category": "Office & Collaboration", "items": "Microsoft 365 end-user proficiency: Outlook mail, Teams meetings and chat, OneDrive/SharePoint file sharing (not an administrator of these services)." },
           { "category": "Tools", "items": "Git, GitHub, Postman." }
         ]
@@ -52,12 +52,12 @@
         "summary": "Développeur full-stack qui prend en charge une application de l'analyse des besoins à la mise en production : conception d'API REST, développement d'interfaces React.js/Next.js et modélisation de bases PostgreSQL/MongoDB. A livré 4 applications clientes en freelance (paiement Stripe, OTP Twilio, authentification JWT) ainsi qu'une plateforme full-stack en équipe livrée en sprints Agile. Administre les environnements de production sous Linux (Docker, Nginx, VPS) avec pipelines CI/CD GitHub Actions et tests automatisés. Diplômé en Systèmes d'Information (Mention Très Bien), également à l'aise en TypeScript/NestJS et Flutter ; autonome, rigoureux, bilingue français-anglais.",
         "skills": [
           { "category": "Langages", "items": "JavaScript, TypeScript, Python, PHP, HTML, CSS." },
-          { "category": "Front-End", "items": "React.js, Next.js." },
+          { "category": "Front-End", "items": "React.js, Next.js, Angular, Tailwind CSS, shadcn/ui, Framer Motion, i18n/RTL." },
           { "category": "Back-End", "items": "Node.js, Express.js, NestJS; Laravel/PHP (formation académique)." },
           { "category": "API & Intégrations", "items": "Conception & consommation d'API REST, intégration d'API tierces et de paiement (Stripe, Twilio), JWT, SSL." },
-          { "category": "Bases de Données", "items": "PostgreSQL, MongoDB, SQL." },
-          { "category": "Tests & Qualité", "items": "Tests avant déploiement (CI/CD), correction de bugs, documentation technique." },
-          { "category": "Outils & DevOps", "items": "Git, GitHub, GitHub Actions (CI/CD), Docker, Linux, Postman; AWS (notions)." }
+          { "category": "Bases de Données", "items": "PostgreSQL, MongoDB, SQL, Prisma, Mongoose, SQLite." },
+          { "category": "Tests & Qualité", "items": "Tests end-to-end Playwright, tests avant déploiement (CI/CD), correction de bugs, documentation technique." },
+          { "category": "Outils & DevOps", "items": "Git, GitHub, GitHub Actions (CI/CD), Docker, Nginx, Linux, Postman, Render, Vercel; AWS (notions)." }
         ]
       },
       "en": {
@@ -65,12 +65,12 @@
         "summary": "Full-stack engineer who owns features end-to-end — from requirements analysis to production release: REST API design, React.js/Next.js interfaces, and relational/NoSQL data modeling (PostgreSQL, MongoDB). Delivered 4 freelance client applications (Stripe payments, Twilio OTP, JWT authentication) plus an Agile team platform, and administers the Linux production stack (Docker, Nginx, VPS) with GitHub Actions CI/CD and automated tests. Bachelor in Information Systems (Highest Honors); also works with TypeScript/NestJS and Flutter. Self-driven, methodical, and bilingual in French and English.",
         "skills": [
           { "category": "Languages", "items": "JavaScript, TypeScript, Python, PHP, HTML5, CSS3." },
-          { "category": "Front-End", "items": "React.js, Next.js, Tailwind CSS." },
+          { "category": "Front-End", "items": "React.js, Next.js, Angular, Tailwind CSS, shadcn/ui, Framer Motion, i18n/RTL." },
           { "category": "Back-End", "items": "Node.js, Express.js, NestJS, RESTful APIs; Laravel/PHP (academic training)." },
           { "category": "APIs & Integrations", "items": "REST API design & consumption, third-party payments (Stripe), SMS OTP (Twilio), JWT, SSL." },
-          { "category": "Databases", "items": "PostgreSQL, MongoDB, SQL." },
-          { "category": "Testing & Quality", "items": "Automated CI/CD testing, debugging, comprehensive technical documentation." },
-          { "category": "DevOps & Tools", "items": "Git, GitHub, GitHub Actions (CI/CD), Docker, Linux VPS, Postman; AWS (basic knowledge)." }
+          { "category": "Databases", "items": "PostgreSQL, MongoDB, SQL, Prisma, Mongoose, SQLite." },
+          { "category": "Testing & Quality", "items": "Playwright end-to-end tests, automated CI/CD testing, debugging, technical documentation." },
+          { "category": "DevOps & Tools", "items": "Git, GitHub, GitHub Actions (CI/CD), Docker, Nginx, Linux VPS, Postman, Render, Vercel; AWS (basic knowledge)." }
         ]
       },
       "experience_ids": ["exp_freelance_fullstack", "exp_pfe", "exp_gct"],
@@ -223,75 +223,291 @@
   ],
   "projects": [
     {
-      "id": "proj_eventify",
-      "tech": "Node.js · PostgreSQL · React.js · Flutter · Stripe",
-      "fr": {
-        "title": "Eventify --- Plateforme de Réservation d'Événements",
-        "description": "Plateforme complète (web + mobile) avec tunnel de paiement sécurisé Stripe, vérification OTP via Twilio et authentification JWT."
-      },
-      "en": {
-        "title": "Eventify --- Event Ticketing & Booking Platform",
-        "description": "Full-stack web & mobile booking platform with secure Stripe payment flow, Twilio SMS OTP verification, and JWT role-based authentication."
-      }
-    },
-    {
       "id": "proj_realestate",
-      "tech": "Next.js · Node.js · PostgreSQL",
+      "tech": "Next.js 15 · TypeScript · Node.js/Express · PostgreSQL · Tailwind CSS",
       "fr": {
-        "title": "Plateforme d'Investissement Immobilier",
-        "description": "Plateforme immobilière destinée aux investisseurs : parcours d'onboarding, formulaires dynamiques et tableau de bord admin de gestion des leads."
+        "title": "Club Rendement+ --- Plateforme d'Investissement Immobilier",
+        "description": "Plateforme client freelance pour un conseil en investissement immobilier : recherche d'annonces agrégées, simulation de rendement net et de crédit, opportunités ciblées ; un second site (CR+ Neuf) offre aux promoteurs un CRM intégré pour lots et leads."
       },
       "en": {
-        "title": "Club Rendement+ --- Real Estate Investment SaaS",
-        "description": "Investor portal featuring interactive onboarding workflows, dynamic lead capture forms, and administrative pipeline management dashboard."
-      }
-    },
-    {
-      "id": "proj_scraper",
-      "tech": "Python · BeautifulSoup · Scrapy · Selenium · Pandas",
-      "fr": {
-        "title": "Universal Web Scraper",
-        "description": "Outil de collecte de données en Python détectant automatiquement les sites statiques et dynamiques, avec extraction et nettoyage automatisés."
-      },
-      "en": {
-        "title": "Universal Web Scraper --- Automated Data Harvester",
-        "description": "Python data harvesting engine automatically handling static and dynamic DOM rendering, extracting and cleaning structured datasets into JSON/CSV."
-      }
-    },
-    {
-      "id": "proj_applyflow",
-      "tech": "Next.js · NestJS · TypeScript · MongoDB · Stripe",
-      "fr": {
-        "title": "ApplyFlow --- Job Application Tracker & Extension Chrome",
-        "description": "Assistant de candidature avec suivi Kanban, gestion multi-CV et extension Chrome (MV3) de remplissage automatique des formulaires d'emploi."
-      },
-      "en": {
-        "title": "ApplyFlow --- Job Application Assistant & Autofill Extension",
-        "description": "Kanban job application tracker with multi-resume management and a Manifest V3 Chrome Extension that autofills application forms from saved profile data."
+        "title": "Club Rendement+ --- Real Estate Investment Platform",
+        "description": "Freelance client platform for a Tunisian real-estate advisory: investors search aggregated listings, simulate net yield and mortgage costs, and receive matched opportunities; a second branded site (CR+ Neuf) gives developers a built-in CRM for units and leads."
       }
     },
     {
       "id": "proj_ais",
-      "tech": "B2B · Medical Technology",
+      "tech": "Next.js 15 · React · TypeScript · Tailwind CSS · Node.js",
       "fr": {
-        "title": "AIS --- Solution B2B Médicale",
-        "description": "Projet freelance B2B réalisé pour Advanced Implant Services, représentant exclusif des implants OSSTEM en Tunisie."
+        "title": "AIS --- Catalogue d'Implants Dentaires & Demandes de Devis (OSSTEM Tunisie)",
+        "description": "Site et back-office d'administration pour le représentant officiel d'OSSTEM Implant en Tunisie : catalogue détaillé, demande de devis multi-produits, événements de formation ; gestion des produits, devis, événements et commerciaux."
       },
       "en": {
-        "title": "AIS --- B2B Medical Services",
-        "description": "Freelance B2B project for Advanced Implant Services, the exclusive OSSTEM implant representative in Tunisia."
+        "title": "AIS --- Dental Implant Catalog & Quote Platform (OSSTEM Tunisia)",
+        "description": "French-language website and admin back-office for the official OSSTEM Implant representative in Tunisia: dentists browse the catalog, request multi-product quotes and follow training events; staff manage products, quotes, events and sales reps."
+      }
+    },
+    {
+      "id": "proj_syndik",
+      "tech": "Next.js 16 · React 19 · TypeScript · Express · Prisma · PostgreSQL",
+      "fr": {
+        "title": "Syndik --- Site de Génération de Leads pour un Syndic",
+        "description": "Site freelance de génération de leads pour un syndic tunisien : demande de devis en 3 étapes enregistrée en PostgreSQL via une API Express, avec espace admin de suivi des demandes."
+      },
+      "en": {
+        "title": "Syndik --- Lead Generation Website for a Property Management Company",
+        "description": "Freelance lead generation site for a Tunisian syndic company: a 3-step quote request saves each lead to PostgreSQL through an Express API, with an admin area to review every request."
+      }
+    },
+    {
+      "id": "proj_hellobrico",
+      "tech": "Next.js 16 · NestJS · PostgreSQL · Docker · Nginx · shadcn/ui",
+      "fr": {
+        "title": "HelloBrico --- Plateforme de Rénovation & CRM Back-Office",
+        "description": "Plateforme en production pour une entreprise de rénovation, réalisée en binôme : devis en ligne en 3 étapes et back-office par rôles (CRM leads, devis, suivi de chantier en 6 étapes, articles, newsletters) ; déployée sous Docker derrière Nginx."
+      },
+      "en": {
+        "title": "HelloBrico --- Renovation Platform & Back-Office CRM",
+        "description": "Production platform for a Tunisian renovation company, built in a team of two: 3-step online estimate wizard and a role-based back-office with leads CRM, quotes, 6-step project tracking, articles and newsletters; Dockerized behind an Nginx reverse proxy."
+      }
+    },
+    {
+      "id": "proj_oralcare",
+      "tech": "Next.js 14 · React 18 · TypeScript · Tailwind CSS · Node.js",
+      "fr": {
+        "title": "OralCare Supply --- Plateforme de Commande B2B pour Cabinets Dentaires",
+        "description": "Plateforme full-stack de commande pour cabinets dentaires : catalogue de fournitures, panier, passage et suivi de commandes ; gestion du stock, des commandes et des comptes par l'administrateur."
+      },
+      "en": {
+        "title": "OralCare Supply --- B2B Ordering Platform for Dental Clinics",
+        "description": "Full-stack ordering platform for dental clinics in Tunisia: clinics browse supplies, manage a cart, place and track orders; administrators manage inventory, orders and user accounts."
+      }
+    },
+    {
+      "id": "proj_estatescope",
+      "tech": "Node.js · Axios · MongoDB · Mongoose · node-cron · Docker",
+      "fr": {
+        "title": "EstateScope --- Pipeline de Données d'Annonces Immobilières",
+        "description": "Pipeline planifié réalisé pour un client : collecte d'annonces via une API à débit limité, enrichissement, normalisation des prix, surfaces et dates, dédoublonnage et stockage en MongoDB ; exécution quotidienne sous Docker."
+      },
+      "en": {
+        "title": "EstateScope --- Real-Estate Listings Data Pipeline",
+        "description": "Scheduled client pipeline that collects property listings from a large Tunisian platform's rate-limited API, enriches and normalizes prices, areas and dates, deduplicates and stores clean records in MongoDB; runs daily in Docker."
+      }
+    },
+    {
+      "id": "proj_applyflow",
+      "tech": "Next.js · NestJS · TypeScript · MongoDB · Chrome Extension · Stripe",
+      "fr": {
+        "title": "ApplyFlow --- Suivi de Candidatures & Extension Chrome",
+        "description": "Assistant de recherche d'emploi avec suivi Kanban, gestion du profil et multi-CV, réponses réutilisables (Answer Vault) et extension Chrome Manifest V3 de remplissage automatique, avec modèle freemium prêt pour Stripe."
+      },
+      "en": {
+        "title": "ApplyFlow --- Job Application Tracker & Chrome Autofill",
+        "description": "Job search assistant with Kanban application tracking, profile and multi-CV management, reusable Answer Vault snippets and a Manifest V3 Chrome Extension for job-form autofill, with a Stripe-ready freemium model."
+      }
+    },
+    {
+      "id": "proj_autocv",
+      "tech": "Python · LaTeX · XeTeX · Tectonic · JSON · AI Agents",
+      "fr": {
+        "title": "AutoCV --- Générateur Automatisé de CV & Lettres de Motivation",
+        "description": "Outil Python en ligne de commande qui génère, à partir d'un profil JSON bilingue, des CV d'une page compatibles ATS et des lettres adaptés à chaque offre, compilés en PDF via LaTeX ; agents IA pour l'évaluation des offres."
+      },
+      "en": {
+        "title": "AutoCV --- Automated CV & Cover Letter Generator",
+        "description": "Python CLI that turns one bilingual JSON career profile into one-page, ATS-friendly CVs and cover letters tailored to each job posting, compiled to PDF via LaTeX; AI agent skills score postings and run the full flow."
+      }
+    },
+    {
+      "id": "proj_eventify",
+      "tech": "React · Node.js · Express.js · PostgreSQL · Stripe · Twilio",
+      "fr": {
+        "title": "Eventify --- Plateforme Full-Stack de Réservation d'Événements",
+        "description": "Plateforme de réservation avec achat sécurisé de billets, notifications e-mail et SMS et gestion de profil, et tableau de bord admin React (événements, utilisateurs, statistiques) sur une API REST Node.js et PostgreSQL."
+      },
+      "en": {
+        "title": "Eventify --- Full-Stack Event Booking Platform",
+        "description": "Event booking platform with secure ticket purchase, email and SMS notifications and profile management, plus a React admin dashboard for events, users and analytics, powered by a Node.js REST API and PostgreSQL."
+      }
+    },
+    {
+      "id": "proj_eventify_mobile",
+      "tech": "Flutter · Dart · REST API · Stripe",
+      "fr": {
+        "title": "Eventify Mobile --- Application Mobile de Réservation",
+        "description": "Application Flutter de l'écosystème Eventify : découverte d'événements, choix de billets, paiement Stripe sécurisé, réservations et profil, connectée à l'API commune."
+      },
+      "en": {
+        "title": "Eventify Mobile --- Cross-Platform Event Booking App",
+        "description": "Flutter app extending the Eventify ecosystem: event discovery, ticket selection, secure Stripe payment, booking and profile management on the shared backend API."
       }
     },
     {
       "id": "proj_rental",
       "tech": "Python · PyQt5 · SQLite · PyInstaller",
       "fr": {
-        "title": "Rental Management System --- ERP Desktop",
-        "description": "Application desktop Windows offline-first pour la gestion des locations : contrats, facturation, statistiques et sauvegardes de données automatisées."
+        "title": "Rental Management System --- Application Desktop Windows",
+        "description": "Application Windows hors ligne pour la location de lits et d'équipements : produits, locataires, contrats mensuels et annuels, paiements, rapports financiers et sauvegardes SQLite en un clic."
       },
       "en": {
-        "title": "Rental Management System --- Windows Desktop ERP",
-        "description": "Offline-first Windows desktop ERP managing equipment rental agreements, automated contract billing cycles, real-time analytics, and SQLite backups."
+        "title": "Rental Management System --- Windows Desktop Application",
+        "description": "Offline-first Windows application for bed and equipment rentals: products, tenants, monthly and yearly contracts, payments, financial reports and one-click SQLite backups, in a French PyQt5 interface with TND currency."
+      }
+    },
+    {
+      "id": "proj_scraper",
+      "tech": "Python · Requests · BeautifulSoup · lxml · Selenium",
+      "fr": {
+        "title": "Universal Web Scraper --- Extraction Automatisée de Données",
+        "description": "Outil Python qui extrait tout le contenu d'une URL dans des dossiers organisés, en choisissant automatiquement le mode statique ou navigateur headless : textes, liens, tableaux, médias, documents, formulaires et métadonnées."
+      },
+      "en": {
+        "title": "Universal Web Scraper --- Automated Data Extraction",
+        "description": "Python CLI that saves everything on any URL into organized folders, automatically choosing static or headless-browser scraping; extracts text, links, tables, media, documents, forms, metadata, fonts and SVGs."
+      }
+    },
+    {
+      "id": "proj_orthoclinic",
+      "tech": "Angular 19 · TypeScript · Tailwind CSS · Signals · i18n/RTL",
+      "fr": {
+        "title": "OrthoClinic --- Site Multilingue de Cabinet d'Orthodontie",
+        "description": "Site animé trilingue (FR / EN / AR de droite à gauche) pour un cabinet d'orthodontie à Gabès : comparateurs avant/après, galerie accessible et prise de rendez-vous via WhatsApp."
+      },
+      "en": {
+        "title": "OrthoClinic --- Multilingual Orthodontic Clinic Website",
+        "description": "Animated trilingual (FR / EN / AR right-to-left) website for an orthodontic practice in Gabes, with before/after sliders, an accessible gallery and a WhatsApp appointment flow."
+      }
+    },
+    {
+      "id": "proj_matjari",
+      "tech": "Next.js 16 · React 19 · TypeScript · Tailwind CSS · shadcn/ui",
+      "fr": {
+        "title": "Matjari --- Boutique E-commerce de Mode en Arabe (RTL)",
+        "description": "Boutique en arabe de droite à gauche couvrant tout le parcours d'achat : catalogue avec filtres, tri et recherche adaptée à l'arabe, validation des tailles, panier persistant avec code promo ; export statique sur Render."
+      },
+      "en": {
+        "title": "Matjari --- Arabic RTL Fashion E-commerce Store",
+        "description": "Responsive right-to-left Arabic storefront covering the full shopping journey: catalog with filters, sorting and Arabic-aware search, size validation, persistent cart with promo code; static export deployed on Render."
+      }
+    },
+    {
+      "id": "proj_novatech",
+      "tech": "Next.js 16 · React 19 · TypeScript · Tailwind CSS · Playwright",
+      "fr": {
+        "title": "NovaTech --- Landing Page Animée d'Agence en Arabe (RTL)",
+        "description": "Landing page en arabe de droite à gauche avec animations au défilement, compteurs animés et ordinateur 3D en CSS pur ; testée sur desktop et mobile avec Playwright et déployée sur Render."
+      },
+      "en": {
+        "title": "NovaTech --- Animated Arabic RTL Agency Landing Page",
+        "description": "Responsive right-to-left Arabic agency landing page with scroll-driven animations, count-up statistics and a pure-CSS 3D laptop; tested on desktop and mobile with Playwright and deployed on Render."
+      }
+    },
+    {
+      "id": "proj_almarifa",
+      "tech": "Next.js 16 · React 19 · TypeScript · Tailwind CSS 4",
+      "fr": {
+        "title": "Al-Ma'rifa --- Landing Page de Blog en Arabe (RTL)",
+        "description": "Landing page de blog en arabe, entièrement responsive, avec typographie arabe soignée et animations accessibles, déployée en site statique sur Render."
+      },
+      "en": {
+        "title": "Al-Ma'rifa --- Right-to-Left Arabic Blog Landing Page",
+        "description": "Fully responsive right-to-left Arabic blog landing page showing correct Arabic typography and accessible motion, as a free-to-host static site on Render."
+      }
+    },
+    {
+      "id": "proj_ecommerce_api",
+      "tech": "Node.js · TypeScript · Express.js · MongoDB · Stripe · JWT",
+      "fr": {
+        "title": "API Backend E-commerce",
+        "description": "Backend e-commerce complet en TypeScript : authentification, gestion des produits, traitement des commandes et intégration du paiement Stripe."
+      },
+      "en": {
+        "title": "E-commerce Backend API",
+        "description": "Complete TypeScript e-commerce backend with user authentication, product management, order processing and Stripe payment integration."
+      }
+    },
+    {
+      "id": "proj_ecotourisme",
+      "tech": "React.js · Node.js · Express.js · MongoDB · Leaflet.js · JWT",
+      "fr": {
+        "title": "Ecotourisme TN --- Plateforme d'Écotourisme (PFE)",
+        "description": "Plateforme de promotion du tourisme durable en Tunisie : réservations, cartes interactives Leaflet.js avec filtrage météo et interfaces pour guides et artisans locaux."
+      },
+      "en": {
+        "title": "Ecotourisme TN --- Eco-tourism Platform (Graduation Project)",
+        "description": "Platform promoting sustainable travel in Tunisia, with a booking system, Leaflet.js interactive maps with weather-based filtering, and interfaces for guides and local artisans."
+      }
+    },
+    {
+      "id": "proj_xml",
+      "tech": "React.js · Node.js · Excel · XML · SQL",
+      "fr": {
+        "title": "XML Generator (stage au Groupe Chimique Tunisien)",
+        "description": "Outil interne de conversion de fichiers Excel et de requêtes SQL en XML, avec validation de schéma personnalisée et traitement par lots."
+      },
+      "en": {
+        "title": "XML Generator (Tunisian Chemical Group internship)",
+        "description": "Internal tool converting Excel files and SQL queries to XML with custom schema validation and batch processing."
+      }
+    },
+    {
+      "id": "proj_glooms",
+      "tech": "React.js · Node.js · Express.js · MongoDB · JWT",
+      "fr": {
+        "title": "Glooms --- Plateforme E-commerce de Vêtements",
+        "description": "Plateforme e-commerce full-stack de vêtements pour tous les âges, avec filtres avancés et recommandations de produits."
+      },
+      "en": {
+        "title": "Glooms --- Clothing E-commerce Platform",
+        "description": "Full-stack clothing e-commerce platform for all age groups, with advanced filtering and product recommendations."
+      }
+    },
+    {
+      "id": "proj_traducode",
+      "tech": "HTML · CSS · JavaScript",
+      "fr": {
+        "title": "TraduCode --- Convertisseur de Pseudo-code en Code",
+        "description": "Application web qui convertit du pseudo-code algorithmique en code dans plusieurs langages de programmation."
+      },
+      "en": {
+        "title": "TraduCode --- Pseudocode to Code Converter",
+        "description": "Web application that converts algorithmic pseudocode into code in several programming languages."
+      }
+    },
+    {
+      "id": "proj_wallet",
+      "tech": "Flutter · Dart",
+      "fr": {
+        "title": "Digital Wallet --- Application Flutter de Finances Personnelles",
+        "description": "Application Flutter de finances personnelles avec convertisseur de devises et simulateur de budget mensuel."
+      },
+      "en": {
+        "title": "Digital Wallet --- Flutter Personal Finance App",
+        "description": "Flutter personal-finance app with a currency converter and monthly budget simulator."
+      }
+    },
+    {
+      "id": "proj_weather",
+      "tech": "Flutter · Dart · REST API",
+      "fr": {
+        "title": "Application Météo (en cours)",
+        "description": "Application Flutter en cours de développement : météo en temps réel et prévisions détaillées, avec interface animée."
+      },
+      "en": {
+        "title": "Weather Forecast App (in progress)",
+        "description": "In-progress Flutter app for real-time weather updates and detailed forecasts, with an animated UI."
+      }
+    },
+    {
+      "id": "proj_bmi",
+      "tech": "Flutter · Dart",
+      "fr": {
+        "title": "Calculateur d'IMC",
+        "description": "Calculateur d'Indice de Masse Corporelle simple et élégant développé avec Flutter."
+      },
+      "en": {
+        "title": "BMI Calculator",
+        "description": "Simple, elegant Body Mass Index calculator built with Flutter."
       }
     }
   ],

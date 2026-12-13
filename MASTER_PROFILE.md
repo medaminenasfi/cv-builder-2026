@@ -1,7 +1,7 @@
 # Master Profile: Mohamed Amine Nasfi
 
 > **Single Source of Truth (SSOT)** for generating tailored CVs, Resumes, and Cover Letters in English and French.  
-> Synthesizes: LinkedIn Profile, Portfolio (`mohamedamine-portfolio.onrender.com`), Full-Stack CV, and IT Support / SysAdmin CV.
+> Synthesizes: LinkedIn Profile, Portfolio (`mohamedamine-dev.onrender.com`), Full-Stack CV, and IT Support / SysAdmin CV.
 
 ---
 
@@ -16,7 +16,8 @@
 | **Email** | medaminenasfy@gmail.com |
 | **LinkedIn** | [linkedin.com/in/mohamed-amine-nasfi](https://www.linkedin.com/in/mohamed-amine-nasfi/) |
 | **GitHub** | [github.com/medaminenasfi](https://github.com/medaminenasfi) |
-| **Portfolio** | [mohamedamine-portfolio.onrender.com](https://mohamedamine-portfolio.onrender.com) |
+| **Portfolio** | [mohamedamine-dev.onrender.com](https://mohamedamine-dev.onrender.com) (new site, live 2026-12; replaces mohamedamine-portfolio.onrender.com) |
+| **Upwork** | [upwork.com/freelancers/~017cad0a2a355873b2](https://www.upwork.com/freelancers/~017cad0a2a355873b2) |
 | **Education** | **Licence en Systèmes d'Information (Bachelor in Information Systems)**<br>ESSAT Gabès (2022 – 2025) — **Mention Très Bien (Highest Honors)** |
 | **Languages** | • **Français** : Courant / Professionnel<br>• **English** : Professional Working Proficiency<br>• **العربية (Arabic)** : Native / Langue maternelle |
 | **Driving License** | **Permis B** — valid, regular driver (confirmed by candidate 2026-10-20) |
@@ -110,42 +111,107 @@ Mohamed Amine possesses a verified hybrid profile with two powerful specializati
 
 ## 3. Exhaustive Project Portfolio
 
-### 1. ApplyFlow — Job Application Tracker & Chrome Extension
+Synced with the live portfolio https://mohamedamine-dev.onrender.com/projects on 2026-12-13: **24 projects** (16 web, 4 mobile, 1 desktop, 3 automation). The `id` in brackets is the matching entry in `data/cv_master.json`.
+
+### Freelance client work (Nov 2025 – present)
+
+#### 1. Club Rendement+ — Real Estate Investment Platform [`proj_realestate`]
+- **Stack**: Next.js 15, React, TypeScript, Tailwind CSS, Node.js/Express, PostgreSQL.
+- **Summary**: Client platform for a Tunisian real-estate investment advisory. Investors search listings gathered from across the web, analyse each property, simulate net yield and mortgage costs, and receive opportunities matched to their profile. A second branded site, **CR+ Neuf**, is a new-build marketplace where developers publish programmes and manage units and leads in a built-in CRM; admins validate developers and moderate projects. One Next.js app serves both sites.
+
+#### 2. AIS — Dental Implant Catalog & Quote Platform (OSSTEM Tunisia) [`proj_ais`]
+- **Stack**: Next.js 15, React, TypeScript, Tailwind CSS, Framer Motion, Node.js.
+- **Summary**: French-language website and admin back-office for Advanced Implant Services, the official OSSTEM Implant representative in Tunisia. Dentists browse the implant catalog, build one multi-product quote request and follow training events; the AIS team manages products, quotes, events, sales reps and messages.
+
+#### 3. Syndik — Lead Generation Website for a Property Management Company [`proj_syndik`]
+- **Stack**: Next.js 16, React 19, TypeScript, Tailwind CSS, Express, Prisma, PostgreSQL.
+- **Repository**: `marabouts` on GitHub.
+- **Summary**: French-language site for Marabouts, a Tunisian syndic company. A 3-step quote request saves each lead to PostgreSQL through an Express API; an admin area lets the team review every request.
+
+#### 4. HelloBrico — Renovation Platform & Back-Office CRM [`proj_hellobrico`]
+- **Stack**: Next.js 16, React 19, TypeScript, Tailwind CSS, shadcn/ui, Recharts, NestJS, PostgreSQL, Docker, Nginx.
+- **Summary**: Production platform for a Tunisian renovation company, **built in a team of two**. Clients (including Tunisians abroad) request an estimate through a 3-step wizard; staff run everything from a role-based back-office: leads CRM with status pipeline and history, quotes, projects tracked through a 6-step site plan, magazine articles, newsletters and partner applications. Both apps run in Docker behind an Nginx reverse proxy on one domain.
+
+#### 5. EstateScope — Real-Estate Listings Data Pipeline [`proj_estatescope`]
+- **Stack**: Node.js, Axios, MongoDB, Mongoose, node-cron, Winston, Docker.
+- **Summary**: Scheduled pipeline built for a client. Collects property-for-sale listings from a large Tunisian platform through its rate-limited API, enriches each listing, normalizes prices, areas and dates, removes duplicates and stores clean records in MongoDB for the client's NestJS app. Runs daily in Docker; no user interface.
+
+#### 6. OralCare Supply — B2B Ordering Platform for Dental Clinics [`proj_oralcare`]
+- **Stack**: Next.js 14, React 18, TypeScript, Tailwind CSS 3, Framer Motion, Node.js.
+- **Summary**: Ordering platform for dental clinics in Tunisia: browse supplies, manage a cart, place and track orders; admins manage inventory, orders and user accounts. *Client vs personal status not stated on the portfolio — confirm before calling it client work.*
+
+### Personal & product projects
+
+#### 7. ApplyFlow — Job Application Tracker & Chrome Autofill [`proj_applyflow`]
 - **Stack**: Next.js, NestJS, TypeScript, MongoDB, Tailwind CSS, Chrome Extension (Manifest V3), Stripe, JWT.
-- **Summary**: All-in-one job application assistant with drag-and-drop Kanban tracking, multi-CV PDF storage, reusable Answer Vault snippet library, and a Manifest V3 Chrome Extension that autofills application forms directly from user profile data. Includes freemium Stripe subscription billing.
+- **Repository**: `job-tracker`, `Apply-Tracker-Autofill`.
+- **Summary**: Kanban application tracking, profile and multi-CV management, reusable Answer Vault snippets and a Manifest V3 Chrome Extension for job-form autofill, with a Stripe-ready freemium model.
 
-### 2. Eventify — Event Booking Platform (Web Admin + Mobile App)
-- **Stack (Web)**: Node.js, Express.js, PostgreSQL, React.js, Tailwind CSS, Stripe, JWT, Twilio, Nodemailer.
-- **Stack (Mobile)**: Flutter, Dart, REST API, Material Design.
+#### 8. AutoCV — Automated CV & Cover Letter Generator [`proj_autocv`]
+- **Stack**: Python, LaTeX, XeTeX, Tectonic, JSON, AI agents.
+- **Summary**: CLI that turns one bilingual JSON career profile into one-page, ATS-friendly CVs and cover letters tailored to each job posting, compiled to PDF. AI agent skills score a posting against the profile and run the whole flow. (This repository.)
+
+#### 9. Eventify — Full-Stack Event Booking Platform [`proj_eventify`]
+- **Stack**: React, Node.js, Express.js, PostgreSQL, Stripe, Twilio, JWT, Nodemailer.
 - **Repository**: [github.com/medaminenasfi/event-book](https://github.com/medaminenasfi/event-book)
-- **Summary**: Full-featured ticketing platform with Stripe payment gateway, SMS OTP verification (Twilio), email notifications, analytics dashboard for organizers, and a synced iOS/Android mobile client.
+- **Summary**: Browse events, buy tickets securely, receive email and SMS notifications, manage profiles; React admin dashboard for events, users and analytics.
 
-### 3. Rental Management System — Windows Desktop Application
-- **Stack**: Python, PyQt5, SQLite, MVC Architecture, PyInstaller.
+#### 10. Eventify Mobile — Cross-Platform Event Booking App [`proj_eventify_mobile`]
+- **Stack**: Flutter, Dart, REST API, Stripe, Material Design.
+- **Summary**: Mobile client of Eventify: event discovery, ticket selection, Stripe payment, bookings and profile, on the shared backend API.
+
+#### 11. Rental Management System — Windows Desktop Application [`proj_rental`]
+- **Stack**: Python, PyQt5, SQLite, PyInstaller.
 - **Repository**: [github.com/medaminenasfi/desktop-rental-management-system](https://github.com/medaminenasfi/desktop-rental-management-system)
-- **Summary**: Offline-first desktop ERP for medical bed and equipment rental businesses. Handles tenant lifecycle, monthly/yearly billing contracts, discount/deposit mathematics, real-time analytics dashboard, and one-click timestamped SQLite database backups.
+- **Summary**: Offline-first app for bed and equipment rentals: products, tenants, monthly and yearly contracts, payments, financial reports and one-click SQLite backups, in a French interface with TND currency.
 
-### 4. Club Rendement+ — Real Estate Investment SaaS
-- **Stack**: Next.js, React, Node.js, PostgreSQL, Tailwind CSS.
-- **Summary**: Investor portal connecting real estate investors to high-yield properties in Tunisia. Built onboarding flow, lead generation intake forms, and an administrative pipeline dashboard.
+#### 12. Universal Web Scraper — Automated Data Extraction [`proj_scraper`]
+- **Stack**: Python 3.13, Requests, BeautifulSoup, lxml, Selenium, headless Chrome.
+- **Repository**: `web-scrap`.
+- **Summary**: CLI that takes any URL and saves everything on the page into organized folders, choosing static or JavaScript-rendered scraping automatically: text, links, tables, images, video, audio, documents, forms, metadata, fonts and SVGs.
 
-### 5. AIS (Advanced Implant Services) — Medical Platform
-- **Stack**: Next.js, React, Node.js, PostgreSQL, Tailwind CSS.
-- **Summary**: Official corporate platform for OSSTEM Implant representative in Tunisia. Features structured dental product catalogs, technical specs, and a quote request workflow.
+#### 13. OrthoClinic — Multilingual Orthodontic Clinic Website [`proj_orthoclinic`]
+- **Stack**: Angular 19, TypeScript, Tailwind CSS, Signals, i18n/RTL.
+- **Summary**: Animated trilingual (FR / EN / AR right-to-left) site for an orthodontic practice in Gabès, with before/after sliders, an accessible gallery and a WhatsApp appointment hand-off. *Only Angular project — the one piece of Angular evidence.*
 
-### 6. Universal Web Scraper — Automated Data Extraction System
-- **Stack**: Python, BeautifulSoup, Requests, Selenium, Pandas, JSON.
-- **Summary**: Data extraction tool capable of dynamically scraping content, tables, downloadable assets, and nested metadata from both static HTML and dynamic JavaScript-rendered web pages.
+#### 14. Matjari — Arabic RTL Fashion E-commerce Store [`proj_matjari`]
+- **Stack**: Next.js 16, React 19, TypeScript, Tailwind CSS, shadcn/ui, Radix UI.
+- **Summary**: Front-end demo of the full shopping journey (catalog filters, Arabic-aware search, size validation, persistent cart with promo code, free-shipping progress). No backend or payment; static export on Render.
 
-### 7. Backend E-Commerce REST API
-- **Stack**: TypeScript, Node.js, Express.js, MongoDB, JWT, Stripe API, Bcrypt.
+#### 15. NovaTech — Animated Arabic RTL Agency Landing Page [`proj_novatech`]
+- **Stack**: Next.js 16, React 19, TypeScript, Tailwind CSS, Playwright.
+- **Summary**: Fictional-brand agency landing page with scroll-driven animations, count-up stats and a pure-CSS 3D laptop; tested with Playwright on desktop and mobile.
+
+#### 16. Al-Ma'rifa — Arabic RTL Blog Landing Page [`proj_almarifa`]
+- **Stack**: Next.js 16, React 19, TypeScript, Tailwind CSS 4.
+- **Summary**: Responsive Arabic blog landing page with correct Arabic typography and accessible motion; static site on Render.
+
+#### 17. Backend E-Commerce REST API [`proj_ecommerce_api`]
+- **Stack**: TypeScript, Node.js, Express.js, MongoDB, JWT, Stripe.
 - **Repository**: [github.com/medaminenasfi/E-commerce/tree/main/backend](https://github.com/medaminenasfi/E-commerce/tree/main/backend)
-- **Summary**: Robust microservice backend with role-based access control (Admin/Buyer), product catalog CRUD, shopping cart session handling, and Stripe checkout webhooks.
+- **Summary**: Authentication, product management, order processing and Stripe payment integration.
 
-### 8. XML Generator Application
-- **Stack**: React.js, Node.js, Excel API, XML Parser, Multer, Joi.
+#### 18. Ecotourisme TN — Eco-tourism Platform (PFE) [`proj_ecotourisme`]
+- **Stack**: React.js, Node.js, Express.js, MongoDB, Leaflet.js, JWT.
+- **Repository**: `Ecotourisme-frontend`.
+- **Summary**: Graduation project (see Experience 3): booking system and interactive maps for sustainable travel in Tunisia.
+
+#### 19. XML Generator [`proj_xml`]
+- **Stack**: React.js, Node.js, Excel API, XML.
 - **Repository**: [github.com/medaminenasfi/xml-generator](https://github.com/medaminenasfi/xml-generator)
-- **Summary**: Enterprise utility converting bulk Excel spreadsheets and raw SQL query outputs into validated XML formats against custom XSD schemas.
+- **Summary**: GCT internship tool (see Experience 4): converts Excel files and SQL queries to XML with custom schema validation and batch processing.
+
+#### 20. Glooms — Clothing E-commerce Platform [`proj_glooms`]
+- **Stack**: React.js, Node.js, MongoDB, Express.js, JWT.
+- **Summary**: Full-stack clothing store for all age groups with advanced filtering and product recommendations.
+
+#### 21. TraduCode — Pseudocode to Code Converter [`proj_traducode`]
+- **Stack**: HTML, CSS, JavaScript. **Repository**: `Traducode-app`.
+- **Summary**: Converts algorithmic pseudocode into code in several languages.
+
+#### 22. Digital Wallet [`proj_wallet`] · 23. Weather App (in progress) [`proj_weather`] · 24. BMI Calculator [`proj_bmi`]
+- **Stack**: Flutter, Dart (Weather: REST API).
+- **Summary**: Small Flutter apps: personal finance with currency converter and monthly budget simulator (`portefeuille-numerique`); real-time weather with animated UI (unfinished — label it "in progress"); BMI calculator (`BMI-Calculator`).
 
 ---
 
@@ -174,6 +240,24 @@ Mohamed Amine possesses a verified hybrid profile with two powerful specializati
 - **CI/CD & Tools**: GitHub Actions, Git, GitHub, Postman, Linux Bash.
 - **Office & Collaboration (end-user only)**: Microsoft 365 — Outlook mail, Teams meetings/chat, OneDrive/SharePoint file sharing. Confirmed by the candidate on 2026-10-15 as *personal/professional use as an end user* (contact with the PFE supervisor, remote client communication). **Never claim administration** of these services (no Entra ID, Intune, Exchange Online, MFA policy, or account/permission management evidence exists).
 
+### Portfolio Skills List (synced 2026-12-13 from mohamedamine-dev.onrender.com)
+
+The full list the candidate publishes on his portfolio (97 items, 9 categories). **Evidence column**: ✅ = backed by a project or job in section 2/3; ⚠️ = listed on the portfolio but no project here shows it yet. Put ⚠️ items on a CV only after the candidate confirms real use, and never as a headline skill.
+
+| Category | Items | Needs confirmation (⚠️) |
+| :--- | :--- | :--- |
+| **Languages** | HTML5, CSS3, JavaScript, TypeScript, Python, PHP, Java, Dart | Java (Coursera course only — see certifications) |
+| **Frontend** | React, Next.js, Angular, Redux, Tailwind CSS, Bootstrap, Leaflet.js, Framer Motion, shadcn/ui, Radix UI, Recharts, React Hook Form, Zod, i18n / RTL, SEO, Chrome Extension | — (Angular ✅ OrthoClinic; i18n/RTL ✅ Matjari, NovaTech, OrthoClinic) |
+| **Backend** | Node.js, Express.js, NestJS, Next.js API, RESTful API, Swagger, JWT Auth, Google OAuth, Socket.io, Webhooks, node-cron, Nodemailer, Winston, Axios, Stripe API, Twilio, Calendly API, EmailJS | Swagger, Google OAuth, Calendly API, EmailJS |
+| **Database** | MongoDB, PostgreSQL, Mongoose, TypeORM, MySQL, SQLite, Redis, Prisma | TypeORM, Redis, MySQL |
+| **Mobile** | Flutter, React Native, Expo, Firebase, Material Design | React Native, Expo, Firebase |
+| **Automation & AI** | Selenium, Puppeteer, Cheerio, BeautifulSoup, lxml, Requests, OpenAI API, AI Agents, XML | Puppeteer, Cheerio, OpenAI API |
+| **Testing** | Playwright, Vitest, Jest, Supertest, React Testing Library, axe-core, Karma / Jasmine, unittest | All except Playwright (✅ NovaTech) |
+| **DevOps & Cloud** | Docker, Docker Compose, Nginx, Linux, Cloudinary, GitHub Actions, CI/CD, AWS, VPS Deployment, SSL, Cloudflare Pages, Render, Vercel | AWS (keep "notions"), Cloudinary, Cloudflare Pages |
+| **Tools & Design** | Git, GitHub, Figma, VS Code, Postman, Chrome DevTools, Android Studio, XAMPP, ESLint, PyQt5, PyInstaller, LaTeX | Figma (UI/UX course only) |
+
+New since the last sync and now usable on CVs (✅): **Angular 19** (OrthoClinic), **Prisma** (Syndik), **shadcn/ui · Radix UI · Recharts** (HelloBrico, Matjari), **Framer Motion** (AIS, OralCare), **Playwright** (NovaTech), **node-cron · Winston · Axios** (EstateScope), **lxml** (Universal Scraper), **LaTeX / Tectonic** (AutoCV), **AI agents** (AutoCV, as agent *skills/prompts*, not LLM engineering).
+
 ### AI-Assisted Development (confirmed 2026-10-16)
 - **Tools actually used for coding work: Claude, Cursor, GitHub Copilot.** Admissible wording: "outils d'IA générative pour le code (Claude, Cursor, GitHub Copilot) — génération, refactoring, débogage et revue".
 - **Not confirmed, do not claim**: the **Claude Code** CLI and **OpenAI Codex** agents specifically (he names "Claude", the assistant/chat product, not the terminal agent). Also no fine-tuning, no LLM deployment, no RAG/MLOps engineering evidence — the "Machine Learning with Python" freeCodeCamp certificate stays a training line, never an ML engineer claim.
@@ -182,6 +266,8 @@ Mohamed Amine possesses a verified hybrid profile with two powerful specializati
 
 Verified from his live portfolio (https://mohamedamine-portfolio.onrender.com, read 2026-10-15) plus the candidate's own list the same day:
 
+- **English: EF SET English Certificate — B2.** (shown on the new portfolio, 2026-12-13)
+- **Generative AI & Prompt Engineering for Enhanced Professional Productivity** — Abdulla Al Ghurair Foundation & Fondation Tunisie, 2026.
 - **French language test: TCF TP — B2 level.** Material for France applications and for any role requiring proof of French; it was absent from this profile until 2026-10-15.
 - **Web Development (HTML, CSS, JavaScript)** — Coursera.
 - **React Basics** — Coursera.
@@ -190,6 +276,15 @@ Verified from his live portfolio (https://mohamedamine-portfolio.onrender.com, r
 - **Machine Learning with Python** — freeCodeCamp (candidate-reported; not shown on the portfolio).
 - **Soft Skills** — We Youth Organization.
 - **Google Developer Groups — DevFest** training/event.
+
+### New Portfolio (2026-12-13)
+
+- **URL**: https://mohamedamine-dev.onrender.com — headline "Full-Stack Developer & Mobile App Developer", "Available for freelance projects", Tunisia.
+- **Freelance entry**: "Freelance Full-Stack Developer", 11/2025 – present, remote — Club Rendement+, AIS, Syndik and other confidential client projects; Linux VPS deployments with Nginx, SSL, reverse proxy and CI/CD; web-scraping automation, AI integrations, performance and SEO work.
+- **Degree label is now correct**: "Bachelor's Degree in Business Information Systems", ESSAT Gabès, 2022–2025, with distinction.
+- **GCT internship stack differs from this file**: the portfolio says React, Node.js, Excel, XML, SQL (XML generation from Excel, forms and SQL), while Experience 4 above says PHP/SQL. **Confirm with the candidate which is right** before using either on a CV.
+- **Counters still render "0+"** in the static HTML (animated counters) — harmless for visitors with JavaScript.
+- The IT support mission at Cabinet Dr Meriem Nasfi (Experience 1) is **not** on the portfolio; it stays valid for Track B CVs.
 
 ### External Professional Evidence (2026-10-15)
 

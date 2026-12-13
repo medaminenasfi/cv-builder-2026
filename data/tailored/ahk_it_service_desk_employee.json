@@ -5,7 +5,7 @@
     "email": "medaminenasfy@gmail.com",
     "location": {
       "fr": "Gabès, Tunisie — mobilité nationale",
-      "en": "Gabes, Tunisia — available on site in Tunis (nationwide mobility)"
+      "en": "Gabes, Tunisia — nationwide mobility"
     },
     "links": [
       {
@@ -18,7 +18,7 @@
       },
       {
         "name": "Portfolio",
-        "url": "https://mohamedamine-portfolio.onrender.com"
+        "url": "https://mohamedamine-dev.onrender.com"
       }
     ]
   },

@@ -4,13 +4,13 @@
     "phone": "+216 27 711 810",
     "email": "medaminenasfy@gmail.com",
     "location": {
-      "fr": "Gabès, Tunisie — Mobile Grand Tunis",
-      "en": "Gabes, Tunisia — Mobile for Greater Tunis"
+      "fr": "Gabès, Tunisie — mobilité nationale",
+      "en": "Gabes, Tunisia — nationwide mobility"
     },
     "links": [
       { "name": "LinkedIn : linkedin.com/in/mohamed-amine-nasfi", "url": "https://www.linkedin.com/in/mohamed-amine-nasfi/" },
       { "name": "GitHub : github.com/medaminenasfi", "url": "https://github.com/medaminenasfi" },
-      { "name": "Portfolio : mohamedamine-portfolio.onrender.com", "url": "https://mohamedamine-portfolio.onrender.com" }
+      { "name": "Portfolio : mohamedamine-dev.onrender.com", "url": "https://mohamedamine-dev.onrender.com" }
     ]
   },
   "profiles": {
