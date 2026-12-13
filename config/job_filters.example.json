@@ -1,0 +1,32 @@
+{
+  "_help": "Copy to config/job_filters.json and edit. Keys starting with _ are comments. See README > Job search & apply pipeline.",
+
+  "keywords": ["react", "next.js", "node.js", "nestjs", "full stack", "fullstack", "frontend", "front-end", "javascript", "typescript", "flutter"],
+  "exclude_keywords": ["wordpress only", "unpaid"],
+
+  "_locations": "worldwide = open to anyone anywhere; all = no location filter; or countries/regions: france, uk, usa, qatar, saudi arabia, uae, kuwait, europe, gcc, mena, africa ...",
+  "locations": ["worldwide", "france", "uk", "usa", "qatar", "saudi arabia", "uae"],
+
+  "_work_modes": "remote, hybrid, onsite",
+  "work_modes": ["remote"],
+
+  "_job_types": "full_time, part_time, contract, freelance, internship, temporary, other",
+  "job_types": ["full_time", "part_time", "contract", "freelance", "internship"],
+
+  "max_age_days": 14,
+  "max_years_experience": 3,
+  "exclude_senior": true,
+
+  "_eligibility": "Drop remote jobs limited to countries you can't work from (e.g. 'US only' when you live in Tunisia).",
+  "only_jobs_open_to_candidate": true,
+  "candidate_country": "tunisia",
+  "candidate_utc_offset": 1,
+
+  "languages": ["en", "fr"],
+  "min_match_score": 60,
+  "max_cvs_per_run": 15,
+
+  "_sources": "remotive, remoteok, weworkremotely, jobicy, himalayas, arbeitnow, freelancer, adzuna (needs ADZUNA_APP_ID/ADZUNA_APP_KEY), rss",
+  "sources": ["remotive", "remoteok", "weworkremotely", "jobicy", "himalayas", "arbeitnow", "freelancer", "adzuna"],
+  "rss_feeds": []
+}

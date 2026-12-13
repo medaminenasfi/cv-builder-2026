@@ -19,3 +19,6 @@ venv/
 # Machine-local TeX binaries / symlinks (use PATH or --tex-engine)
 bin/tectonic
 bin/tectonic.exe
+
+# Job search & apply pipeline: personal tracker, recruiter notes and API cache (never publish)
+applications/
