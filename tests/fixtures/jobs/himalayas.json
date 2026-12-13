@@ -1,3 +1,0 @@
-{"offset": 0, "limit": 20, "totalCount": 1, "jobs": [
- {"title": "Associate Software Engineer", "excerpt": "Entry-level role", "companyName": "Orbital", "companySlug": "orbital", "employmentType": "Full Time", "minSalary": 2000, "maxSalary": 3000, "salaryPeriod": "monthly", "currency": "USD", "seniority": ["Entry-level"], "locationRestrictions": ["United Kingdom", "France"], "timezoneRestrictions": [], "categories": ["Software Engineering"], "description": "<p>TypeScript, React, Node.js and PostgreSQL. Git and testing.</p>", "pubDate": 1765400000, "applicationLink": "https://himalayas.app/companies/orbital/jobs/associate-software-engineer?utm_source=api", "guid": "https://himalayas.app/companies/orbital/jobs/associate-software-engineer"}
-]}
