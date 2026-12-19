@@ -1,0 +1,198 @@
+\documentclass[a4paper,9pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[colorlinks=true]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{tabularx}
+\usepackage{iftex}
+\ifPDFTeX
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+  \usepackage{microtype}
+  \DisableLigatures[f]{encoding = *, family = *}
+\else
+  \usepackage{fontspec}
+  \setmainfont{lmroman10-regular.otf}[
+    BoldFont=lmroman10-bold.otf,
+    ItalicFont=lmroman10-italic.otf,
+    BoldItalicFont=lmroman10-bolditalic.otf,
+    SmallCapsFont=lmromancaps10-regular.otf,
+    Ligatures=NoCommon]
+\fi
+
+% Blue accent matching the Word version (#2563EB)
+\definecolor{accent}{HTML}{2563EB}
+\definecolor{navy}{HTML}{1F2937}
+\definecolor{greytext}{HTML}{555555}
+
+\hypersetup{
+  linkcolor=accent,
+  urlcolor=accent,
+  citecolor=accent,
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.55in}
+\addtolength{\evensidemargin}{-0.55in}
+\addtolength{\textwidth}{1.1in}
+\addtolength{\topmargin}{-0.6in}
+\addtolength{\textheight}{1.3in}
+
+\urlstyle{same}
+\raggedright
+\raggedbottom
+\setlength{\tabcolsep}{0in}
+
+% Section titles — blue, matching Word headers
+\titleformat{\section}{
+  \vspace{-1pt}\color{accent}\scshape\raggedright\large
+}{}{0em}{}[\color{accent}\titlerule \vspace{-1pt}]
+\titlespacing*{\section}{0pt}{6pt}{4pt}
+
+% Custom commands
+\newcommand{\resumeItem}[1]{\item\small{#1}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & \textit{\color{greytext}#2} \\
+    \textit{\small\color{greytext} #3} & \textit{\small\color{greytext} #4}
+  \end{tabular*}\vspace{-2pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \small #1 & #2
+  \end{tabular*}\vspace{-1pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.18in, label={}, itemsep=1.2pt, topsep=2.5pt, parsep=0pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-2pt}}
+
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.24in, label={}, itemsep=0.9pt, topsep=1.2pt, parsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2pt}}
+
+\newcommand{\resumeProjectListStart}{\begin{itemize}[leftmargin=0.24in, label={}, itemsep=0.9pt, topsep=1.2pt, parsep=0pt]}
+\newcommand{\resumeProjectListEnd}{\end{itemize}\vspace{-2pt}}
+
+\newcommand{\resumeLangHeading}[2]{
+  \vspace{-1pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2
+  \end{tabular*}\vspace{-1pt}
+}
+
+\begin{document}
+
+% ---------- HEADER ----------
+\begin{center}
+    \textbf{\Huge \color{navy} Mohamed Amine Nasfi} \\[3pt]
+    \small \textbf{\color{accent} Développeur Full-Stack | Python \textperiodcentered{} React \textperiodcentered{} TypeScript | API REST \textperiodcentered{} Node.js \textperiodcentered{} Docker} \\[3pt]
+    \footnotesize \color{greytext}
+    +216 27 711 810 $\quad|\quad$
+    \href{mailto:medaminenasfy@gmail.com}{\underline{medaminenasfy@gmail.com}} $\quad|\quad$
+    Gabès, Tunisie \\[2pt]
+    \href{https://www.linkedin.com/in/mohamed-amine-nasfi/}{\underline{LinkedIn}} $\quad|\quad$ \href{https://github.com/medaminenasfi}{\underline{GitHub}} $\quad|\quad$ \href{https://mohamedamine-dev.onrender.com}{\underline{Portfolio}}
+\end{center}
+\vspace{-5pt}
+
+% ---------- SUMMARY ----------
+\section{Résumé}
+\begin{itemize}[leftmargin=0.18in, label={}, itemsep=1.2pt, topsep=1.5pt, parsep=0pt]
+\item \footnotesize{Développeur full-stack qui livre des applications de bout en bout : plateformes clientes en production (Club Rendement+ avec simulateur de rendement et de coût de crédit, AIS, HelloBrico) en Next.js, React, TypeScript, NestJS et PostgreSQL. Conçoit des API REST, des moteurs de calcul à partir de spécifications métier et des outils Python (scraping, automatisation). Déploie sous Linux avec Docker, Nginx et CI/CD, écrit tests et documentation. Utilise au quotidien les outils d'IA générative pour le code, avec relecture critique. Licence en Systèmes d'Information (Mention Très Bien), français B2 (TCF), anglais professionnel.}
+\end{itemize}\vspace{-3pt}
+
+% ---------- EXPERIENCE ----------
+\section{Expérience}
+\resumeSubHeadingListStart
+
+  \resumeSubheading{Développeur Full-Stack}{Nov 2025 -- Présent}{Freelance}{Remote}
+    \resumeItemListStart
+      \resumeItem{Conception et livraison de plateformes clientes de bout en bout (Next.js, React, TypeScript, Node.js/Express, PostgreSQL) : Club Rendement+, plateforme d'investissement immobilier avec simulateur de rendement et CRM promoteurs ; AIS, catalogue d'implants et back-of\hspace{0pt}fice de devis ; Syndik, site de génération de leads.}
+      \resumeItem{Co-développement en binôme de HelloBrico, plateforme de rénovation en production : devis en ligne en 3 étapes et back-of\hspace{0pt}fice CRM par rôles (Next.js, NestJS, PostgreSQL).}
+      \resumeItem{Développement d'EstateScope, pipeline Node.js planifié qui collecte, normalise et dédoublonne des annonces immobilières dans MongoDB, exécuté chaque jour sous Docker.}
+      \resumeItem{Déploiement et maintenance des applications clientes sur VPS Linux (Docker, reverse proxy Nginx, SSL) avec pipelines CI/CD, optimisation des performances et du SEO.}
+    \resumeItemListEnd
+
+  \resumeSubheading{Développeur Full-Stack --- Projet de Fin d'Études (PFE)}{Fév 2025 -- Juin 2025}{Laghazala du Désert}{Gabès, Tunisie}
+    \resumeItemListStart
+      \resumeItem{Développement d'une plateforme full-stack (React.js, Node.js, Express.js, MongoDB) intégrant des API externes ; authentification JWT et SSL, livré en sprints Agile.}
+    \resumeItemListEnd
+
+  \resumeSubheading{Développeur Web --- Stagiaire}{Juil 2024 -- Août 2024}{Groupe Chimique Tunisien (GCT)}{Gabès, Tunisie}
+    \resumeItemListStart
+      \resumeItem{Développement d'un outil d'automatisation de données (PHP, SQL) réduisant le temps de saisie de \textbf{70\%} pour une équipe de 5 personnes.}
+      \resumeItem{Documentation des procédures techniques et recueil des besoins directement avec l'équipe métier.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd\vspace{-2pt}
+
+% ---------- TECHNICAL SKILLS ----------
+\section{Compétences Techniques}
+\begin{itemize}[leftmargin=0.18in, label={}, topsep=2pt, itemsep=1pt, parsep=0pt]
+\footnotesize{
+  \item \textbf{Langages:} Python, TypeScript, JavaScript (ES6+), SQL, PHP.
+  \item \textbf{Front-End:} React, Next.js, Tailwind CSS, Recharts, React Hook Form, Zod.
+  \item \textbf{Back-End \& API:} API REST, Node.js, NestJS, Express.js, JWT, PostgreSQL, MongoDB.
+  \item \textbf{Qualité \& DevOps:} Tests automatisés, Playwright, Docker, Nginx, Linux, GitHub Actions CI/CD.
+  \item \textbf{IA générative pour le code:} Claude, Cursor, GitHub Copilot : génération, refactoring, débogage et revue, avec relecture critique du code généré avant livraison.
+}
+\end{itemize}\vspace{-3pt}
+
+% ---------- PROJECTS ----------
+\section{Projets}
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading{\textbf{Club Rendement+ --- Plateforme d'Investissement Immobilier} $\quad$ --- $\quad$ \emph{\color{greytext}Next.js \textperiodcentered{} TypeScript \textperiodcentered{} Node.js \textperiodcentered{} PostgreSQL}}{}
+    \resumeProjectListStart
+      \resumeItem{Plateforme client freelance pour un conseil en investissement immobilier : recherche d'annonces agrégées, simulation de rendement net et de crédit, opportunités ciblées ; un second site (CR+ Neuf) of\hspace{0pt}fre aux promoteurs un CRM intégré pour lots et leads.}
+    \resumeProjectListEnd
+
+  \resumeProjectHeading{\textbf{HelloBrico --- Plateforme de Rénovation \& CRM Back-Of\hspace{0pt}fice} $\quad$ --- $\quad$ \emph{\color{greytext}Next.js 16 \textperiodcentered{} NestJS \textperiodcentered{} PostgreSQL \textperiodcentered{} Docker}}{}
+    \resumeProjectListStart
+      \resumeItem{Plateforme en production pour une entreprise de rénovation, réalisée en binôme : devis en ligne en 3 étapes et back-of\hspace{0pt}fice par rôles (CRM leads, devis, suivi de chantier en 6 étapes, articles, newsletters) ; déployée sous Docker derrière Nginx.}
+    \resumeProjectListEnd
+
+  \resumeProjectHeading{\textbf{AutoCV --- Générateur Automatisé de CV \& Lettres de Motivation} $\quad$ --- $\quad$ \emph{\color{greytext}Python \textperiodcentered{} LaTeX \textperiodcentered{} XeTeX \textperiodcentered{} Tectonic}}{}
+    \resumeProjectListStart
+      \resumeItem{Outil Python en ligne de commande qui génère, à partir d'un profil JSON bilingue, des CV d'une page compatibles ATS et des lettres adaptés à chaque of\hspace{0pt}fre, compilés en PDF via LaTeX ; agents IA pour l'évaluation des of\hspace{0pt}fres.}
+    \resumeProjectListEnd
+
+  \resumeProjectHeading{\textbf{Universal Web Scraper --- Extraction Automatisée de Données} $\quad$ --- $\quad$ \emph{\color{greytext}Python \textperiodcentered{} Requests \textperiodcentered{} BeautifulSoup \textperiodcentered{} lxml}}{}
+    \resumeProjectListStart
+      \resumeItem{Outil Python qui extrait tout le contenu d'une URL dans des dossiers organisés, en choisissant automatiquement le mode statique ou navigateur headless : textes, liens, tableaux, médias, documents, formulaires et métadonnées.}
+    \resumeProjectListEnd
+
+  \resumeProjectHeading{\textbf{ApplyFlow --- Suivi de Candidatures \& Extension Chrome} $\quad$ --- $\quad$ \emph{\color{greytext}Next.js \textperiodcentered{} NestJS \textperiodcentered{} MongoDB \textperiodcentered{} Chrome Extension}}{}
+    \resumeProjectListStart
+      \resumeItem{Assistant de recherche d'emploi avec suivi Kanban, gestion du profil et multi-CV, réponses réutilisables (Answer Vault) et extension Chrome Manifest V3 de remplissage automatique, avec modèle freemium prêt pour Stripe.}
+    \resumeProjectListEnd
+
+\resumeSubHeadingListEnd\vspace{-3pt}
+
+% ---------- EDUCATION ----------
+\section{Formation}
+\resumeSubHeadingListStart
+  \resumeSubheading{Licence en Systèmes d'Information --- Mention Très Bien}{2022 -- 2025}{ESSAT Gabès}{Gabès, Tunisie}
+\resumeSubHeadingListEnd\vspace{-1pt}
+
+% ---------- LANGUAGES ----------
+\section{Langues}
+\begin{itemize}[leftmargin=0.18in, label={}, topsep=2pt, itemsep=1pt, parsep=0pt]
+\footnotesize{
+  \item Français (Professionnel) \textperiodcentered{} Anglais (Professionnel) \textperiodcentered{} Arabe (Langue maternelle)
+}
+\end{itemize}
+
+\end{document}

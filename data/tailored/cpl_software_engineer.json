@@ -1,0 +1,49 @@
+{
+  "profiles": {
+    "tailored": {
+      "en": {
+        "subtitle": "Software Engineer | TypeScript · Node.js · NestJS | React · Next.js · PostgreSQL",
+        "summary": "Software engineer with hands-on delivery of client platforms from scoping to production: Club Rendement+, AIS and HelloBrico, built with Next.js, React, TypeScript, NestJS, Node.js and PostgreSQL. Writes REST APIs, data pipelines and front-end features, and runs apps on Linux with Docker, Nginx and CI/CD pipelines. Comfortable taking over existing code, writing documentation and working in Agile sprints. Uses AI coding tools daily with critical review. Bachelor in Information Systems (Highest Honors), professional English and French.",
+        "skills": [
+          {
+            "category": "Languages",
+            "items": "TypeScript, JavaScript (ES6+), Python, SQL, PHP."
+          },
+          {
+            "category": "Back-End",
+            "items": "Node.js, NestJS, Express.js, REST APIs, JWT authentication, Prisma."
+          },
+          {
+            "category": "Front-End",
+            "items": "React, Next.js, Angular, Tailwind CSS."
+          },
+          {
+            "category": "Data",
+            "items": "PostgreSQL, MongoDB, MySQL, SQLite."
+          },
+          {
+            "category": "DevOps",
+            "items": "Git, GitHub Actions CI/CD, Docker, Nginx, Linux VPS, automated tests."
+          },
+          {
+            "category": "AI-Assisted Development",
+            "items": "Claude, Cursor, GitHub Copilot for code generation, refactoring, debugging and review, with critical reading of generated code before release."
+          }
+        ]
+      },
+      "experience_ids": [
+        "exp_freelance_fullstack",
+        "exp_pfe",
+        "exp_gct"
+      ],
+      "project_ids": [
+        "proj_hellobrico",
+        "proj_estatescope",
+        "proj_applyflow",
+        "proj_eventify",
+        "proj_ecommerce_api"
+      ],
+      "show_certifications": "no"
+    }
+  }
+}

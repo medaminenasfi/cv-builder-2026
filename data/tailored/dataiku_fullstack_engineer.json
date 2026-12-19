@@ -1,0 +1,45 @@
+{
+  "profiles": {
+    "tailored": {
+      "en": {
+        "subtitle": "Junior Full-Stack Engineer | TypeScript · React · Angular | Node.js · Python · PostgreSQL",
+        "summary": "Junior full-stack engineer who has built and shipped real products end to end: client platforms in production (Club Rendement+, AIS, HelloBrico) with Next.js, React, NestJS, Node.js and PostgreSQL, plus data tooling in Node.js and Python. Combines back-end work (REST APIs, scheduled data pipelines, relational modelling) with careful front-end work in React, Angular 19 and TypeScript. Deploys and maintains apps on Linux with Docker, Nginx and CI/CD. Uses AI coding tools daily and reviews every generated line. Bachelor in Information Systems (Highest Honors), professional English and French.",
+        "skills": [
+          {
+            "category": "Languages",
+            "items": "TypeScript, JavaScript (ES6+), Python, SQL, PHP, HTML5, CSS3."
+          },
+          {
+            "category": "Front-End",
+            "items": "React, Next.js, Angular 19, Tailwind CSS, Redux, Recharts."
+          },
+          {
+            "category": "Back-End & Data",
+            "items": "Node.js, NestJS, Express.js, REST APIs, PostgreSQL, MongoDB, Prisma, scheduled data pipelines."
+          },
+          {
+            "category": "DevOps",
+            "items": "Docker, Nginx, Linux VPS, GitHub Actions CI/CD, automated testing (Playwright)."
+          },
+          {
+            "category": "AI-Assisted Development",
+            "items": "Claude, Cursor, GitHub Copilot for code generation, refactoring, debugging and review, with critical reading of generated code before release."
+          }
+        ]
+      },
+      "experience_ids": [
+        "exp_freelance_fullstack",
+        "exp_pfe",
+        "exp_gct"
+      ],
+      "project_ids": [
+        "proj_hellobrico",
+        "proj_estatescope",
+        "proj_orthoclinic",
+        "proj_scraper",
+        "proj_applyflow"
+      ],
+      "show_certifications": "no"
+    }
+  }
+}

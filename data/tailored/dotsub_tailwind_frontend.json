@@ -1,0 +1,45 @@
+{
+  "profiles": {
+    "tailored": {
+      "en": {
+        "subtitle": "Front-End Developer | React · TypeScript · Tailwind CSS | Next.js · shadcn/ui · Framer Motion",
+        "summary": "Front-end-focused developer who builds production interfaces in React, TypeScript and Tailwind CSS. Shipped client platforms end to end (Club Rendement+, AIS, HelloBrico) and several Tailwind-based sites, including a trilingual Angular 19 + Tailwind site with right-to-left Arabic support and accessible components. Comfortable taking over an existing codebase, questioning current UI choices and replacing legacy styling with reusable, responsive components. Works remotely with flexible hours and can overlap with US Eastern time. Bachelor in Information Systems (Highest Honors), professional English and French.",
+        "skills": [
+          {
+            "category": "Front-End",
+            "items": "React, Next.js, TypeScript, JavaScript (ES6+), Tailwind CSS, Bootstrap, shadcn/ui, Radix UI, Framer Motion, HTML5, CSS3."
+          },
+          {
+            "category": "UI Craft",
+            "items": "Reusable component libraries, responsive layouts, accessibility, i18n and right-to-left layouts, animation and micro-interactions."
+          },
+          {
+            "category": "Integration",
+            "items": "REST APIs, Node.js, NestJS, Express.js, PostgreSQL, MongoDB."
+          },
+          {
+            "category": "AI-Assisted Development",
+            "items": "Claude, Cursor, GitHub Copilot for code generation, refactoring, debugging and review, with critical reading of generated code before release."
+          },
+          {
+            "category": "Tools",
+            "items": "Git, GitHub, GitHub Actions CI/CD, Docker, Playwright, Render, Vercel."
+          }
+        ]
+      },
+      "experience_ids": [
+        "exp_freelance_fullstack",
+        "exp_pfe",
+        "exp_gct"
+      ],
+      "project_ids": [
+        "proj_hellobrico",
+        "proj_orthoclinic",
+        "proj_matjari",
+        "proj_novatech",
+        "proj_almarifa"
+      ],
+      "show_certifications": "no"
+    }
+  }
+}

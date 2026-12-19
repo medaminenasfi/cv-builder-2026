@@ -1,0 +1,198 @@
+\documentclass[a4paper,9pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[colorlinks=true]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{tabularx}
+\usepackage{iftex}
+\ifPDFTeX
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+  \usepackage{microtype}
+  \DisableLigatures[f]{encoding = *, family = *}
+\else
+  \usepackage{fontspec}
+  \setmainfont{lmroman10-regular.otf}[
+    BoldFont=lmroman10-bold.otf,
+    ItalicFont=lmroman10-italic.otf,
+    BoldItalicFont=lmroman10-bolditalic.otf,
+    SmallCapsFont=lmromancaps10-regular.otf,
+    Ligatures=NoCommon]
+\fi
+
+% Blue accent matching the Word version (#2563EB)
+\definecolor{accent}{HTML}{2563EB}
+\definecolor{navy}{HTML}{1F2937}
+\definecolor{greytext}{HTML}{555555}
+
+\hypersetup{
+  linkcolor=accent,
+  urlcolor=accent,
+  citecolor=accent,
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.55in}
+\addtolength{\evensidemargin}{-0.55in}
+\addtolength{\textwidth}{1.1in}
+\addtolength{\topmargin}{-0.6in}
+\addtolength{\textheight}{1.3in}
+
+\urlstyle{same}
+\raggedright
+\raggedbottom
+\setlength{\tabcolsep}{0in}
+
+% Section titles — blue, matching Word headers
+\titleformat{\section}{
+  \vspace{-1pt}\color{accent}\scshape\raggedright\large
+}{}{0em}{}[\color{accent}\titlerule \vspace{-1pt}]
+\titlespacing*{\section}{0pt}{6pt}{4pt}
+
+% Custom commands
+\newcommand{\resumeItem}[1]{\item\small{#1}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & \textit{\color{greytext}#2} \\
+    \textit{\small\color{greytext} #3} & \textit{\small\color{greytext} #4}
+  \end{tabular*}\vspace{-2pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \small #1 & #2
+  \end{tabular*}\vspace{-1pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.18in, label={}, itemsep=1.2pt, topsep=2.5pt, parsep=0pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-2pt}}
+
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.24in, label={}, itemsep=0.9pt, topsep=1.2pt, parsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2pt}}
+
+\newcommand{\resumeProjectListStart}{\begin{itemize}[leftmargin=0.24in, label={}, itemsep=0.9pt, topsep=1.2pt, parsep=0pt]}
+\newcommand{\resumeProjectListEnd}{\end{itemize}\vspace{-2pt}}
+
+\newcommand{\resumeLangHeading}[2]{
+  \vspace{-1pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2
+  \end{tabular*}\vspace{-1pt}
+}
+
+\begin{document}
+
+% ---------- HEADER ----------
+\begin{center}
+    \textbf{\Huge \color{navy} Mohamed Amine Nasfi} \\[3pt]
+    \small \textbf{\color{accent} Développeur Front-End | React \textperiodcentered{} Angular \textperiodcentered{} TypeScript | HTML5 \textperiodcentered{} CSS3 \textperiodcentered{} Tailwind CSS} \\[3pt]
+    \footnotesize \color{greytext}
+    +216 27 711 810 $\quad|\quad$
+    \href{mailto:medaminenasfy@gmail.com}{\underline{medaminenasfy@gmail.com}} $\quad|\quad$
+    Gabès, Tunisie \\[2pt]
+    \href{https://www.linkedin.com/in/mohamed-amine-nasfi/}{\underline{LinkedIn}} $\quad|\quad$ \href{https://github.com/medaminenasfi}{\underline{GitHub}} $\quad|\quad$ \href{https://mohamedamine-dev.onrender.com}{\underline{Portfolio}}
+\end{center}
+\vspace{-5pt}
+
+% ---------- SUMMARY ----------
+\section{Résumé}
+\begin{itemize}[leftmargin=0.18in, label={}, itemsep=1.2pt, topsep=1.5pt, parsep=0pt]
+\item \footnotesize{Développeur front-end disponible pour un stage en télétravail. Réalise des interfaces web soignées et responsives en React, Next.js et Angular 19, avec HTML5, CSS3, Tailwind CSS et Bootstrap, et les connecte à des API REST. Projets livrés : plateformes clientes en production, site trilingue avec mise en page arabe de droite à gauche et galerie accessible, landing pages animées. Travaille avec Git en méthode Agile Scrum. Licence en Systèmes d'Information (Mention Très Bien), français B2 (TCF), anglais professionnel.}
+\end{itemize}\vspace{-3pt}
+
+% ---------- EXPERIENCE ----------
+\section{Expérience}
+\resumeSubHeadingListStart
+
+  \resumeSubheading{Développeur Full-Stack}{Nov 2025 -- Présent}{Freelance}{Remote}
+    \resumeItemListStart
+      \resumeItem{Conception et livraison de plateformes clientes de bout en bout (Next.js, React, TypeScript, Node.js/Express, PostgreSQL) : Club Rendement+, plateforme d'investissement immobilier avec simulateur de rendement et CRM promoteurs ; AIS, catalogue d'implants et back-of\hspace{0pt}fice de devis ; Syndik, site de génération de leads.}
+      \resumeItem{Co-développement en binôme de HelloBrico, plateforme de rénovation en production : devis en ligne en 3 étapes et back-of\hspace{0pt}fice CRM par rôles (Next.js, NestJS, PostgreSQL).}
+      \resumeItem{Développement d'EstateScope, pipeline Node.js planifié qui collecte, normalise et dédoublonne des annonces immobilières dans MongoDB, exécuté chaque jour sous Docker.}
+      \resumeItem{Déploiement et maintenance des applications clientes sur VPS Linux (Docker, reverse proxy Nginx, SSL) avec pipelines CI/CD, optimisation des performances et du SEO.}
+    \resumeItemListEnd
+
+  \resumeSubheading{Développeur Full-Stack --- Projet de Fin d'Études (PFE)}{Fév 2025 -- Juin 2025}{Laghazala du Désert}{Gabès, Tunisie}
+    \resumeItemListStart
+      \resumeItem{Développement d'une plateforme full-stack (React.js, Node.js, Express.js, MongoDB) intégrant des API externes ; authentification JWT et SSL, livré en sprints Agile.}
+    \resumeItemListEnd
+
+  \resumeSubheading{Développeur Web --- Stagiaire}{Juil 2024 -- Août 2024}{Groupe Chimique Tunisien (GCT)}{Gabès, Tunisie}
+    \resumeItemListStart
+      \resumeItem{Développement d'un outil d'automatisation de données (PHP, SQL) réduisant le temps de saisie de \textbf{70\%} pour une équipe de 5 personnes.}
+      \resumeItem{Documentation des procédures techniques et recueil des besoins directement avec l'équipe métier.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd\vspace{-2pt}
+
+% ---------- TECHNICAL SKILLS ----------
+\section{Compétences Techniques}
+\begin{itemize}[leftmargin=0.18in, label={}, topsep=2pt, itemsep=1pt, parsep=0pt]
+\footnotesize{
+  \item \textbf{Front-End:} HTML5, CSS3, JavaScript (ES6+), TypeScript, React, Next.js, Angular 19.
+  \item \textbf{UI:} Tailwind CSS, Bootstrap, shadcn/ui, Framer Motion, responsive, accessibilité, i18n/RTL.
+  \item \textbf{Intégration:} API REST, Node.js, NestJS, PostgreSQL.
+  \item \textbf{Méthodes \& Outils:} Git, GitHub, Agile Scrum, Playwright, Docker.
+  \item \textbf{IA générative pour le code:} Claude, Cursor, GitHub Copilot : génération, refactoring, débogage et revue, avec relecture critique du code généré avant livraison.
+}
+\end{itemize}\vspace{-3pt}
+
+% ---------- PROJECTS ----------
+\section{Projets}
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading{\textbf{OrthoClinic --- Site Multilingue de Cabinet d'Orthodontie} $\quad$ --- $\quad$ \emph{\color{greytext}Angular 19 \textperiodcentered{} TypeScript \textperiodcentered{} Tailwind CSS}}{}
+    \resumeProjectListStart
+      \resumeItem{Site animé trilingue (FR / EN / AR de droite à gauche) pour un cabinet d'orthodontie à Gabès : comparateurs avant/après, galerie accessible et prise de rendez-vous via WhatsApp.}
+    \resumeProjectListEnd
+
+  \resumeProjectHeading{\textbf{HelloBrico --- Plateforme de Rénovation \& CRM Back-Of\hspace{0pt}fice} $\quad$ --- $\quad$ \emph{\color{greytext}Next.js 16 \textperiodcentered{} NestJS \textperiodcentered{} PostgreSQL \textperiodcentered{} Docker}}{}
+    \resumeProjectListStart
+      \resumeItem{Plateforme en production pour une entreprise de rénovation, réalisée en binôme : devis en ligne en 3 étapes et back-of\hspace{0pt}fice par rôles (CRM leads, devis, suivi de chantier en 6 étapes, articles, newsletters) ; déployée sous Docker derrière Nginx.}
+    \resumeProjectListEnd
+
+  \resumeProjectHeading{\textbf{Matjari --- Boutique E-commerce de Mode en Arabe (RTL)} $\quad$ --- $\quad$ \emph{\color{greytext}Next.js \textperiodcentered{} TypeScript \textperiodcentered{} shadcn/ui}}{}
+    \resumeProjectListStart
+      \resumeItem{Boutique en arabe de droite à gauche couvrant tout le parcours d'achat : catalogue avec filtres, tri et recherche adaptée à l'arabe, validation des tailles, panier persistant avec code promo ; export statique sur Render.}
+    \resumeProjectListEnd
+
+  \resumeProjectHeading{\textbf{NovaTech --- Landing Page Animée d'Agence en Arabe (RTL)} $\quad$ --- $\quad$ \emph{\color{greytext}Next.js \textperiodcentered{} TypeScript \textperiodcentered{} Playwright}}{}
+    \resumeProjectListStart
+      \resumeItem{Landing page en arabe de droite à gauche avec animations au défilement, compteurs animés et ordinateur 3D en CSS pur ; testée sur desktop et mobile avec Playwright et déployée sur Render.}
+    \resumeProjectListEnd
+
+  \resumeProjectHeading{\textbf{Al-Ma'rifa --- Landing Page de Blog en Arabe (RTL)} $\quad$ --- $\quad$ \emph{\color{greytext}Next.js 16 \textperiodcentered{} React 19 \textperiodcentered{} TypeScript}}{}
+    \resumeProjectListStart
+      \resumeItem{Landing page de blog en arabe, entièrement responsive, avec typographie arabe soignée et animations accessibles, déployée en site statique sur Render.}
+    \resumeProjectListEnd
+
+\resumeSubHeadingListEnd\vspace{-3pt}
+
+% ---------- EDUCATION ----------
+\section{Formation}
+\resumeSubHeadingListStart
+  \resumeSubheading{Licence en Systèmes d'Information --- Mention Très Bien}{2022 -- 2025}{ESSAT Gabès}{Gabès, Tunisie}
+\resumeSubHeadingListEnd\vspace{-1pt}
+
+% ---------- LANGUAGES ----------
+\section{Langues}
+\begin{itemize}[leftmargin=0.18in, label={}, topsep=2pt, itemsep=1pt, parsep=0pt]
+\footnotesize{
+  \item Français (Professionnel) \textperiodcentered{} Anglais (Professionnel) \textperiodcentered{} Arabe (Langue maternelle)
+}
+\end{itemize}
+
+\end{document}

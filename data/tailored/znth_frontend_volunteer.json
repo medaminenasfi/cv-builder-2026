@@ -1,0 +1,45 @@
+{
+  "profiles": {
+    "tailored": {
+      "en": {
+        "subtitle": "Front-End Web Developer | React · Next.js · TypeScript | Tailwind CSS · Framer Motion · Angular",
+        "summary": "Front-end developer who turns designs into distinctive, interactive websites. Built animated landing pages with scroll-driven motion and a pure-CSS 3D laptop (NovaTech), a trilingual right-to-left clinic site with before/after sliders and an accessible gallery (OrthoClinic, Angular 19), and production client platforms in Next.js. Works inside existing codebases, builds reusable responsive components and cares about accessibility and performance. Available around 20 hours a week, remote. Bachelor in Information Systems (Highest Honors), professional English and French.",
+        "skills": [
+          {
+            "category": "Front-End",
+            "items": "React, Next.js, Angular 19, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS."
+          },
+          {
+            "category": "Motion & UI",
+            "items": "Framer Motion, scroll-driven animation, CSS 3D, shadcn/ui, Radix UI, responsive and accessible components."
+          },
+          {
+            "category": "Content & i18n",
+            "items": "Multilingual sites, right-to-left Arabic layouts, SEO, static exports on Render and Vercel."
+          },
+          {
+            "category": "Tools",
+            "items": "Git, GitHub, Playwright, Docker."
+          },
+          {
+            "category": "AI-Assisted Development",
+            "items": "Claude, Cursor, GitHub Copilot for code generation, refactoring, debugging and review, with critical reading of generated code before release."
+          }
+        ]
+      },
+      "experience_ids": [
+        "exp_freelance_fullstack",
+        "exp_pfe",
+        "exp_gct"
+      ],
+      "project_ids": [
+        "proj_novatech",
+        "proj_orthoclinic",
+        "proj_matjari",
+        "proj_hellobrico",
+        "proj_almarifa"
+      ],
+      "show_certifications": "no"
+    }
+  }
+}
